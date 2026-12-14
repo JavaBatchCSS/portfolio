@@ -1,13 +1,57 @@
 [
-  {"url":"index.html","title":"Accueil","text":"Présentation, scoutisme, froissartage, informatique, première année de BUT GMP"},
-  {"url":"scoutisme.html","title":"Scoutisme","text":"Troupe Saint-Elme Carcassonne, patrouille du Cerf, second, chef de patrouille, camp, froissartage, bois rond"},
-  {"url":"projet-tente.html","title":"La tente en bois rond, 2023 à 2026","text":"Froissartage, tente 8 places, modèle 3D FreeCAD, liste des pièces, gamme d'assemblage, paraboloïde hyperbolique, ligatures"},
-  {"url":"tente-2023.html","title":"Tente 2023","text":"Première génération de la tente, bois rond, camp"},
-  {"url":"tente-2025.html","title":"Tente 2025","text":"Deuxième génération, version D, modèle 3D, pièces, assemblage"},
-  {"url":"tente-2026.html","title":"Tente 2026","text":"Troisième génération, plans de définition, liste de débit, version fermée V2.0"},
-  {"url":"service-informatique.html","title":"Informatique : service informatique de la fédération","text":"Boutique en ligne, Google Apps Script, Google Sheets, HelloAsso, Mondial Relay, IGR ScoutMap, SoLeadWorks, maintenance"},
-  {"url":"but-gmp.html","title":"BUT GMP : travaux de première année","text":"Tôlerie, usinage CNC, fonderie, SAÉ, TP, dessin, mesures, électronique, moteur, aile"},
-  {"url":"competences.html","title":"Matrice des compétences C1 à C4","text":"Compétences, situations professionnelles BE bureau d'études, BM bureau des méthodes, OPI, matrice"},
-  {"url":"realisations.html","title":"Toutes les réalisations","text":"Liste des preuves, filtres par compétence, situation et domaine"},
-  {"url":"profil.html","title":"Profil","text":"À propos, formation, IUT de Toulouse, MFJA, contact, GitHub, CV"}
+ {
+  "url": "index.html",
+  "title": "Accueil",
+  "text": "Présentation, scoutisme, froissartage, informatique, première année de BUT GMP"
+ },
+ {
+  "url": "scoutisme.html",
+  "title": "Scoutisme",
+  "text": "Troupe Saint-Elme Carcassonne, patrouille du Cerf, second, chef de patrouille, camp, froissartage, bois rond"
+ },
+ {
+  "url": "projet-tente.html",
+  "title": "La tente en bois rond, 2023 à 2026",
+  "text": "Froissartage, tente 8 places, modèle 3D FreeCAD, liste des pièces, gamme d'assemblage, paraboloïde hyperbolique, ligatures"
+ },
+ {
+  "url": "tente-2023.html",
+  "title": "Tente 2023",
+  "text": "Première génération de la tente, bois rond, camp"
+ },
+ {
+  "url": "tente-2025.html",
+  "title": "Tente 2025",
+  "text": "Deuxième génération, version D, modèle 3D, pièces, assemblage"
+ },
+ {
+  "url": "tente-2026.html",
+  "title": "Tente 2026",
+  "text": "Troisième génération, plans de définition, liste de débit, version fermée V2.0"
+ },
+ {
+  "url": "service-informatique.html",
+  "title": "Informatique : service informatique de la fédération",
+  "text": "Boutique en ligne, Google Apps Script, Google Sheets, HelloAsso, Mondial Relay, IGR ScoutMap, SoLeadWorks, maintenance"
+ },
+ {
+  "url": "but-gmp.html",
+  "title": "BUT GMP : travaux de première année",
+  "text": "Tôlerie, usinage CNC, fonderie, SAÉ, TP, dessin, mesures, électronique, moteur, aile"
+ },
+ {
+  "url": "competences.html",
+  "title": "Matrice des compétences C1 à C4",
+  "text": "Compétences, situations professionnelles BE bureau d'études, BM bureau des méthodes, OPI, matrice"
+ },
+ {
+  "url": "realisations.html",
+  "title": "Toutes les réalisations",
+  "text": "Liste des preuves, filtres par compétence, situation et domaine"
+ },
+ {
+  "url": "profil.html",
+  "title": "Profil",
+  "text": "À propos, formation, IUT de Toulouse, MFJA, contact, GitHub, CV"
+ }
 ]

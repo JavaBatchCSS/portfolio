@@ -704,5 +704,30 @@
     "docs": [],
     "theme": "analyser",
     "link": "but-centrale-vapeur.html"
+  },
+  {
+    "id": "stage-fldi",
+    "year": 2022,
+    "period": "Stage de 3e (année à compléter)",
+    "ue": "Avant le BUT",
+    "domain": "perso",
+    "context": "Stage d'observation de 3e chez FLDI, La Force (Aude)",
+    "title": "Stage de 3e chez FLDI : bureau d'études et essais en champ",
+    "summary": "Mon stage de 3e chez FLDI, une entreprise qui conçoit et fabrique des machines spéciales pour l'agriculture et l'industrie, a orienté mon parcours vers le GMP. J'y ai modélisé un bureau pour supporter la nouvelle imprimante 3D du bureau d'études, puis une réserve d'azote pour un circuit hydraulique. J'ai aussi parcouru tout l'atelier et participé à des essais en champ de machines inventées par l'entreprise : prototypage, correctifs, innovations.",
+    "role": "J'ai modélisé en 3D un bureau pour le bureau d'études, destiné à supporter leur nouvelle imprimante 3D, et une réserve d'azote pour un circuit hydraulique. Le stage m'a fait traverser tout l'atelier et toute l'entreprise, et j'ai participé à des essais en champ des machines que l'entreprise invente.",
+    "reflection": "À compléter : ce que ce stage m'a appris, et pourquoi il m'a donné envie de faire du GMP.",
+    "competencies": [
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "link": "stage-fldi.html",
+    "theme": "concevoir"
   }
 ]
