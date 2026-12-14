@@ -58,10 +58,11 @@ test("la fiche de montage complète est disponible en trois tailles", () => {
   for (const w of [800, 1600, 2400]) assert.ok(exists(`assets/img/fiche-montage-${w}.webp`), String(w));
 });
 
-test("domaines : scoutisme contient froissartage et informatique ; BUT à part", () => {
+test("domaines : froissartage dans le scoutisme ; informatique et BUT sont des parties distinctes", () => {
   const ids = referentiel.domaines.map((d) => d.id);
   assert.deepEqual(ids, ["scoutisme", "froissartage", "informatique", "but"]);
-  for (const d of referentiel.domaines.filter((x) => x.parent)) assert.equal(d.parent, "scoutisme");
+  assert.deepEqual(referentiel.domaines.filter((x) => x.parent).map((x) => x.id), ["froissartage"]);
+  assert.equal(referentiel.domaines.find((x) => x.id === "froissartage").parent, "scoutisme");
   for (const d of referentiel.domaines.filter((x) => x.id !== "scoutisme")) assert.ok(exists(d.page.split("?")[0]), d.page);
 });
 

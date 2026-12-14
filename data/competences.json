@@ -80,7 +80,6 @@
     {
       "id": "informatique",
       "name": "Service informatique de la fédération",
-      "parent": "scoutisme",
       "summary": "Développer et maintenir les outils numériques de la fédération.",
       "page": "service-informatique.html"
     },
