@@ -470,3 +470,9 @@ section[id] { scroll-margin-top: 4.2rem; }
 /* Logo du site dans l'en-tête */
 .site-logo { display: block; height: 46px; width: auto; }
 @media (max-width: 520px) { .site-logo { height: 38px; } }
+
+/* Menu stable : tous les onglets ont les mêmes dimensions, seul le style de l'onglet actif change */
+.site-nav a, .site-nav a[aria-current], .site-nav a[aria-current="page"], .site-nav a[aria-current="true"] { padding: .35rem .7rem; border-bottom: 3px solid transparent; font-weight: 500; }
+.site-nav { gap: .4rem; }
+.site-nav a[aria-current] { color: #fff; background: rgba(255,255,255,.12); border-bottom-color: var(--signal); }
+@media (max-width: 960px) { .site-nav a, .site-nav a[aria-current] { padding: .8rem 0; } }
