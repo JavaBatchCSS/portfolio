@@ -577,3 +577,6 @@ section[id] { scroll-margin-top: 4.2rem; }
 .facts span { text-transform: none; letter-spacing: 0; font-size: .9rem; }
 .prose-band > .wrap.prose { max-width: none; }
 .prose-band > .wrap.prose > * { max-width: 40rem; }
+figure.shot { margin: 1.5rem 0; max-width: 60rem; }
+figure.shot img { width: 100%; height: auto; display: block; box-shadow: 0 1px 0 var(--line), 0 12px 30px -20px rgb(10 34 52 / .5); }
+figure.shot figcaption { margin-top: .5rem; color: #5a6f84; font-size: .9rem; }
