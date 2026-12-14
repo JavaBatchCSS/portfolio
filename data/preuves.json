@@ -59,7 +59,7 @@
         "href": "assets/docs/liste-pieces-tente-2025.xlsx"
       }
     ],
-    "link": "projet-tente.html#pieces",
+    "link": "tente-2025.html#pieces",
     "reflection": "À compléter : comment les tolérances ont été choisies.",
     "domain": "froissartage"
   },
@@ -91,7 +91,7 @@
         "href": "assets/docs/fiche-montage-tente-2025.pdf"
       }
     ],
-    "link": "projet-tente.html#assemblage",
+    "link": "tente-2025.html#assemblage",
     "reflection": "À compléter.",
     "domain": "froissartage"
   },
@@ -123,7 +123,7 @@
       "chantier-table": "Chantier : table en cours de fabrication, débit des rondins au sol."
     },
     "docs": [],
-    "link": "projet-tente.html#realisation",
+    "link": "tente-2025.html#realisation",
     "reflection": "À compléter : bilan du camp, ce qui a bien ou mal fonctionné.",
     "domain": "froissartage"
   },
@@ -161,7 +161,7 @@
         "href": "assets/docs/plan-tente-2026-cotation.pdf"
       }
     ],
-    "link": "projet-tente.html#generation-2026",
+    "link": "tente-2026.html#plans-2026",
     "reflection": "À compléter : ce que la mise en plan m'a appris sur la cotation fonctionnelle.",
     "domain": "froissartage"
   },
@@ -188,7 +188,7 @@
       "decoupe-12": "Schéma de la structure avec les références de pièces à découper."
     },
     "docs": [],
-    "link": "projet-tente.html#debit-2026",
+    "link": "tente-2026.html#debit-2026",
     "reflection": "À compléter.",
     "domain": "froissartage"
   },
@@ -218,7 +218,7 @@
       "evolution-06": "Modèle 3D : structure complète en vue plongeante."
     },
     "docs": [],
-    "link": "projet-tente.html#evolution-2026",
+    "link": "tente-2026.html#evolution-2026",
     "reflection": "À compléter : ce qui a motivé chaque évolution.",
     "domain": "froissartage"
   },
@@ -246,7 +246,7 @@
       "table-finie": "Table de camp à plateau en lattes, montée sur des pieds croisés en bois rond."
     },
     "docs": [],
-    "link": "projet-tente.html#realisation",
+    "link": "tente-2025.html#realisation",
     "reflection": "À compléter.",
     "domain": "froissartage"
   },
@@ -327,7 +327,7 @@
       "but-avion-3": "Pièce d'avion à plat, partiellement pliée, gravures GMP et IUT visibles."
     },
     "docs": [],
-    "link": "but-gmp.html#but-avion-tole",
+    "link": "but-avion-tole.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "domain": "but"
   },
@@ -360,7 +360,7 @@
       "but-cadran-piece": "Pièce d'aluminium usinée : cadran gravé, perçages et inscription BUT GMP Toulouse."
     },
     "docs": [],
-    "link": "but-gmp.html#but-cadran-solaire",
+    "link": "but-cadran-solaire.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "domain": "but"
   },
@@ -389,7 +389,7 @@
       "but-fonderie-piece": "Pièce coulée en alliage léger : médaillon à croix occitane et queue percée."
     },
     "docs": [],
-    "link": "but-gmp.html#but-fonderie",
+    "link": "but-fonderie.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "domain": "but"
   },
@@ -416,7 +416,7 @@
       "but-moteur-demontage": "Moteur thermique démonté sur table : culasse, carter, volant, avec la fiche de TP et l'éclaté."
     },
     "docs": [],
-    "link": "but-gmp.html#but-moteur-demontage",
+    "link": "but-moteur-demontage.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "domain": "but"
   },
@@ -425,9 +425,9 @@
     "year": 2026,
     "period": "2025-2026",
     "ue": "BUT 1 GMP",
-    "context": "Travaux pratiques de mesure",
-    "title": "Mesures : soufflerie et électricité",
-    "summary": "Salle de souffleries et d'essais aérodynamiques, et montage d'électricité sur platine d'essai avec alimentation, multimètre et résultats relevés.",
+    "context": "TP n°2 · Thermistance",
+    "title": "TP d'électricité : capteur de température à thermistance",
+    "summary": "Caractérisation d'un capteur de température : pont diviseur de tension, tension aux bornes de la thermistance relevée en fonction de la température d'un bain chauffé, et comparateur intégré, en respectant les consignes de sécurité du TP.",
     "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
     "competencies": [
       "C2",
@@ -437,58 +437,61 @@
       "BE"
     ],
     "images": [
-      "but-labo-soufflerie",
       "but-tp-electricite"
     ],
     "alt": {
-      "but-labo-soufflerie": "Salle de souffleries avec bancs d'essai et manomètres.",
-      "but-tp-electricite": "Montage sur platine d'essai : alimentation, multimètre, résistance chauffante dans l'eau, cahier de relevés."
+      "but-tp-electricite": "Montage sur platine d'essai : alimentation, multimètre, bain d'eau chauffé et cahier de relevés."
     },
     "docs": [],
-    "link": "but-gmp.html#but-mesures",
+    "link": "but-mesures.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "domain": "but"
   },
   {
     "id": "but-aile-bois",
     "year": 2026,
-    "period": "2025-2026",
+    "period": "Automne 2026",
     "ue": "BUT 1 GMP",
-    "context": "Projet aéronautique",
-    "title": "Aile en bois : profil et assemblage",
-    "summary": "Aile à profil aérodynamique en bois : revêtement, nervure d'extrémité et longeron de section circulaire visible en bout.",
-    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "context": "SAÉ 1.3 · Équipe de quatre",
+    "title": "SAÉ 1.3 : profil d'aile NACA 23015, de la conception à la soufflerie",
+    "summary": "Profil d'aile NACA 23015 conçu et réalisé en balsa : points du profil sous Excel, nervures et gabarit de ponçage modélisés sous Catia, découpe et gravure laser, puis mesures de portance en soufflerie comparées à la théorie.",
+    "role": "J'ai participé à toutes les étapes, en compensant des absences dans l'équipe (d'après mon compte rendu personnel).",
     "competencies": [
       "C2",
-      "C3"
+      "C3",
+      "C4"
     ],
     "situations": [
+      "BE",
       "BM"
     ],
     "images": [
       "but-aile-1",
+      "but-labo-soufflerie",
       "but-aile-2",
       "but-aile-3"
     ],
     "alt": {
-      "but-aile-1": "Extrémité d'une aile en bois, bord de fuite et nervure.",
-      "but-aile-2": "Aile en bois, vue de trois quarts.",
-      "but-aile-3": "Aile en bois posée sur une étagère, longeron circulaire visible."
+      "but-aile-1": "Profil d'aile en balsa vu en bout : revêtement, nervure et axe en bois.",
+      "but-labo-soufflerie": "Salle de souffleries où le profil a été testé.",
+      "but-aile-2": "Profil d'aile en balsa, vue de trois quarts.",
+      "but-aile-3": "Profil d'aile en balsa posé sur une étagère."
     },
     "docs": [],
-    "link": "but-gmp.html#but-aile-bois",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "but"
+    "link": "but-aile-bois.html",
+    "reflection": "J'aurais dû laisser plus de place aux autres pour qu'ils s'approprient la SAÉ. La chaîne numérique (Excel, Catia, Inkscape, logiciel de soufflerie) n'a pas été continue : un seul logiciel aurait pu suffire, mais nous découvrions Catia.",
+    "domain": "but",
+    "summary_long": "Résultats mesurés : décrochage à 14°, comme la théorie ; portance maximale mesurée 0,80 contre 1,21 en théorie 2D, un écart que l'équipe explique par les tourbillons marginaux d'une aile courte, et par la vitesse à corriger en cours d'essai. Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %."
   },
   {
     "id": "but-electronique-embarquee",
     "year": 2026,
-    "period": "2025-2026",
-    "ue": "BUT 1 GMP",
-    "context": "À compléter : cadre du projet",
+    "period": "À compléter",
+    "ue": "Projet personnel",
+    "context": "Projet personnel",
     "title": "Électronique embarquée : émetteur 433 MHz et caméra ESP32-S3",
     "summary": "Boîtier avec carte radio 433 MHz, antenne et bornier, câblé sur plaque à trous ; carte ESP32-S3 avec caméra fixée dans un boîtier de caméra de surveillance détournée.",
-    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "role": "À compléter : conception, câblage et programmation (projet personnel).",
     "competencies": [
       "C2"
     ],
@@ -504,8 +507,96 @@
       "but-camera-esp32": "Carte ESP32-S3 et caméra fixées avec des colliers dans un boîtier de caméra pivotante."
     },
     "docs": [],
-    "link": "but-gmp.html#but-electronique-embarquee",
+    "link": "but-electronique-embarquee.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "but"
+    "domain": "perso"
+  },
+  {
+    "year": 2026,
+    "period": "2026-2027",
+    "ue": "BUT 1 GMP",
+    "docs": [],
+    "domain": "but",
+    "id": "but-sae-1-1",
+    "context": "SAÉ 1.1 · Binôme",
+    "title": "SAÉ 1.1 : analyse du mécanisme de déplacement du laser d'un lecteur CD",
+    "summary": "Lecteur CD démonté : nomenclature, classes d'équivalence, graphe des liaisons, schéma cinématique, puis calcul de la vitesse du chariot (3,6 mm/s) à partir d'un rapport de réduction de 1/35.",
+    "summary_long": "Moteur à 500 tr/min, deux trains d'engrenages (10/60 puis 12/70) : le pignon qui entraîne la crémaillère (pas 1,25 mm) tourne à 14,3 tr/min, d'où une vitesse de chariot de 3,57·10⁻³ m/s.",
+    "role": "À compléter : ma part du travail dans le binôme (démontage, schéma cinématique, calculs).",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "competencies": [
+      "C1",
+      "C4"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "but-cd-mecanisme",
+      "but-cd-nomenclature",
+      "but-cd-3d"
+    ],
+    "alt": {
+      "but-cd-mecanisme": "Mécanisme de déplacement du laser d'un lecteur CD, démonté sur la table.",
+      "but-cd-nomenclature": "Vue éclatée numérotée : moteur, roues dentées, chariot, châssis, axe de guidage, carter, vis.",
+      "but-cd-3d": "Modèle 3D du mécanisme : moteur, train d'engrenages et chariot à crémaillère."
+    },
+    "link": "but-sae-1-1.html"
+  },
+  {
+    "year": 2026,
+    "period": "2026-2027",
+    "ue": "BUT 1 GMP",
+    "docs": [],
+    "domain": "but",
+    "id": "but-sae-1-2",
+    "context": "SAÉ 1.2 · Travail individuel",
+    "title": "SAÉ 1.2 : modification d'un lève-sac de tracteur",
+    "summary": "Étude d'un bras de levage à vérin : statique graphique à cinq hauteurs du bras (1,5 à 4,5 m), course minimale du vérin, effort critique, puis dessin d'une liaison pivot en coupe A-A.",
+    "summary_long": "Le tracé donne un vérin de 660 à 960 mm (course minimale 300 mm) et un effort qui monte de 24 400 N à 35 200 N en haut de course : c'est l'effort critique qui dimensionne le vérin. Le dessin d'ensemble représente le pivot : axe épaulé, entretoises, rondelle et circlips.",
+    "role": "Travail individuel, rendu en jalons : tracés à l'échelle, relevés au papier millimétré, dessin à la main.",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "competencies": [
+      "C2",
+      "C4"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "but-levesac-sujet",
+      "but-levesac-coupe"
+    ],
+    "alt": {
+      "but-levesac-sujet": "Sujet : lève-sac de tracteur, bras de 3,9 m de long, hauteur maximale 4,5 m.",
+      "but-levesac-coupe": "Dessin à la main de la coupe A-A de la liaison pivot : bâti soudé, vérin, axe épaulé, entretoises, rondelle, circlips."
+    },
+    "link": "but-sae-1-2.html"
+  },
+  {
+    "id": "but-dessin-ensemble",
+    "year": 2026,
+    "period": "2026-2027",
+    "ue": "BUT 1 GMP",
+    "docs": [],
+    "domain": "but",
+    "context": "Dessin technique assisté par ordinateur",
+    "title": "Mise en plan d'un ensemble mécanique à ressort",
+    "summary": "Mise en plan d'un ensemble à ressort et vis : vue de face, coupe A-A et vue isométrique, avec traits d'axe, hachures et filetages normalisés.",
+    "role": "À compléter : contexte du dessin (TP ou SAÉ) et ce que j'ai modélisé.",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "competencies": [
+      "C2"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "but-dessin-ensemble"
+    ],
+    "alt": {
+      "but-dessin-ensemble": "Mise en plan : vue de face, coupe A-A montrant le ressort et la vis, et vue isométrique de l'ensemble."
+    },
+    "link": "but-dessin-ensemble.html"
   }
 ]

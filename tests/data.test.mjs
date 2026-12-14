@@ -60,7 +60,7 @@ test("la fiche de montage complète est disponible en trois tailles", () => {
 
 test("domaines : froissartage dans le scoutisme ; informatique et BUT sont des parties distinctes", () => {
   const ids = referentiel.domaines.map((d) => d.id);
-  assert.deepEqual(ids, ["scoutisme", "froissartage", "informatique", "but"]);
+  assert.deepEqual(ids, ["scoutisme", "froissartage", "informatique", "but", "perso"]);
   assert.deepEqual(referentiel.domaines.filter((x) => x.parent).map((x) => x.id), ["froissartage"]);
   assert.equal(referentiel.domaines.find((x) => x.id === "froissartage").parent, "scoutisme");
   for (const d of referentiel.domaines.filter((x) => x.id !== "scoutisme")) assert.ok(exists(d.page.split("?")[0]), d.page);

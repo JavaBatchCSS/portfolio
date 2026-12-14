@@ -10,8 +10,10 @@ const referentiel = JSON.parse(read("data/competences.json"));
 const preuves = JSON.parse(read("data/preuves.json"));
 const proofIds = new Set(preuves.map((p) => p.id));
 
-test("huit pages HTML présentes", () => {
-  assert.deepEqual([...pages].sort(), ["but-gmp.html", "competences.html", "index.html", "profil.html", "projet-tente.html", "realisations.html", "scoutisme.html", "service-informatique.html"]);
+test("pages HTML : socle, sous-pages de la tente et une page par preuve BUT ou perso", () => {
+  const base = ["but-gmp.html", "competences.html", "index.html", "profil.html", "projet-tente.html", "realisations.html", "scoutisme.html", "service-informatique.html", "tente-2023.html", "tente-2025.html", "tente-2026.html"];
+  const proofPages = preuves.filter((p) => ["but", "perso"].includes(p.domain)).map((p) => `${p.id}.html`);
+  assert.deepEqual([...pages].sort(), [...base, ...proofPages].sort());
 });
 
 const idsOf = (html) => new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
@@ -58,7 +60,7 @@ test("tous les filtres ?c= ?s= ?d= des liens sont valides", () => {
 });
 
 test("aucune ressource externe au chargement (hors liens sortants)", () => {
-  for (const page of pages) assert.ok(!/(src|href)="https?:\/\//.test(read(page)), `${page} charge une ressource externe`);
+  for (const page of pages) assert.ok(!/\ssrc="https?:\/\//.test(read(page)) && !/<link\b[^>]*href="https?:\/\//.test(read(page)), `${page} charge une ressource externe`);
 });
 
 test("chaque image a un texte alternatif", () => {

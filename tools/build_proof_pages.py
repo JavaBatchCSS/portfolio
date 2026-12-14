@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Régénère les sous-pages des preuves BUT / projets perso et la liste de la page BUT GMP.
+
+Source : data/preuves.json. Gabarit (en-tête, pied) : projet-tente.html.
+Usage : python3 tools/build_proof_pages.py
+"""
+import json, re
+
+rd = lambda f: open(f, encoding="utf8").read()
+def wr(f, s): open(f, "w", encoding="utf8").write(s)
+
+P = json.load(open("data/preuves.json", encoding="utf8"))
+src = rd("projet-tente.html")
+HEAD = src[:src.index("  <main")]
+TAIL = re.sub(r'\s*<script type="module" src="assets/js/(?!site)[a-z0-9-]+\.js"></script>', "", src[src.index("</main>"):])
+
+def page(title, desc, body, nav=None):
+    h = re.sub(r"<title>.*?</title>", f"<title>{title} — Portfolio BUT GMP</title>", HEAD)
+    h = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{desc}">', h)
+    h = re.sub(r"<body[^>]*>", f'<body data-nav="{nav}">' if nav else "<body>", h)
+    return h + '  <main id="contenu">\n' + body + "\n  " + TAIL
+
+def crumbs(items):
+    li = "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in items[:-1]) + f'<li aria-current="page">{items[-1][1]}</li>'
+    return f'<nav class="breadcrumb" aria-label="Fil d\'Ariane"><div class="wrap"><ol>{li}</ol></div></nav>'
+
+def title(kicker, h1, p):
+    return f'<div class="wrap page-title">\n      <span class="kicker">{kicker}</span>\n      <h1>{h1}</h1>\n      <p>{p}</p>\n    </div>'
+
+def cart(domain, cs, links, ss=()):
+    chips = " ".join(f'<a class="chip" href="competences.html?c={c}#matrice">{c}</a>' for c in cs)
+    chips += " " + " ".join(f'<a class="chip situation" href="competences.html?s={s}#matrice">{s}</a>' for s in ss)
+    li = "".join(f"<li>{l}</li>" for l in links)
+    return f'''<div class="wrap"><aside class="cartouche" aria-label="Repères de la page">
+      <div class="cell"><span class="cell-label">Domaine</span><span class="cell-value">{domain}</span></div>
+      <div class="cell"><span class="cell-label">Compétences travaillées</span><span class="cell-value">{chips}</span></div>
+      <div class="cell wide"><span class="cell-label">Liens</span><ul class="cell-links">{li}</ul></div>
+    </aside></div>'''
+
+def pager(prev, nxt):
+    a = f'<a class="prev" href="{prev[0]}">← {prev[1]}</a>' if prev else "<span></span>"
+    b = f'<a class="next" href="{nxt[0]}">{nxt[1]} →</a>' if nxt else "<span></span>"
+    return f'<nav class="pager wrap" aria-label="Pages voisines">{a}{b}</nav>'
+
+short = lambda t: t.split(" : ")[0]
+groups = {d: [x for x in P if x["domain"] == d] for d in ("but", "perso")}
+for dom, items in groups.items():
+    for i, x in enumerate(items):
+        figs = "".join(f'<figure><a href="assets/img/{im}-1600.webp"><img src="assets/img/{im}-800.webp" alt="{x["alt"][im]}" loading="lazy"></a><figcaption>{x["alt"][im]}</figcaption></figure>' for im in x["images"])
+        notes = "".join(f"<p>{t}</p>" if not t.startswith("À compléter") else f'<p><span class="todo">{t}</span></p>' for t in ([x["summary_long"]] if x.get("summary_long") else []) + [x["role"], x["reflection"]])
+        parent = ("but-gmp.html", "BUT GMP") if dom == "but" else ("profil.html", "Profil")
+        dd = '<span class="dom d-but">BUT GMP</span>' if dom == "but" else '<span class="dom">Projet personnel</span>'
+        links = [f'<a href="{parent[0]}">{parent[1]}</a>', f'<a href="competences.html#row-{x["id"]}">Dans la matrice</a>', f'<a href="realisations.html#{x["id"]}">Dans les réalisations</a>']
+        main = f'    <section><div class="wrap">\n        <div class="gallery photos">{figs}</div>\n        <div class="proof-notes">{notes}</div>\n      </div></section>'
+        prev = (items[i - 1]["id"] + ".html", short(items[i - 1]["title"])) if i else None
+        nxt = (items[i + 1]["id"] + ".html", short(items[i + 1]["title"])) if i < len(items) - 1 else None
+        body = "\n    ".join([crumbs([("index.html", "Accueil"), parent, (x["id"] + ".html", short(x["title"]))]), title(x["context"], x["title"], x["summary"]), cart(dd, x["competencies"], links, x["situations"])])
+        wr(x["id"] + ".html", page(x["title"], x["summary"], body + "\n" + main + "\n    " + pager(prev, nxt), "but-gmp.html" if dom == "but" else None))
+
+cards = "".join(f'''
+          <article class="card"><a href="{x["id"]}.html" class="thumb-link"><img src="assets/img/{x["images"][0]}-800.webp" alt="{x["alt"][x["images"][0]]}" loading="lazy"></a><h3><a href="{x["id"]}.html">{x["title"]}</a></h3><p>{x["summary"]}</p>
+            <p class="links"><span>{" ".join(f'<a class="chip" href="competences.html?c={c}#matrice">{c}</a>' for c in x["competencies"])} {" ".join(f'<a class="chip situation" href="competences.html?s={s}#matrice">{s}</a>' for s in x["situations"])}</span></p><a class="card-link" href="{x["id"]}.html">Ouvrir la preuve →</a></article>''' for x in groups["but"])
+body = "\n    ".join([crumbs([("index.html", "Accueil"), ("but-gmp.html", "BUT GMP")]), title("BUT 1 · Génie mécanique et productique", "Travaux de formation", "Les travaux de première année à l'IUT de Toulouse, à la Maison de la Formation Jacqueline Auriol. Chaque travail a sa page, reliée aux compétences du BUT GMP."),
+    cart('<span class="dom d-but">BUT GMP</span>', ["C1", "C2", "C3", "C4"], ['<a href="projet-tente.html">Froissartage</a> (bois rond)', '<a href="service-informatique.html">Informatique</a> (outils numériques)', '<a href="competences.html?d=but#matrice">Matrice filtrée</a>'])])
+body += f'''
+    <section><div class="wrap"><div class="cards cards-photo">{cards}
+        </div>
+        <p class="links" style="margin-top:2rem">Hors formation : <a href="but-electronique-embarquee.html">projet personnel d'électronique embarquée</a> · <a href="realisations.html?d=but">toutes les preuves BUT</a></p>
+    </div></section>'''
+wr("but-gmp.html", page("BUT GMP : travaux de formation", "Travaux de première année du BUT GMP : SAÉ profil d'aile, tôlerie, usinage CNC, fonderie, analyse de systèmes, mesures.", body, "but-gmp.html"))

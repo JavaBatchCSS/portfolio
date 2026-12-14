@@ -29,3 +29,10 @@ Les originaux ne sont **pas** dans le dépôt. `tools/prepare_images.py <sources
 
 ## Déploiement
 GitHub Pages sert la branche `main` ; `CNAME` conserve le domaine personnalisé.
+
+## Sous-pages et outils (mise à jour)
+
+- Pages courtes : `projet-tente.html` (vue d'ensemble) puis `tente-2023.html`, `tente-2025.html`, `tente-2026.html`.
+- Une page par preuve du BUT / projets personnels : `but-*.html`, générées depuis `data/preuves.json` par `python3 tools/build_proof_pages.py`.
+- Domaines : scoutisme (dont froissartage), informatique, BUT GMP, projets personnels (`?d=perso`).
+- Ne jamais publier : noms de tiers, lien Apps Script, PDF non nettoyés (`tools/strip_pdf_metadata.py`).

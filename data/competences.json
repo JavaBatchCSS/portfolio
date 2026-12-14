@@ -67,7 +67,7 @@
     {
       "id": "scoutisme",
       "name": "Scoutisme",
-      "summary": "Cadre de mes premières expériences techniques ; il comprend le froissartage et le service informatique de la fédération.",
+      "summary": "Cadre de mes premières expériences techniques : patrouille, camps et froissartage.",
       "page": "scoutisme.html"
     },
     {
@@ -86,8 +86,14 @@
     {
       "id": "but",
       "name": "BUT GMP",
-      "summary": "SAÉ, TP et projets de la formation.",
+      "summary": "Travaux et photos de première année du BUT GMP.",
       "page": "but-gmp.html"
+    },
+    {
+      "id": "perso",
+      "name": "Projets personnels",
+      "summary": "Électronique embarquée, hors formation.",
+      "page": "but-electronique-embarquee.html"
     }
   ]
 }
