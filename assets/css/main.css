@@ -606,3 +606,10 @@ main figure figcaption, main figcaption { font-size: .875rem !important; }
 .company img { width: 100%; height: auto; background: #fff; padding: .3rem; }
 @media (max-width: 520px) { .company { grid-template-columns: 1fr; } .company img { max-width: 9rem; } }
 .proof-notes h2 { margin-top: 2.5rem; } .proof-notes h3 { margin-top: 1.5rem; }
+
+/* Cartes des travaux : texte, compétences et lien groupés, séparés de la carte suivante */
+.cards-photo { row-gap: 3rem; }
+.cards-photo .card { gap: .5rem; padding-bottom: 1.4rem; border-bottom: 2px solid var(--line-strong, #9fb2c4); }
+.cards-photo .card p { text-align: left; hyphens: none; }
+.cards-photo .card .links { margin: .6rem 0 0; }
+.cards-photo .card .card-link { margin-top: .2rem; }
