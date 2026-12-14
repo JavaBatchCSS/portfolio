@@ -693,8 +693,14 @@
     "situations": [
       "BM"
     ],
-    "images": [],
-    "alt": {},
+    "images": [
+      "but-vapeur-evier",
+      "but-vapeur-dessus"
+    ],
+    "alt": {
+      "but-vapeur-evier": "Centrale vapeur Bosch Sensixx B22L ouverte dans un évier, le fer posé à côté, une clé à molette sur le rebord.",
+      "but-vapeur-dessus": "Vue de dessus de l'intérieur de la centrale : carte électronique rouge, électrovanne, chaudière, tuyaux et câblage, avec des pinces crocodiles pour le montage de test."
+    },
     "docs": [],
     "theme": "analyser",
     "link": "but-centrale-vapeur.html"
