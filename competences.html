@@ -19,7 +19,7 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
       <nav id="navigation" class="site-nav" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
-        <a href="projet-tente.html">Projet tente</a>
+        <a href="scoutisme.html">Scoutisme</a>
         <a href="competences.html">Compétences</a>
         <a href="realisations.html">Réalisations</a>
         <a href="profil.html">Profil</a>
@@ -27,12 +27,13 @@
     </div>
   </header>
   <main id="contenu">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane"><div class="wrap"><ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Compétences</li></ol></div></nav>
     <div class="wrap page-title">
       <span class="kicker">Compétences</span>
       <h1>Matrice des preuves</h1>
-      <p>Chaque ligne est une réalisation ; chaque point indique une compétence du BUT GMP qu'elle mobilise. Les réalisations « avant BUT » viennent du froissartage.</p>
+      <p>Chaque ligne est une réalisation ; chaque point indique une compétence du BUT GMP qu'elle mobilise. Les réalisations du scoutisme (froissartage, service informatique de la fédération) sont regroupées par domaine ; les filtres se combinent et l'adresse de la page garde votre sélection.</p>
     </div>
-    <section style="padding-top:1rem"><div class="wrap"><div id="matrix-root" aria-live="polite"></div><noscript><div class="wrap"><p>JavaScript est nécessaire pour afficher cette partie dynamique. Les documents sources restent disponibles dans la page « Projet tente ».</p></div></noscript></div></section>
+    <section id="matrice" style="padding-top:1rem"><div class="wrap"><div id="matrix-root" aria-live="polite"></div><noscript><div class="wrap"><p>JavaScript est nécessaire pour afficher cette partie dynamique. Les documents sources restent disponibles dans la page « Projet tente ».</p></div></noscript></div></section>
     <section class="band">
       <div class="wrap">
         <div class="section-head"><span class="kicker">Repères</span><h2>Situations professionnelles du BUT GMP</h2><p>BE, BM et OPI décrivent les trois grands contextes professionnels du diplôme ; chaque compétence s'y décline en actions.</p></div>
@@ -44,8 +45,16 @@
   </main>
   <footer class="site-footer">
     <div class="wrap">
-      <span>Portfolio BUT Génie mécanique et productique · <span data-site="updated">2026</span></span>
-      <button id="print-button" type="button">Imprimer / enregistrer en PDF</button>
+      <nav class="sitemap" aria-label="Plan du site">
+        <div><h2>Pages</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="scoutisme.html">Scoutisme</a></li><li><a href="projet-tente.html">Froissartage : la tente</a></li><li><a href="service-informatique.html">Service informatique</a></li><li><a href="competences.html">Matrice des compétences</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="profil.html">Profil</a></li></ul></div>
+        <div><h2>Par compétence</h2><ul><li><a href="competences.html?c=C1#matrice">C1 · Spécifier</a></li><li><a href="competences.html?c=C2#matrice">C2 · Développer</a></li><li><a href="competences.html?c=C3#matrice">C3 · Réaliser</a></li><li><a href="competences.html?c=C4#matrice">C4 · Exploiter</a></li></ul></div>
+        <div><h2>Par situation</h2><ul><li><a href="competences.html?s=BE#matrice">BE · Bureau d'études</a></li><li><a href="competences.html?s=BM#matrice">BM · Bureau des méthodes</a></li><li><a href="competences.html?s=OPI#matrice">OPI · Organisation industrielle</a></li></ul></div>
+        <div><h2>Par domaine</h2><ul><li><a href="realisations.html?d=scoutisme">Scoutisme</a></li><li><a href="realisations.html?d=froissartage">Froissartage</a></li><li><a href="realisations.html?d=informatique">Service informatique</a></li><li><a href="realisations.html?d=but">BUT GMP</a></li></ul></div>
+      </nav>
+      <div class="foot-line">
+        <span>Portfolio BUT Génie mécanique et productique · <span data-site="updated">2026</span></span>
+        <button id="print-button" type="button">Imprimer / enregistrer en PDF</button>
+      </div>
     </div>
   </footer>
     <script type="module" src="assets/js/site.js"></script>

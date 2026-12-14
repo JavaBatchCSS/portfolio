@@ -6,6 +6,7 @@ const load = (name) => JSON.parse(readFileSync(new URL(`../data/${name}.json`, i
 const exists = (p) => existsSync(new URL(`../${p}`, import.meta.url));
 
 const pieces = load("pieces");
+const pieces2026 = load("pieces2026");
 const steps = load("assemblage");
 const referentiel = load("competences");
 const preuves = load("preuves");
@@ -37,8 +38,38 @@ test("assemblage : les quantités par référence recoupent la liste des pièces
   for (const ref of Object.keys(used)) assert.ok(pieces.some((p) => p.id === ref), `référence inconnue ${ref}`);
 });
 
-test("chaque étape a une image", () => {
-  for (const s of steps) assert.ok(exists(`assets/img/etapes/${String(s.step).padStart(2, "0")}.webp`), `étape ${s.step}`);
+test("liste de débit 2026 : 10 références chiffrées, 42 pièces, 74,8 m, faîtières à ajuster", () => {
+  const counted = pieces2026.filter((p) => p.qty);
+  assert.equal(counted.length, 10);
+  assert.equal(counted.reduce((s, p) => s + p.qty, 0), 42);
+  assert.ok(Math.abs(counted.reduce((s, p) => s + p.qty * p.length, 0) - 74.8) < 1e-9);
+  for (const p of counted) assert.ok(Math.abs(p.cut - p.qty * p.length) < 1e-9, p.ref);
+  assert.ok(pieces2026.some((p) => p.ref === "Faîtières" && p.qty === null));
+});
+
+test("modèles 3D : les trois fichiers X3D existent et ne contiennent pas de point de vue", () => {
+  for (const f of ["tente-2025", "tente-2026-ouverte", "tente-2026-fermee"]) {
+    assert.ok(exists(`assets/3d/${f}.x3d`), f);
+    assert.ok(!/<Viewpoint/i.test(readFileSync(new URL(`../assets/3d/${f}.x3d`, import.meta.url), "utf8")), f);
+  }
+});
+
+test("la fiche de montage complète est disponible en trois tailles", () => {
+  for (const w of [800, 1600, 2400]) assert.ok(exists(`assets/img/fiche-montage-${w}.webp`), String(w));
+});
+
+test("domaines : scoutisme contient froissartage et informatique ; BUT à part", () => {
+  const ids = referentiel.domaines.map((d) => d.id);
+  assert.deepEqual(ids, ["scoutisme", "froissartage", "informatique", "but"]);
+  for (const d of referentiel.domaines.filter((x) => x.parent)) assert.equal(d.parent, "scoutisme");
+  for (const d of referentiel.domaines.filter((x) => x.id !== "scoutisme")) assert.ok(exists(d.page.split("?")[0]), d.page);
+});
+
+test("chaque preuve appartient à un domaine feuille", () => {
+  const leaves = referentiel.domaines.filter((d) => d.id !== "scoutisme").map((d) => d.id);
+  for (const p of preuves) assert.ok(leaves.includes(p.domain), `${p.id}: ${p.domain}`);
+  assert.ok(preuves.some((p) => p.domain === "informatique"), "au moins une preuve informatique");
+  assert.ok(preuves.some((p) => p.domain === "froissartage"));
 });
 
 test("référentiel : C1..C4 et BE, BM, OPI", () => {

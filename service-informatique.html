@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12324a">
+  <meta name="description" content="Boutique en ligne de la fédération : architecture, interfaces, cycle de maintenance et lien avec les compétences du BUT GMP.">
+  <title>Service informatique de la fédération — Portfolio BUT GMP</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body data-nav="scoutisme.html">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">GMP</span><span data-site="name">Jean-Baptiste Combet</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="scoutisme.html">Scoutisme</a>
+        <a href="competences.html">Compétences</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="profil.html">Profil</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <nav class="breadcrumb" aria-label="Fil d'Ariane"><div class="wrap"><ol><li><a href="index.html">Accueil</a></li><li><a href="scoutisme.html">Scoutisme</a></li><li aria-current="page">Service informatique</li></ol></div></nav>
+    <div class="wrap page-title">
+      <span class="kicker">Scoutisme · Service informatique de la fédération</span>
+      <h1>Une boutique en ligne, de la conception à la maintenance</h1>
+      <p>Le service informatique de la fédération scoute développe et maintient ses outils numériques. Cette page présente l'un d'eux, la boutique en ligne, d'après son guide de maintenance. Aucun accès, secret ni donnée interne n'est publié ici.</p>
+      <p><span class="todo">À compléter : mon rôle exact, depuis quand, avec qui.</span></p>
+    </div>
+
+    <section id="boutique" style="padding-top:1rem">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">01 · Conception</span><h2>Architecture</h2><p>Une application web sur Google Apps Script : un classeur Google Sheets joue le rôle de base de données, Drive stocke les documents (bordereaux, catalogues, images), HelloAsso encaisse les paiements par carte et Mondial Relay propose la livraison en point relais.</p></div>
+        <p class="links ctx"><span>Compétences <a class="chip" href="competences.html?c=C1#matrice">C1</a> <a class="chip" href="competences.html?c=C2#matrice">C2</a></span> <span>Situations <a class="chip situation" href="competences.html?s=BE#matrice">BE</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span> <a href="realisations.html#boutique-gdb-conception">Voir la preuve</a> · <a href="competences.html#row-boutique-gdb-conception">Dans la matrice</a></p>
+        <figure class="diagram"><svg class="arch" viewBox="0 0 920 400" role="img" aria-labelledby="arch-t arch-d">
+          <title id="arch-t">Architecture de la boutique en ligne</title>
+          <desc id="arch-d">Trois interfaces (client, vendeur, administrateur) accèdent à une application web Google Apps Script, qui s'appuie sur Google Sheets, Google Drive, HelloAsso, Mondial Relay et un assistant IA.</desc>
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#12324a"/></marker></defs>
+          <g class="lines" marker-end="url(#ah)">
+            <path d="M210 90H330"/><path d="M210 180H330"/><path d="M210 270H330"/>
+            <path d="M570 160H690" /><path d="M570 190H690"/><path d="M570 220H690"/><path d="M570 120H690"/><path d="M570 250H690"/>
+          </g>
+          <g class="box"><rect x="20" y="60" width="190" height="60" rx="6"/><rect x="20" y="150" width="190" height="60" rx="6"/><rect x="20" y="240" width="190" height="60" rx="6"/></g>
+          <g class="lbl"><text x="115" y="96" text-anchor="middle">Client</text><text x="115" y="186" text-anchor="middle">Vendeur</text><text x="115" y="276" text-anchor="middle">Administrateur</text></g>
+          <rect class="core" x="330" y="80" width="240" height="220" rx="8"/>
+          <g class="lbl light"><text x="450" y="170" text-anchor="middle">Application web</text><text x="450" y="195" text-anchor="middle">Google Apps Script</text><text class="sub" x="450" y="230" text-anchor="middle">51 fichiers servis</text></g>
+          <g class="box"><rect x="690" y="92" width="210" height="56" rx="6"/><rect x="690" y="152" width="210" height="56" rx="6"/><rect x="690" y="212" width="210" height="56" rx="6"/><rect x="690" y="272" width="210" height="56" rx="6"/><rect x="690" y="332" width="210" height="56" rx="6"/></g>
+          <g class="lbl small"><text x="795" y="116" text-anchor="middle">Google Sheets</text><text class="sub" x="795" y="136" text-anchor="middle">base de données</text>
+            <text x="795" y="176" text-anchor="middle">Google Drive</text><text class="sub" x="795" y="196" text-anchor="middle">documents et images</text>
+            <text x="795" y="236" text-anchor="middle">HelloAsso</text><text class="sub" x="795" y="256" text-anchor="middle">paiement par carte</text>
+            <text x="795" y="296" text-anchor="middle">Mondial Relay</text><text class="sub" x="795" y="316" text-anchor="middle">livraison en point relais</text>
+            <text x="795" y="356" text-anchor="middle">ChatGDB</text><text class="sub" x="795" y="376" text-anchor="middle">assistant IA intégré</text></g>
+        </svg><figcaption>Architecture simplifiée de la boutique (schéma réalisé à partir du guide de maintenance).</figcaption></figure>
+        <div class="figures" style="margin-top:2rem">
+          <div><b>3</b><span>interfaces : client, vendeur, administrateur</span></div>
+          <div><b>51</b><span>fichiers servis par le déploiement</span></div>
+          <div><b>2</b><span>services externes intégrés : paiement, livraison</span></div>
+          <div><b>200</b><span>versions maximum par projet Apps Script</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="utilisateurs">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">02 · Besoin</span><h2>Trois types d'utilisateurs, trois interfaces</h2><p>Chaque profil a ses écrans et ses droits : les fonctions sensibles sont protégées côté serveur, et la connexion peut se faire avec un compte Google.</p></div>
+        <div class="cards">
+          <article class="card"><span class="tag">Interface 1</span><h3>Client</h3><p>Parcourir le catalogue, commander, choisir le paiement et la livraison, suivre sa commande.</p></article>
+          <article class="card"><span class="tag">Interface 2</span><h3>Vendeur</h3><p>Traiter les commandes, préparer les colis, gérer les ruptures, régler paiement et livraison.</p></article>
+          <article class="card"><span class="tag">Interface 3</span><h3>Administrateur</h3><p>Paramétrer la boutique, gérer les accès et les réglages métier, piloter les statistiques.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cycle">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">03 · Exploitation</span><h2>Cycle de développement et de publication</h2><p>La maintenance suit une procédure écrite, pour que le projet reste transmissible.</p></div>
+        <p class="links ctx"><span>Compétences <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip" href="competences.html?c=C4#matrice">C4</a></span> <span>Situations <a class="chip situation" href="competences.html?s=BM#matrice">BM</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span> <a href="realisations.html#boutique-gdb-maintenance">Voir la preuve</a> · <a href="competences.html#row-boutique-gdb-maintenance">Dans la matrice</a></p>
+        <ol class="steps-list">
+          <li><strong>Modifier</strong> le code sur une branche de travail.</li>
+          <li><strong>Vérifier</strong> la syntaxe et la cohérence (carte des fichiers, registre des fonctions).</li>
+          <li><strong>Tester</strong> : tests automatisés côté serveur.</li>
+          <li><strong>Prévisualiser</strong> en local, sans déployer.</li>
+          <li><strong>Déployer</strong> sur l'environnement de développement, sans créer de version.</li>
+          <li><strong>Publier</strong> une version, avec une description, pour mettre la production à jour.</li>
+        </ol>
+        <p><strong>Règle d'économie.</strong> Apps Script limite chaque projet à 200 versions : on regroupe les modifications d'un lot dans une seule publication, sauf correctif critique.</p>
+      </div>
+    </section>
+
+    <section class="band" id="lien-gmp">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">04 · Lien avec le GMP</span><h2>La même démarche qu'en production</h2><p>Un outil numérique suit un cycle de vie comme un produit mécanique. Chaque compétence du BUT se retrouve ici.</p></div>
+        <div class="table-scroll"><table>
+          <thead><tr><th scope="col">Compétence</th><th scope="col">Dans la boutique</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a class="chip" href="competences.html?c=C1#matrice">C1</a> Spécifier</th><td>Identifier trois profils d'utilisateurs et leurs besoins (commander, traiter, administrer).</td></tr>
+            <tr><th scope="row"><a class="chip" href="competences.html?c=C2#matrice">C2</a> Développer</th><td>Choisir une architecture et des services adaptés aux moyens d'une association (base de données tableur, paiement, livraison).</td></tr>
+            <tr><th scope="row"><a class="chip" href="competences.html?c=C3#matrice">C3</a> Réaliser</th><td>Développer les écrans et les fonctions, tester, mettre en production par versions.</td></tr>
+            <tr><th scope="row"><a class="chip" href="competences.html?c=C4#matrice">C4</a> Exploiter</th><td>Documenter, maintenir, suivre les versions et les retours des utilisateurs.</td></tr>
+          </tbody></table></div>
+        <p class="links" style="margin-top:1rem"><a href="competences.html?d=informatique#matrice">Matrice filtrée sur le service informatique →</a> · <a href="scoutisme.html">Retour au scoutisme</a> · <a href="projet-tente.html">Voir aussi le froissartage</a></p>
+      </div>
+    </section>
+
+    <section id="preuves">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">Preuves associées</span><h2>Réalisations du service informatique</h2></div>
+        <div data-proofs-domain="informatique"></div>
+      </div>
+    </section>
+</main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="sitemap" aria-label="Plan du site">
+        <div><h2>Pages</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="scoutisme.html">Scoutisme</a></li><li><a href="projet-tente.html">Froissartage : la tente</a></li><li><a href="service-informatique.html">Service informatique</a></li><li><a href="competences.html">Matrice des compétences</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="profil.html">Profil</a></li></ul></div>
+        <div><h2>Par compétence</h2><ul><li><a href="competences.html?c=C1#matrice">C1 · Spécifier</a></li><li><a href="competences.html?c=C2#matrice">C2 · Développer</a></li><li><a href="competences.html?c=C3#matrice">C3 · Réaliser</a></li><li><a href="competences.html?c=C4#matrice">C4 · Exploiter</a></li></ul></div>
+        <div><h2>Par situation</h2><ul><li><a href="competences.html?s=BE#matrice">BE · Bureau d'études</a></li><li><a href="competences.html?s=BM#matrice">BM · Bureau des méthodes</a></li><li><a href="competences.html?s=OPI#matrice">OPI · Organisation industrielle</a></li></ul></div>
+        <div><h2>Par domaine</h2><ul><li><a href="realisations.html?d=scoutisme">Scoutisme</a></li><li><a href="realisations.html?d=froissartage">Froissartage</a></li><li><a href="realisations.html?d=informatique">Service informatique</a></li><li><a href="realisations.html?d=but">BUT GMP</a></li></ul></div>
+      </nav>
+      <div class="foot-line">
+        <span>Portfolio BUT Génie mécanique et productique · <span data-site="updated">2026</span></span>
+        <button id="print-button" type="button">Imprimer / enregistrer en PDF</button>
+      </div>
+    </div>
+  </footer>
+    <script type="module" src="assets/js/domain-proofs.js"></script>
+</body>
+</html>

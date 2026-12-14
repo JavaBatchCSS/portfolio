@@ -1,61 +1,301 @@
 [
   {
-    "id":"tente-modele-3d","year":2025,"period":"2025","origin":"avant-but",
-    "ue":"Avant BUT · Scoutisme (froissartage)","context":"Projet de camp : tente 8 places, version D",
-    "title":"Modélisation 3D de la tente 8 places",
-    "summary":"Modèle numérique complet de la structure en bois rond réalisé sous FreeCAD, avec points de vue normalisés (iso, face, dessus…) et export X3D consultable en 3D dans le navigateur.",
-    "role":"À compléter : ce que j'ai modélisé moi-même.",
-    "competencies":["C2","C3"],"situations":["BE"],
-    "images":["fiche-montage"],"alt":{"fiche-montage":"Fiche de montage en 16 vues isométriques de la structure de la tente."},
-    "docs":[{"label":"Fiche de montage (PDF)","href":"assets/docs/fiche-montage-tente-2025.pdf"}],
-    "link":"projet-tente.html#modele-3d",
-    "reflection":"À compléter : difficultés rencontrées, ce que je referais autrement."
+    "id": "tente-modele-3d",
+    "year": 2025,
+    "period": "2025",
+    "ue": "Scoutisme · Froissartage",
+    "context": "Projet de camp : tente 8 places, version D",
+    "title": "Modélisation 3D de la tente 8 places",
+    "summary": "Modèle numérique complet de la structure en bois rond réalisé sous FreeCAD, avec points de vue normalisés (iso, face, dessus…) et export X3D consultable en 3D dans le navigateur.",
+    "role": "À compléter : ce que j'ai modélisé moi-même.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "fiche-montage"
+    ],
+    "alt": {
+      "fiche-montage": "Fiche de montage en 16 vues isométriques de la structure de la tente."
+    },
+    "docs": [
+      {
+        "label": "Fiche de montage (PDF)",
+        "href": "assets/docs/fiche-montage-tente-2025.pdf"
+      }
+    ],
+    "link": "projet-tente.html#modele-3d",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "domain": "froissartage"
   },
   {
-    "id":"tente-liste-pieces","year":2025,"period":"2025","origin":"avant-but",
-    "ue":"Avant BUT · Scoutisme (froissartage)","context":"Projet de camp : tente 8 places, version D",
-    "title":"Liste des pièces et gamme de coupe et d'usinage",
-    "summary":"14 références, 39 pièces, 81,4 m de bois rond. Pour chaque référence : quantité, longueur, plage de diamètre, précision de coupe (exacte à ± 15 cm) et usinages (tenons sciés, mi-bois, trous de tarière, fendage).",
-    "role":"À compléter : ma part dans la définition des pièces.",
-    "competencies":["C2","C3"],"situations":["BM"],
-    "images":[],"alt":{},
-    "docs":[{"label":"Liste des pièces (PDF)","href":"assets/docs/liste-pieces-detachees-tente-2025.pdf"},{"label":"Classeur Excel (coupe, usinage, assemblage)","href":"assets/docs/liste-pieces-tente-2025.xlsx"}],
-    "link":"projet-tente.html#pieces",
-    "reflection":"À compléter : comment les tolérances ont été choisies."
+    "id": "tente-liste-pieces",
+    "year": 2025,
+    "period": "2025",
+    "ue": "Scoutisme · Froissartage",
+    "context": "Projet de camp : tente 8 places, version D",
+    "title": "Liste des pièces et gamme de coupe et d'usinage",
+    "summary": "14 références, 39 pièces, 81,4 m de bois rond. Pour chaque référence : quantité, longueur, plage de diamètre, précision de coupe (exacte à ± 15 cm) et usinages (tenons sciés, mi-bois, trous de tarière, fendage).",
+    "role": "À compléter : ma part dans la définition des pièces.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BM"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [
+      {
+        "label": "Liste des pièces (PDF)",
+        "href": "assets/docs/liste-pieces-detachees-tente-2025.pdf"
+      },
+      {
+        "label": "Classeur Excel (coupe, usinage, assemblage)",
+        "href": "assets/docs/liste-pieces-tente-2025.xlsx"
+      }
+    ],
+    "link": "projet-tente.html#pieces",
+    "reflection": "À compléter : comment les tolérances ont été choisies.",
+    "domain": "froissartage"
   },
   {
-    "id":"tente-gamme-assemblage","year":2025,"period":"2025","origin":"avant-but",
-    "ue":"Avant BUT · Scoutisme (froissartage)","context":"Projet de camp : tente 8 places, version D",
-    "title":"Gamme d'assemblage en 16 étapes",
-    "summary":"Séquence de montage : sous-ensembles, symétrie centrale, pièces ajoutées à chaque étape (4, 5, 9, 18 … 39 pièces cumulées), puis pose du paraboloïde hyperbolique (PH) ; vérification par recoupement des quantités par référence.",
-    "role":"À compléter.",
-    "competencies":["C2","C3"],"situations":["BM"],
-    "images":["fiche-montage"],"alt":{"fiche-montage":"Les 16 étapes de montage, de la première traverse à la structure complète."},
-    "docs":[{"label":"Fiche de montage (PDF)","href":"assets/docs/fiche-montage-tente-2025.pdf"}],
-    "link":"projet-tente.html#assemblage",
-    "reflection":"À compléter."
+    "id": "tente-gamme-assemblage",
+    "year": 2025,
+    "period": "2025",
+    "ue": "Scoutisme · Froissartage",
+    "context": "Projet de camp : tente 8 places, version D",
+    "title": "Gamme d'assemblage en 16 étapes",
+    "summary": "Séquence de montage : sous-ensembles, symétrie centrale, pièces ajoutées à chaque étape (4, 5, 9, 18 … 39 pièces cumulées), puis pose du paraboloïde hyperbolique (PH) ; vérification par recoupement des quantités par référence.",
+    "role": "À compléter.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BM"
+    ],
+    "images": [
+      "fiche-montage"
+    ],
+    "alt": {
+      "fiche-montage": "Les 16 étapes de montage, de la première traverse à la structure complète."
+    },
+    "docs": [
+      {
+        "label": "Fiche de montage (PDF)",
+        "href": "assets/docs/fiche-montage-tente-2025.pdf"
+      }
+    ],
+    "link": "projet-tente.html#assemblage",
+    "reflection": "À compléter.",
+    "domain": "froissartage"
   },
   {
-    "id":"tente-realisation","year":2025,"period":"2025","origin":"avant-but",
-    "ue":"Avant BUT · Scoutisme (froissartage)","context":"Camp scout : réalisation de la tente",
-    "title":"Réalisation sur le terrain et organisation du chantier",
-    "summary":"Coupe, usinage (scie, tarière, couteau) et assemblage par ligatures de la tente et de son mobilier, en équipe, avec des moyens limités et des règles de sécurité.",
-    "role":"À compléter : mon rôle dans l'équipe.",
-    "competencies":["C3","C4"],"situations":["BM","OPI"],
-    "images":["tente-baches","couchages","chantier-table"],
-    "alt":{"tente-baches":"Tente en bois rond recouverte d'une bâche, deux couchages surélevés dessous.","couchages":"Intérieur de la tente : couchages surélevés et bagages, structure ligaturée.","chantier-table":"Chantier : table en cours de fabrication, débit des rondins au sol."},
-    "docs":[],"link":"projet-tente.html#realisation",
-    "reflection":"À compléter : bilan du camp, ce qui a bien ou mal fonctionné."
+    "id": "tente-realisation",
+    "year": 2025,
+    "period": "2025",
+    "ue": "Scoutisme · Froissartage",
+    "context": "Camp scout : réalisation de la tente",
+    "title": "Réalisation sur le terrain et organisation du chantier",
+    "summary": "Coupe, usinage (scie, tarière, couteau) et assemblage par ligatures de la tente et de son mobilier, en équipe, avec des moyens limités et des règles de sécurité.",
+    "role": "À compléter : mon rôle dans l'équipe.",
+    "competencies": [
+      "C3",
+      "C4"
+    ],
+    "situations": [
+      "BM",
+      "OPI"
+    ],
+    "images": [
+      "tente-baches",
+      "couchages",
+      "chantier-table"
+    ],
+    "alt": {
+      "tente-baches": "Tente en bois rond recouverte d'une bâche, deux couchages surélevés dessous.",
+      "couchages": "Intérieur de la tente : couchages surélevés et bagages, structure ligaturée.",
+      "chantier-table": "Chantier : table en cours de fabrication, débit des rondins au sol."
+    },
+    "docs": [],
+    "link": "projet-tente.html#realisation",
+    "reflection": "À compléter : bilan du camp, ce qui a bien ou mal fonctionné.",
+    "domain": "froissartage"
   },
   {
-    "id":"mobilier-camp","year":2025,"period":"2025","origin":"avant-but",
-    "ue":"Avant BUT · Scoutisme (froissartage)","context":"Camp scout : mobilier",
-    "title":"Mobilier de camp en bois rond",
-    "summary":"Table à plateau en lattes et lits surélevés, assemblés par ligatures et entailles : dimensionner, choisir les pièces dans la matière disponible, assembler sans quincaillerie.",
-    "role":"À compléter.",
-    "competencies":["C2","C3"],"situations":["BE","BM"],
-    "images":["table-finie"],"alt":{"table-finie":"Table de camp à plateau en lattes, montée sur des pieds croisés en bois rond."},
-    "docs":[],"link":"realisations.html",
-    "reflection":"À compléter."
+    "id": "tente-2026-plans",
+    "year": 2026,
+    "period": "2026",
+    "ue": "Scoutisme · Froissartage",
+    "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
+    "title": "Plans de définition de la tente 2026 (vue d'ensemble et cotation)",
+    "summary": "Deux planches au cartouche normalisé (dessinateur, échelle 1:20 et 1:40, format A4, version 1) : une vue d'ensemble de la structure et une planche de cotation fonctionnelle (hauteurs, largeurs, entraxes, longueurs de pièces). Client : la patrouille du Cerf.",
+    "role": "Dessinateur de la tente : modèle 3D et mise en plan.",
+    "competencies": [
+      "C1",
+      "C3"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "plan-2026-globale",
+      "plan-2026-mesures"
+    ],
+    "alt": {
+      "plan-2026-globale": "Plan 2026 : vue d'ensemble de la structure de la tente avec cartouche.",
+      "plan-2026-mesures": "Plan 2026 : cotation des hauteurs, largeurs et longueurs de la structure."
+    },
+    "docs": [
+      {
+        "label": "Plan, vue d'ensemble (PDF)",
+        "href": "assets/docs/plan-tente-2026-vue-globale.pdf"
+      },
+      {
+        "label": "Plan, cotation (PDF)",
+        "href": "assets/docs/plan-tente-2026-cotation.pdf"
+      }
+    ],
+    "link": "projet-tente.html#generation-2026",
+    "reflection": "À compléter : ce que la mise en plan m'a appris sur la cotation fonctionnelle.",
+    "domain": "froissartage"
+  },
+  {
+    "id": "tente-2026-decoupes",
+    "year": 2026,
+    "period": "2026",
+    "ue": "Scoutisme · Froissartage",
+    "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
+    "title": "Liste de débit 2026 : 42 pièces, 74,8 m de bois rond",
+    "summary": "Tableau de débit de la version 2026 : dix références (pieds, équerres fendues, traverses de plusieurs longueurs) avec longueur, plage de section et quantité, plus les faîtières à ajuster sur place.",
+    "role": "À compléter : établissement de la liste, repérage des variantes.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BM"
+    ],
+    "images": [
+      "decoupe-12"
+    ],
+    "alt": {
+      "decoupe-12": "Schéma de la structure avec les références de pièces à découper."
+    },
+    "docs": [],
+    "link": "projet-tente.html#debit-2026",
+    "reflection": "À compléter.",
+    "domain": "froissartage"
+  },
+  {
+    "id": "tente-2026-evolution",
+    "year": 2026,
+    "period": "2026",
+    "ue": "Scoutisme · Froissartage",
+    "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
+    "title": "Évolution du projet : de la version D à la V2.0 « fermée »",
+    "summary": "Suite de modèles FreeCAD montrant l'évolution de la conception, des deux demi-structures initiales à la version V2.0 « fermée », avec export X3D consultable en 3D dans le navigateur.",
+    "role": "À compléter : choix de conception retenus et raisons.",
+    "competencies": [
+      "C1",
+      "C4"
+    ],
+    "situations": [
+      "BE",
+      "OPI"
+    ],
+    "images": [
+      "evolution-02",
+      "evolution-06"
+    ],
+    "alt": {
+      "evolution-02": "Modèle 3D : structure assemblée, vue de face.",
+      "evolution-06": "Modèle 3D : structure complète en vue plongeante."
+    },
+    "docs": [],
+    "link": "projet-tente.html#evolution-2026",
+    "reflection": "À compléter : ce qui a motivé chaque évolution.",
+    "domain": "froissartage"
+  },
+  {
+    "id": "mobilier-camp",
+    "year": 2025,
+    "period": "2025",
+    "ue": "Scoutisme · Froissartage",
+    "context": "Camp scout : mobilier",
+    "title": "Mobilier de camp en bois rond",
+    "summary": "Table à plateau en lattes et lits surélevés, assemblés par ligatures et entailles : dimensionner, choisir les pièces dans la matière disponible, assembler sans quincaillerie.",
+    "role": "À compléter.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BE",
+      "BM"
+    ],
+    "images": [
+      "table-finie"
+    ],
+    "alt": {
+      "table-finie": "Table de camp à plateau en lattes, montée sur des pieds croisés en bois rond."
+    },
+    "docs": [],
+    "link": "projet-tente.html#realisation",
+    "reflection": "À compléter.",
+    "domain": "froissartage"
+  },
+  {
+    "id": "boutique-gdb-conception",
+    "year": 2026,
+    "period": "2026",
+    "domain": "informatique",
+    "ue": "Scoutisme · Service informatique de la fédération",
+    "context": "Boutique en ligne de la fédération (« Boutique GDB »)",
+    "title": "Boutique en ligne de la fédération : architecture et interfaces",
+    "summary": "Application web sur Google Apps Script : un classeur Google Sheets sert de base de données, Drive stocke documents et images, le paiement par carte passe par HelloAsso et la livraison en point relais par Mondial Relay. Trois interfaces (client, vendeur, administrateur) aux droits distincts, et un assistant IA intégré.",
+    "role": "À compléter : ma part dans la conception et le développement.",
+    "competencies": [
+      "C1",
+      "C2"
+    ],
+    "situations": [
+      "BE",
+      "OPI"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "link": "service-informatique.html#boutique",
+    "reflection": "À compléter."
+  },
+  {
+    "id": "boutique-gdb-maintenance",
+    "year": 2026,
+    "period": "2026",
+    "domain": "informatique",
+    "ue": "Scoutisme · Service informatique de la fédération",
+    "context": "Boutique en ligne de la fédération (« Boutique GDB »)",
+    "title": "Maintenance, tests et déploiement versionné de la boutique",
+    "summary": "Application de 51 fichiers servis, maintenue par un cycle écrit : modification, vérification de cohérence, tests automatisés, aperçu local sans déployer, déploiement de développement, puis publication d'une version. Guide de maintenance rédigé pour transmettre le projet.",
+    "role": "À compléter : ma part dans la maintenance et la documentation.",
+    "competencies": [
+      "C3",
+      "C4"
+    ],
+    "situations": [
+      "BM",
+      "OPI"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "link": "service-informatique.html#cycle",
+    "reflection": "À compléter."
   }
 ]

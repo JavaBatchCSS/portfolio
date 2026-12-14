@@ -1,12 +1,7 @@
-import { $$, fmt, loadJSON } from "./lib.js";
+import { $$, loadJSON } from "./lib.js";
 
 try {
-  const [pieces, steps] = await Promise.all([loadJSON("pieces"), loadJSON("assemblage")]);
-  const values = {
-    refs: String(pieces.length),
-    pieces: String(pieces.reduce((s, p) => s + p.qty, 0)),
-    length: fmt(pieces.reduce((s, p) => s + p.qty * p.length, 0)),
-    steps: String(steps.length),
-  };
-  $$("[data-fig]").forEach((el) => { el.textContent = values[el.dataset.fig]; });
+  const preuves = await loadJSON("preuves");
+  const values = { proofs: String(preuves.length) };
+  $$("[data-fig]").forEach((el) => { el.textContent = values[el.dataset.fig] ?? el.textContent; });
 } catch (error) { console.error(error); }

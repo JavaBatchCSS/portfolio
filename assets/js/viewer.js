@@ -1,40 +1,73 @@
 import { $, $$ } from "./lib.js";
 
-// Points de vue repris de l'export FreeCAD (unités : mm)
-const VIEWS = {
-  iso:   { label: "Isométrique", position: "6260.55 -6965.55 10445.4", orientation: "0.742906 0.307722 0.594473 1.21712" },
-  front: { label: "Face",        position: "-2405 -13309.2 1779.89",  orientation: "1 0 0 1.5708" },
-  right: { label: "Droite",      position: "12604.2 1700 1779.89",    orientation: "0.57735 0.57735 0.57735 2.0944" },
-  top:   { label: "Dessus",      position: "-2405 1700 16789.1",      orientation: "0 0 1 0" },
+// Points de vue repris des exports FreeCAD (unités : mm). Un modèle = un fichier X3D + son centre + ses vues.
+const MODELS = {
+  "2025": {
+    label: "Version D (2025)", file: "assets/3d/tente-2025.x3d", center: "-2405 1700 1779.89",
+    views: {
+      iso:   { label: "Isométrique", position: "6260.55 -6965.55 10445.4", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face",        position: "-2405 -13309.2 1779.89",  orientation: "1 0 0 1.5708" },
+      right: { label: "Droite",      position: "12604.2 1700 1779.89",    orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top:   { label: "Dessus",      position: "-2405 1700 16789.1",      orientation: "0 0 1 0" },
+    },
+  },
+  "2026-ouverte": {
+    label: "V2.0 ouverte (2026)", file: "assets/3d/tente-2026-ouverte.x3d", center: "-350 -553.167 1509.93",
+    views: {
+      iso:   { label: "Isométrique", position: "4618.2 -5521.36 6478.12", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face",        position: "-350 -9158.34 1509.93",   orientation: "1 0 0 1.5708" },
+      right: { label: "Droite",      position: "8255.17 -553.167 1509.93", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top:   { label: "Dessus",      position: "-350 -553.167 10115.1",   orientation: "0 0 1 0" },
+    },
+  },
+  "2026-fermee": {
+    label: "V2.0 fermée (2026)", file: "assets/3d/tente-2026-fermee.x3d", center: "-350 -1828.35 1509.93",
+    views: {
+      iso:   { label: "Isométrique", position: "5679.68 -7858.03 7539.6", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face",        position: "-350 -12272.1 1509.93",   orientation: "1 0 0 1.5708" },
+      right: { label: "Droite",      position: "10093.7 -1828.35 1509.93", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top:   { label: "Dessus",      position: "-350 -1828.35 11953.6",   orientation: "0 0 1 0" },
+    },
+  },
 };
-const CENTER = "-2405 1700 1779.89";
 const ZOOM = 0.62; // rapproche la caméra du centre pour que la tente remplisse la fenêtre
-const closer = (position) => {
-  const c = CENTER.split(" ").map(Number);
+const closer = (position, center) => {
+  const c = center.split(" ").map(Number);
   return position.split(" ").map(Number).map((v, i) => (c[i] + (v - c[i]) * ZOOM).toFixed(1)).join(" ");
 };
 
 const box = $("#viewer-box");
 const button = $("#load-3d");
 const bar = $("#viewer-bar");
+const select = $("#model-select");
+let scriptLoaded = false;
 
 const loadScript = (src) => new Promise((resolve, reject) => {
   const s = document.createElement("script");
   s.src = src; s.onload = resolve; s.onerror = reject; document.head.append(s);
 });
 
+const sceneFor = (key) => {
+  const m = MODELS[key];
+  return `<x3d id="x3d" aria-label="Modèle 3D interactif de la tente, ${m.label}"><scene>
+    <navigationinfo type='"examine" "any"'></navigationinfo>
+    <background skycolor="0.93 0.95 0.96"></background>
+    ${Object.entries(m.views).map(([id, v]) => `<viewpoint id="vp-${id}" centerofrotation="${m.center}" position="${closer(v.position, m.center)}" orientation="${v.orientation}" fieldofview="0.9" description="${v.label}"></viewpoint>`).join("")}
+    <inline url="${m.file}" namespacename="tente"></inline></scene></x3d>`;
+};
+
+const show = async (key) => {
+  box.innerHTML = sceneFor(key);
+  if (!scriptLoaded) { await loadScript("assets/vendor/x3dom/x3dom.js"); scriptLoaded = true; }
+  window.x3dom?.reload?.();
+};
+
 button?.addEventListener("click", async () => {
   button.disabled = true; button.textContent = "Chargement du modèle…";
   try {
     const css = document.createElement("link");
     css.rel = "stylesheet"; css.href = "assets/vendor/x3dom/x3dom.css"; document.head.append(css);
-    box.innerHTML = `<x3d id="x3d" aria-label="Modèle 3D interactif de la tente 8 places"><scene>
-      <navigationinfo type='"examine" "any"'></navigationinfo>
-      <background skycolor="0.93 0.95 0.96"></background>
-      ${Object.entries(VIEWS).map(([id, v]) => `<viewpoint id="vp-${id}" centerofrotation="${CENTER}" position="${closer(v.position)}" orientation="${v.orientation}" fieldofview="0.9" description="${v.label}"></viewpoint>`).join("")}
-      <inline url="assets/3d/tente.x3d" namespacename="tente"></inline></scene></x3d>`;
-    await loadScript("assets/vendor/x3dom/x3dom.js");
-    window.x3dom?.reload?.();
+    await show(select?.value ?? "2025");
     bar.hidden = false;
   } catch (error) {
     console.error(error);
@@ -42,7 +75,8 @@ button?.addEventListener("click", async () => {
   }
 });
 
+select?.addEventListener("change", () => { if (!bar.hidden) show(select.value).catch(console.error); });
+
 $$("[data-view]", bar).forEach((b) => b.addEventListener("click", () => {
-  const vp = document.getElementById(`vp-${b.dataset.view}`);
-  vp?.setAttribute("set_bind", "true");
+  document.getElementById(`vp-${b.dataset.view}`)?.setAttribute("set_bind", "true");
 }));

@@ -1,0 +1,101 @@
+[
+ {
+  "id": "G-PIEDS",
+  "ref": "Grands pieds",
+  "length": 3.2,
+  "section": "10 - 20",
+  "qty": 2,
+  "note": null,
+  "cut": 6.4
+ },
+ {
+  "id": "P-PIEDS",
+  "ref": "Petits pieds",
+  "length": 1.8,
+  "section": "10 - 15",
+  "qty": 8,
+  "note": null,
+  "cut": 14.4
+ },
+ {
+  "id": "EQUERRES",
+  "ref": "Équerres",
+  "length": 1.0,
+  "section": "8 - 15",
+  "qty": 8,
+  "note": "fendues",
+  "cut": 8.0
+ },
+ {
+  "id": "G-TRAV",
+  "ref": "Grandes traverses",
+  "length": 3.0,
+  "section": "8 - 15",
+  "qty": 2,
+  "note": null,
+  "cut": 6.0
+ },
+ {
+  "id": "G-TRAV-S",
+  "ref": "Grandes traverses*",
+  "length": 3.3,
+  "section": "8 - 15",
+  "qty": 2,
+  "note": null,
+  "cut": 6.6
+ },
+ {
+  "id": "M-TRAV",
+  "ref": "Traverses moyennes",
+  "length": 2.3,
+  "section": "8 - 15",
+  "qty": 4,
+  "note": null,
+  "cut": 9.2
+ },
+ {
+  "id": "S-TRAV",
+  "ref": "Traverses simples",
+  "length": 2.0,
+  "section": "8 - 15",
+  "qty": 6,
+  "note": null,
+  "cut": 12.0
+ },
+ {
+  "id": "S-TRAV-S",
+  "ref": "Traverses simples*",
+  "length": 2.3,
+  "section": "8 - 15",
+  "qty": 2,
+  "note": null,
+  "cut": 4.6
+ },
+ {
+  "id": "P-TRAV",
+  "ref": "Petites traverses",
+  "length": 0.8,
+  "section": "6 - 15",
+  "qty": 4,
+  "note": null,
+  "cut": 3.2
+ },
+ {
+  "id": "P-TRAV-S",
+  "ref": "Petites traverses*",
+  "length": 1.1,
+  "section": "6 - 15",
+  "qty": 4,
+  "note": null,
+  "cut": 4.4
+ },
+ {
+  "id": "FAITIERES",
+  "ref": "Faîtières",
+  "length": null,
+  "section": "2 - 10",
+  "qty": null,
+  "note": "à ajuster sur place",
+  "cut": null
+ }
+]

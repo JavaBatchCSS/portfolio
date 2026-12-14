@@ -1,7 +1,9 @@
 import { $, $$, loadJSON, esc } from "./lib.js";
 
 const page = location.pathname.split("/").pop() || "index.html";
-$$(".site-nav a").forEach((a) => { if (a.getAttribute("href") === page) a.setAttribute("aria-current", "page"); });
+// Les pages d'un domaine (tente, service informatique) activent l'entrée « Scoutisme » du menu.
+const section = document.body.dataset.nav || page;
+$$(".site-nav a").forEach((a) => { if (a.getAttribute("href") === section) a.setAttribute("aria-current", section === page ? "page" : "true"); });
 
 const toggle = $(".menu-toggle");
 const nav = $("#navigation");
