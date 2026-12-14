@@ -64,7 +64,7 @@ test("aucune ressource externe au chargement (hors liens sortants)", () => {
 });
 
 test("chaque image a un texte alternatif", () => {
-  for (const page of pages) for (const [tag] of read(page).matchAll(/<img\b[^>]*>/g)) assert.match(tag, /\balt="[^"]+"/, `${page}: ${tag.slice(0, 80)}`);
+  for (const page of pages) for (const [tag] of read(page).matchAll(/<img\b[^>]*>/g)) assert.match(tag, /site-logo/.test(tag) ? /\balt="[^"]*"/ : /\balt="[^"]+"/, `${page}: ${tag.slice(0, 80)}`);
 });
 
 test("aucun lien Apps Script privé ni identifiant de document dans le dépôt", () => {

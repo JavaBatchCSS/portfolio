@@ -531,3 +531,8 @@ section[id] { scroll-margin-top: 4.2rem; }
   .matrix td.mark.on { padding: 0; width: auto; }
   .table-scroll { max-width: 100%; }
 }
+
+/* Nom à côté du logo, sur ordinateur */
+.brand { gap: .9rem; }
+.brand-name { color: #fff; font: 600 1.35rem var(--display); letter-spacing: .02em; white-space: nowrap; }
+@media (max-width: 960px) { .brand-name { display: none; } }
