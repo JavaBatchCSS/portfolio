@@ -51,3 +51,15 @@ try {
   }, { rootMargin: "-30% 0px -60% 0px" });
   secs.forEach((s) => io.observe(s));
 })();
+
+// Contact : GitHub et CV (bouton inactif tant que le PDF n'existe pas)
+(async () => {
+  try {
+    const site = await loadJSON("site");
+    $$("[data-site-github]").forEach((el) => { if (site.github) { el.href = site.github; el.rel = "me"; } });
+    $$("[data-site-cv]").forEach((el) => {
+      if (site.cv) el.innerHTML = `<a class="btn" href="${esc(site.cv)}" download>Télécharger mon CV (PDF)</a>`;
+      else el.innerHTML = '<span class="btn btn-off" aria-disabled="true">CV en PDF : bientôt disponible</span>';
+    });
+  } catch (error) { console.error(error); }
+})();

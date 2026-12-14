@@ -34,7 +34,7 @@
     <div class="wrap page-title">
       <span class="kicker">Informatique · Service informatique de la fédération</span>
       <h1>Une boutique en ligne, de la conception à la maintenance</h1>
-      <p>Le service informatique de la fédération développe et entretient ses outils en ligne. Je détaille ici la boutique, à partir de son guide de maintenance, puis je présente les autres outils. Rien de confidentiel n'est publié : ni accès, ni secret, ni donnée interne.</p>
+      <p>Le service informatique de la fédération développe et entretient ses outils en ligne. Je détaille la boutique, à partir de son guide de maintenance, puis deux autres outils. Rien de confidentiel n'est publié : ni accès, ni secret, ni donnée interne.</p>
       <p><span class="todo">À compléter : mon rôle exact, depuis quand, avec qui.</span></p>
     </div>
     <div class="wrap"><aside class="cartouche" aria-label="Repères de la page">
@@ -117,15 +117,31 @@
       </div>
     </section>
 
-    <section class="band" id="outils">
+    <section id="outils">
       <div class="wrap">
-        <div class="section-head"><span class="kicker">05 · Autres outils</span><h2>Les autres outils du service</h2><p>Chaque outil aura ses captures d'écran. Les images arrivent avec mes textes.</p></div>
-        <div class="cards">
-          <article class="card"><span class="tag">Outil</span><h3>Boutique GDB</h3><p>Captures des trois interfaces (client, vendeur, administrateur).</p><div class="shot-slot">Capture d'écran à ajouter</div><p><span class="todo">À compléter : captures sans donnée personnelle.</span></p></article>
-          <article class="card"><span class="tag">Outil</span><h3>IGR</h3><p><span class="todo">À compléter : à quoi sert l'outil, mon rôle.</span></p><div class="shot-slot">Capture d'écran à ajouter</div></article>
-          <article class="card"><span class="tag">Outil</span><h3>ScoutMap</h3><p><span class="todo">À compléter : à quoi sert l'outil, mon rôle.</span></p><div class="shot-slot">Capture d'écran à ajouter</div></article>
-          <article class="card"><span class="tag">Outil</span><h3>SoLeadWorks</h3><p><span class="todo">À compléter : à quoi sert l'outil, mon rôle.</span></p><div class="shot-slot">Capture d'écran à ajouter</div></article>
-        </div>
+        <div class="section-head"><span class="kicker">05 · Autres outils</span><h2>Deux outils pour préparer les camps</h2><p>Le service informatique ne se limite pas à la boutique. Deux outils publics servent directement à l'activité des patrouilles : l'un pour les itinéraires, l'autre pour le mobilier en bois rond.</p></div>
+
+        <article class="tool" id="igr-scoutmap">
+          <a class="tool-shot" href="assets/img/tool-scoutmap-1600.webp"><img src="assets/img/tool-scoutmap-800.webp" srcset="assets/img/tool-scoutmap-800.webp 800w, assets/img/tool-scoutmap-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 100vw" width="800" height="380" alt="ScoutMap : itinéraire à pied tracé sur une carte IGN au 1:20 000, avec le panneau des points de passage." loading="lazy"></a>
+          <div class="tool-text">
+            <img class="tool-logo" src="assets/img/logo-igr-scoutmap.webp" width="305" height="96" alt="IGR ScoutMap : itinéraires, grands jeux et raids" loading="lazy">
+            <p>Un outil en ligne pour préparer un itinéraire, un grand jeu ou un raid. On pose le départ et les étapes sur une carte IGN au 1:20 000, en aller simple ou en boucle, et l'outil propose le parcours le plus rapide. Un mode sans carte existe pour les épreuves à la boussole. Le tout s'imprime ou s'enregistre en PDF.</p>
+            <p><span class="todo">À compléter : ma part dans le développement.</span></p>
+            <p class="links"><a href="https://fsggb.github.io/ScoutMap/">Ouvrir ScoutMap</a> · <a href="competences.html#row-igr-scoutmap">Dans la matrice</a></p>
+          </div>
+        </article>
+
+        <article class="tool tool-rev" id="soleadworks">
+          <a class="tool-shot" href="assets/img/tool-soleadworks-1600.webp"><img src="assets/img/tool-soleadworks-800.webp" srcset="assets/img/tool-soleadworks-800.webp 800w, assets/img/tool-soleadworks-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 100vw" width="800" height="380" alt="SoLeadWorks : accueil avec le modèle 3D d'un établi de camp en bois rond." loading="lazy"></a>
+          <div class="tool-text">
+            <img class="tool-logo" src="assets/img/logo-soleadworks.webp" width="305" height="79" alt="SoLeadWorks" loading="lazy">
+            <p>Un outil pour concevoir du mobilier en bois rond, établis, bancs, tables ou étagères. On dessine les traverses, on les assemble en tenons et mi-bois, puis on sort le plan coté et la liste du bois à couper. C'est la même démarche que pour la tente, mise à la portée de toutes les patrouilles.</p>
+            <p><span class="todo">À compléter : ma part dans le développement.</span></p>
+            <p class="links"><a href="https://fsggb.github.io/SoLeadWorks/">Ouvrir SoLeadWorks</a> · <a href="projet-tente.html">La tente en bois rond</a> · <a href="competences.html#row-soleadworks">Dans la matrice</a></p>
+          </div>
+        </article>
+
+        <p class="note-boutique"><span class="todo">À compléter : captures de la boutique (client, vendeur, administrateur), sans donnée personnelle.</span></p>
       </div>
     </section>
     <section id="preuves">
@@ -138,7 +154,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <div class="foot-top">
-        <div class="foot-id"><strong data-site="name">Jean-Baptiste Combet</strong><span>BUT 1 Génie mécanique et productique<br>IUT de Toulouse · MFJA</span></div>
+        <div class="foot-id"><strong data-site="name">Jean-Baptiste Combet</strong><span>BUT 1 Génie mécanique et productique<br>IUT de Toulouse · MFJA<br><a data-site-github href="https://github.com/javabatchcss">GitHub</a></span></div>
         <nav class="foot-nav" aria-label="Plan du site">
           <ul><li><a href="index.html">Accueil</a></li><li><a href="scoutisme.html">Scoutisme</a></li><li><a href="service-informatique.html">Informatique</a></li><li><a href="but-gmp.html">BUT GMP</a></li></ul>
           <ul><li><a href="projet-tente.html">La tente 2023-2026</a></li><li><a href="competences.html">Matrice des compétences</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="profil.html">Profil</a></li></ul>

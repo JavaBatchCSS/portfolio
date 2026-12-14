@@ -105,7 +105,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Camp scout : réalisation de la tente",
     "title": "Réalisation sur le terrain et organisation du chantier",
-    "summary": "Coupe, usinage (scie, tarière, couteau) et assemblage par ligatures de la tente et de son mobilier, en équipe, avec des moyens limités et des règles de sécurité.",
+    "summary": "Coupe, usinage (scie, tarière, couteau) et assemblage par ligatures de la tente et de son mobilier, en patrouille, avec des moyens limités et des règles de sécurité.",
     "role": "À compléter : mon rôle dans l'équipe.",
     "competencies": [
       "C3",
@@ -618,5 +618,61 @@
     },
     "link": "but-dessin-ensemble.html",
     "theme": "concevoir"
+  },
+  {
+    "year": 2026,
+    "period": "2026",
+    "domain": "informatique",
+    "ue": "Scoutisme · Service informatique de la fédération",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "OPI"
+    ],
+    "docs": [],
+    "theme": "numerique",
+    "role": "À compléter : ma part dans le développement.",
+    "reflection": "À compléter.",
+    "id": "igr-scoutmap",
+    "context": "Outil en ligne de la fédération",
+    "title": "IGR ScoutMap : préparer itinéraires, grands jeux et raids",
+    "summary": "Application web de tracé d'itinéraires sur carte IGN au 1:20 000 : aller simple ou boucle, parcours optimisé, mode sans carte pour la boussole, export PDF.",
+    "images": [
+      "tool-scoutmap"
+    ],
+    "alt": {
+      "tool-scoutmap": "ScoutMap : itinéraire à pied tracé sur une carte IGN, avec le panneau des points de passage."
+    },
+    "link": "service-informatique.html#igr-scoutmap"
+  },
+  {
+    "year": 2026,
+    "period": "2026",
+    "domain": "informatique",
+    "ue": "Scoutisme · Service informatique de la fédération",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "OPI"
+    ],
+    "docs": [],
+    "theme": "numerique",
+    "role": "À compléter : ma part dans le développement.",
+    "reflection": "À compléter.",
+    "id": "soleadworks",
+    "context": "Outil en ligne de la fédération",
+    "title": "SoLeadWorks : concevoir du mobilier en bois rond",
+    "summary": "Application web de conception de mobilier de froissartage : traverses, assemblages en tenons et mi-bois, plan coté et liste du bois à couper.",
+    "images": [
+      "tool-soleadworks"
+    ],
+    "alt": {
+      "tool-soleadworks": "SoLeadWorks : accueil avec le modèle 3D d'un établi de camp."
+    },
+    "link": "service-informatique.html#soleadworks"
   }
 ]
