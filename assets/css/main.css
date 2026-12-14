@@ -466,3 +466,7 @@ section[id] { scroll-margin-top: 4.2rem; }
 .band .links.ctx, .links.ctx { background: none; border: 0; border-left: 3px solid var(--line-strong); }
 
 .site-nav .nav-home { display: inline; }
+
+/* Logo du site dans l'en-tête */
+.site-logo { display: block; height: 46px; width: auto; }
+@media (max-width: 520px) { .site-logo { height: 38px; } }
