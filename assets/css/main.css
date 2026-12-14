@@ -482,3 +482,6 @@ section[id] { scroll-margin-top: 4.2rem; }
 .facts a[data-site-github] { font-size: .85rem; color: #5a6f84; text-decoration: none; border-bottom: 1px solid var(--line-strong); }
 .facts a[data-site-github]:hover { color: var(--blue); }
 .site-header > .wrap { width: 100%; margin-inline: 0; box-sizing: border-box; }
+/* Marge gauche du logo = marge haute et basse (64 px de bandeau, logo de 46 px : 9 px) */
+.site-header > .wrap { padding-left: 9px; }
+@media (max-width: 520px) { .site-header > .wrap { padding-left: 13px; } }
