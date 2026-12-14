@@ -230,3 +230,6 @@ tr:target { background: #fff6dd; }
 .viewer-select select { font: inherit; padding: .4rem .6rem; border: 1px solid var(--line-strong); border-radius: var(--r); background: #fff; }
 #generation-2025 h3, #generation-2026 h3 { margin-top: 2.5rem; }
 @media (max-width: 820px) { .gallery-4, .gallery-2 { grid-template-columns: 1fr 1fr; } .gallery-2 { grid-template-columns: 1fr; } }
+.photos { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); align-items: start; }
+.photos figure { margin: 0; }
+.photos img { width: 100%; height: auto; max-height: 420px; object-fit: cover; }

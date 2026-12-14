@@ -297,5 +297,215 @@
     "docs": [],
     "link": "service-informatique.html#cycle",
     "reflection": "À compléter."
+  },
+  {
+    "id": "but-avion-tole",
+    "year": 2026,
+    "period": "2025-2026",
+    "ue": "BUT 1 GMP",
+    "context": "TP de fabrication : tôlerie",
+    "title": "Maquette d'avion en tôle : découpe, gravure et pliage",
+    "summary": "Avion en tôle dont les pièces sont découpées et gravées (« IUT », « GMP », « Toulouse »), puis pliées à la plieuse et assemblées sur un socle en tôle.",
+    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BM"
+    ],
+    "images": [
+      "but-avion-1",
+      "but-plieuse",
+      "but-avion-2",
+      "but-avion-3"
+    ],
+    "alt": {
+      "but-avion-1": "Avion en tôle assemblé, hélice rivetée, gravure IUT sur l'aile.",
+      "but-plieuse": "Pliage d'une pièce de tôle sur une plieuse, outils de pliage en place.",
+      "but-avion-2": "Avion en tôle sur son socle, gravure Toulouse sur le fuselage.",
+      "but-avion-3": "Pièce d'avion à plat, partiellement pliée, gravures GMP et IUT visibles."
+    },
+    "docs": [],
+    "link": "but-gmp.html#but-avion-tole",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "domain": "but"
+  },
+  {
+    "id": "but-cadran-solaire",
+    "year": 2026,
+    "period": "2025-2026",
+    "ue": "BUT 1 GMP",
+    "context": "TP de fabrication : usinage",
+    "title": "Cadran solaire : programmation et usinage CNC",
+    "summary": "Dossier de fabrication « Cadran solaire » : calcul des coordonnées de rainurages et de gravures, programmation, puis usinage sur centre d'usinage à commande numérique d'une pièce d'aluminium gravée « BUT GMP Toulouse ».",
+    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BM"
+    ],
+    "images": [
+      "but-cadran-documents",
+      "but-cnc-machine",
+      "but-cnc-interieur",
+      "but-cadran-piece"
+    ],
+    "alt": {
+      "but-cadran-documents": "Dossier de fabrication du cadran solaire : dessin de définition, calculs de coordonnées, pièce usinée.",
+      "but-cnc-machine": "Centre d'usinage vertical à commande numérique, portes fermées, pupitre de commande.",
+      "but-cnc-interieur": "Intérieur du centre d'usinage : broche, table et étau de bridage.",
+      "but-cadran-piece": "Pièce d'aluminium usinée : cadran gravé, perçages et inscription BUT GMP Toulouse."
+    },
+    "docs": [],
+    "link": "but-gmp.html#but-cadran-solaire",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "domain": "but"
+  },
+  {
+    "id": "but-fonderie",
+    "year": 2026,
+    "period": "2025-2026",
+    "ue": "BUT 1 GMP",
+    "context": "TP de fabrication : fonderie",
+    "title": "Fonderie : moulage au sable et pièce coulée",
+    "summary": "Moule en sable (châssis ouvert, empreinte, noyaux) et pièce coulée en alliage léger reproduisant une croix occitane, avec sa queue d'attache.",
+    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BM"
+    ],
+    "images": [
+      "but-fonderie-moule",
+      "but-fonderie-piece"
+    ],
+    "alt": {
+      "but-fonderie-moule": "Châssis de moulage ouvert : empreinte dans le sable et pièces de noyautage.",
+      "but-fonderie-piece": "Pièce coulée en alliage léger : médaillon à croix occitane et queue percée."
+    },
+    "docs": [],
+    "link": "but-gmp.html#but-fonderie",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "domain": "but"
+  },
+  {
+    "id": "but-moteur-demontage",
+    "year": 2026,
+    "period": "2025-2026",
+    "ue": "BUT 1 GMP",
+    "context": "TP d'analyse de systèmes",
+    "title": "Démontage d'un moteur thermique et analyse fonctionnelle",
+    "summary": "Moteur monocylindre démonté sur poste de travail, avec une fiche guidant le démontage, l'analyse fonctionnelle des pièces et la chaîne d'énergie.",
+    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "competencies": [
+      "C1",
+      "C4"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "but-moteur-demontage"
+    ],
+    "alt": {
+      "but-moteur-demontage": "Moteur thermique démonté sur table : culasse, carter, volant, avec la fiche de TP et l'éclaté."
+    },
+    "docs": [],
+    "link": "but-gmp.html#but-moteur-demontage",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "domain": "but"
+  },
+  {
+    "id": "but-mesures",
+    "year": 2026,
+    "period": "2025-2026",
+    "ue": "BUT 1 GMP",
+    "context": "Travaux pratiques de mesure",
+    "title": "Mesures : soufflerie et électricité",
+    "summary": "Salle de souffleries et d'essais aérodynamiques, et montage d'électricité sur platine d'essai avec alimentation, multimètre et résultats relevés.",
+    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "competencies": [
+      "C2",
+      "C4"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "but-labo-soufflerie",
+      "but-tp-electricite"
+    ],
+    "alt": {
+      "but-labo-soufflerie": "Salle de souffleries avec bancs d'essai et manomètres.",
+      "but-tp-electricite": "Montage sur platine d'essai : alimentation, multimètre, résistance chauffante dans l'eau, cahier de relevés."
+    },
+    "docs": [],
+    "link": "but-gmp.html#but-mesures",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "domain": "but"
+  },
+  {
+    "id": "but-aile-bois",
+    "year": 2026,
+    "period": "2025-2026",
+    "ue": "BUT 1 GMP",
+    "context": "Projet aéronautique",
+    "title": "Aile en bois : profil et assemblage",
+    "summary": "Aile à profil aérodynamique en bois : revêtement, nervure d'extrémité et longeron de section circulaire visible en bout.",
+    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "competencies": [
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BM"
+    ],
+    "images": [
+      "but-aile-1",
+      "but-aile-2",
+      "but-aile-3"
+    ],
+    "alt": {
+      "but-aile-1": "Extrémité d'une aile en bois, bord de fuite et nervure.",
+      "but-aile-2": "Aile en bois, vue de trois quarts.",
+      "but-aile-3": "Aile en bois posée sur une étagère, longeron circulaire visible."
+    },
+    "docs": [],
+    "link": "but-gmp.html#but-aile-bois",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "domain": "but"
+  },
+  {
+    "id": "but-electronique-embarquee",
+    "year": 2026,
+    "period": "2025-2026",
+    "ue": "BUT 1 GMP",
+    "context": "À compléter : cadre du projet",
+    "title": "Électronique embarquée : émetteur 433 MHz et caméra ESP32-S3",
+    "summary": "Boîtier avec carte radio 433 MHz, antenne et bornier, câblé sur plaque à trous ; carte ESP32-S3 avec caméra fixée dans un boîtier de caméra de surveillance détournée.",
+    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "competencies": [
+      "C2"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "but-boitier-433",
+      "but-camera-esp32"
+    ],
+    "alt": {
+      "but-boitier-433": "Boîtier noir : module radio 433 MHz, plaque à trous câblée, bornier vert et antenne.",
+      "but-camera-esp32": "Carte ESP32-S3 et caméra fixées avec des colliers dans un boîtier de caméra pivotante."
+    },
+    "docs": [],
+    "link": "but-gmp.html#but-electronique-embarquee",
+    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "domain": "but"
   }
 ]

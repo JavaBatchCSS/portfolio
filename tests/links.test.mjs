@@ -10,8 +10,8 @@ const referentiel = JSON.parse(read("data/competences.json"));
 const preuves = JSON.parse(read("data/preuves.json"));
 const proofIds = new Set(preuves.map((p) => p.id));
 
-test("sept pages HTML présentes", () => {
-  assert.deepEqual([...pages].sort(), ["competences.html", "index.html", "profil.html", "projet-tente.html", "realisations.html", "scoutisme.html", "service-informatique.html"]);
+test("huit pages HTML présentes", () => {
+  assert.deepEqual([...pages].sort(), ["but-gmp.html", "competences.html", "index.html", "profil.html", "projet-tente.html", "realisations.html", "scoutisme.html", "service-informatique.html"]);
 });
 
 const idsOf = (html) => new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
