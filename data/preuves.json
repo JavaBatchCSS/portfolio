@@ -282,7 +282,7 @@
     "ue": "Scoutisme · Service informatique de la fédération",
     "context": "Boutique en ligne de la fédération (« Boutique GDB »)",
     "title": "Maintenance, tests et déploiement versionné de la boutique",
-    "summary": "Application de 51 fichiers servis, maintenue par un cycle écrit : modification, vérification de cohérence, tests automatisés, aperçu local sans déployer, déploiement de développement, puis publication d'une version. Guide de maintenance rédigé pour transmettre le projet.",
+    "summary": "Application de 51 fichiers, déjà à sa 543e version. Chaque changement suit le même cycle écrit : modification, vérification de cohérence, tests automatisés, aperçu local, déploiement de développement, puis publication. J'ai aussi rédigé un guide de maintenance pour transmettre le projet.",
     "role": "À compléter : ma part dans la maintenance et la documentation.",
     "competencies": [
       "C3",

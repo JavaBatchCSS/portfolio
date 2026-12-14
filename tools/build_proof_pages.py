@@ -55,7 +55,7 @@ for dom, items in groups.items():
         prev = (items[i - 1]["id"] + ".html", short(items[i - 1]["title"])) if i else None
         nxt = (items[i + 1]["id"] + ".html", short(items[i + 1]["title"])) if i < len(items) - 1 else None
         body = "\n    ".join([crumbs([("index.html", "Accueil"), parent, (x["id"] + ".html", short(x["title"]))]), title(x["context"], x["title"], x["summary"]), cart(dd, x["competencies"], links, x["situations"])])
-        wr(x["id"] + ".html", page(x["title"], x["summary"], body + "\n" + main + "\n    " + pager(prev, nxt), "but-gmp.html" if dom == "but" else None))
+        wr(x["id"] + ".html", page(x["title"], x["summary"], body + "\n" + main + "\n    " + pager(prev, nxt), "but-gmp.html" if dom == "but" else "profil.html"))
 
 cards = "".join(f'''
           <article class="card"><a href="{x["id"]}.html" class="thumb-link"><img src="assets/img/{x["images"][0]}-800.webp" alt="{x["alt"][x["images"][0]]}" loading="lazy"></a><h3><a href="{x["id"]}.html">{x["title"]}</a></h3><p>{x["summary"]}</p>

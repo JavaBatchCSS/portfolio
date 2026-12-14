@@ -381,3 +381,11 @@ section .logo-pair { margin-top: 1rem; }
 .timeline li::before { content: ""; position: absolute; left: -7px; top: 1rem; width: 12px; height: 12px; background: var(--signal); transform: rotate(45deg); }
 .timeline b { font: 600 1.25rem var(--display); color: var(--blue); }
 @media (max-width: 820px) { .split-top { grid-template-columns: 1fr; } }
+
+/* Onglet actif bien visible, puces de captures */
+.site-nav a[aria-current] { color: #fff; font-weight: 700; background: rgba(255,255,255,.12); padding: .35rem .7rem; border-bottom: 3px solid var(--signal); }
+.site-nav a:hover { background: rgba(255,255,255,.07); }
+.shot-slot { display: grid; place-items: center; min-height: 140px; margin: .8rem 0; border: 2px dashed #9fb2c4; color: #5a6f84; font-size: .9rem; }
+.brand-logo { display: grid; place-items: center; background: #fff; padding: 4px 8px; border-bottom: 3px solid var(--signal); }
+.brand-logo img { display: block; height: 40px; width: auto; }
+@media (max-width: 520px) { .brand [data-site="name"] { font-size: 1.05rem; } .brand-logo img { height: 32px; } }
