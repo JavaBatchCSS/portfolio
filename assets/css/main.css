@@ -586,3 +586,16 @@ figure.shot figcaption { margin-top: .5rem; color: #5a6f84; font-size: .9rem; }
   text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word;
 }
 @media (max-width: 520px) { .prose p, .page-title p, .hero p, .plain-links li, .section-head p { text-align: left; hyphens: none; } }
+
+/* Une seule taille de texte, une seule justification */
+.site-nav { align-items: center; }
+.site-nav a, .site-nav a.nav-secondary, .site-search input { font-size: 1.12rem; line-height: 1.6; }
+.site-search input { padding-block: .35rem; }
+main p, main li { font-size: 1.0625rem; line-height: 1.65; }
+main .lead, main .hero .lead, main .page-title p, main .section-head p { font-size: 1.0625rem; line-height: 1.65; max-width: 62ch; }
+main figcaption, main .links, main .note, main .count { font-size: .875rem; line-height: 1.5; }
+main p, main .plain-links li, main .timeline span { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+main figcaption, main .links, main .count { text-align: left; hyphens: none; }
+main .hero p, main .page-title p, main .prose p { max-width: 62ch; }
+@media (max-width: 520px) { main p, main .plain-links li, main .timeline span { text-align: left; hyphens: none; } }
+main figure figcaption, main figcaption { font-size: .875rem !important; }
