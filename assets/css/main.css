@@ -536,3 +536,9 @@ section[id] { scroll-margin-top: 4.2rem; }
 .brand { gap: .9rem; }
 .brand-name { color: #fff; font: 600 1.35rem var(--display); letter-spacing: .02em; white-space: nowrap; }
 @media (max-width: 960px) { .brand-name { display: none; } }
+
+/* Logo GitHub à la place du mot */
+.gh-link { display: inline-flex; align-items: center; margin-top: .3rem; color: inherit; opacity: .75; }
+.gh-link:hover { opacity: 1; }
+.gh-logo { display: block; }
+.gh-label { display: inline-flex; align-items: center; }
