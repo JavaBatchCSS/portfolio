@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12324a">
+  <meta name="description" content="Détail des réalisations : contexte, rôle, résultat, documents et retour d'expérience.">
+  <title>Réalisations — Portfolio BUT GMP</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">GMP</span><span data-site="name">Prénom Nom</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="projet-tente.html">Projet tente</a>
+        <a href="competences.html">Compétences</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="profil.html">Profil</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <div class="wrap page-title">
+      <span class="kicker">Preuves</span>
+      <h1>Réalisations</h1>
+      <p>Pour chaque travail : le contexte, mon rôle, le résultat, les documents associés et ce que j'en retiens.</p>
+    </div>
+    <section style="padding-top:1rem"><div class="wrap"><div class="evidence" id="proofs-root"></div><noscript><div class="wrap"><p>JavaScript est nécessaire pour afficher cette partie dynamique. Les documents sources restent disponibles dans la page « Projet tente ».</p></div></noscript>
+      <p class="lead" style="margin-top:3rem"><span class="todo">À venir : SAÉ, TP et projets du BUT (une fiche par réalisation dans data/preuves.json).</span></p></div></section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Portfolio BUT Génie mécanique et productique · <span data-site="updated">2026</span></span>
+      <button id="print-button" type="button">Imprimer / enregistrer en PDF</button>
+    </div>
+  </footer>
+    <script type="module" src="assets/js/site.js"></script>
+    <script type="module" src="assets/js/proofs.js"></script>
+</body>
+</html>

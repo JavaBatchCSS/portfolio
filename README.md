@@ -1,35 +1,31 @@
-# Portfolio BUT 1 · Génie mécanique et productique
+# Portfolio BUT GMP
 
-Portfolio en français, responsive et sans dépendance de compilation. La page d’accueil présente une matrice chronologique : les lignes correspondent aux réalisations classées par date et unité d’enseignement ; les colonnes C1 à C4 indiquent les compétences mobilisées. Les filtres permettent de retrouver les traces par UE, situation professionnelle ou mot-clé.
+Site statique (HTML, CSS, JavaScript natif) sans outil de compilation, publié par GitHub Pages depuis la racine de `main`.
 
-## Personnaliser les informations
+## Pages
+| Page | Rôle |
+|---|---|
+| `index.html` | Accueil : positionnement, chiffres clés, lien froissartage → GMP |
+| `projet-tente.html` | Étude de cas : modèle 3D, liste des pièces, 16 étapes, réalisation |
+| `competences.html` | Matrice C1–C4 × BE/BM/OPI avec filtres |
+| `realisations.html` | Fiches de preuves détaillées |
+| `profil.html` | Profil et contact |
 
-Modifie `data.js` :
+## Modifier le contenu (sans toucher au code)
+Tout le contenu est dans `data/` ; les textes « À compléter » s'affichent sur fond hachuré tant qu'ils ne sont pas remplacés.
+- `site.json` : nom, établissement, e-mail, texte d'accroche, « à propos ».
+- `preuves.json` : une entrée par réalisation (compétences, situations, images, documents, rôle, retour).
+- `pieces.json`, `assemblage.json` : liste des pièces et gamme de montage.
+- `competences.json` : référentiel (à ne modifier que si le référentiel change).
 
-- renseigne ton nom, ton établissement, ton courriel et les textes de présentation ;
-- ajoute tes réalisations dans `evidence` ;
-- conserve les identifiants de compétence `C1` à `C4` et les situations `BE`, `BM`, `OPI`.
-
-Une entrée de preuve suit cette structure :
-
-```js
-{
-  date: "2026-03-15",
-  ue: "UE à renseigner",
-  context: "SAÉ, TP, TD ou projet personnel",
-  title: "Titre de la réalisation",
-  description: "Le travail effectué, les outils utilisés et le résultat obtenu.",
-  reflection: "Ce que j’ai appris, les difficultés rencontrées et la prochaine étape.",
-  competencies: ["C1", "C2"],
-  situations: ["BE"],
-  link: "preuves/mon-document.pdf"
-}
+## Travailler en local
+```bash
+npm run serve   # http://localhost:8080 (nécessaire : les données sont chargées par fetch)
+npm test        # valide les données (totaux, références croisées, liens, images)
 ```
 
-La date au format `AAAA-MM-JJ` permet de classer les traces de la plus récente à la plus ancienne. Une réalisation liée à plusieurs compétences apparaît dans plusieurs colonnes de la matrice. Le lien peut être une URL publique ou un chemin relatif vers un fichier ajouté au dépôt. N’ajoute que des documents que tu peux partager et masque toute information confidentielle. Une preuve doit montrer un travail réalisé, pas simplement reprendre un support de cours.
+## Images et vie privée
+Les originaux ne sont **pas** dans le dépôt. `tools/prepare_images.py <sources> assets/img` pixellise les visages listés dans le script puis exporte des WebP (800 et 1600 px). Pour ajouter une photo avec des personnes : déclarer les zones de visage dans `IMAGES`, relancer, **vérifier visuellement**.
 
 ## Déploiement
-
-GitHub Pages publie directement la branche `main` depuis la racine du dépôt. Après une modification de `data.js`, valide le changement : Pages reconstruira automatiquement le site à l’adresse `https://javabatchcss.github.io/portfolio/`.
-
-Le bouton en bas de page permet d’imprimer ou d’enregistrer le portfolio en PDF.
+GitHub Pages sert la branche `main` ; `CNAME` conserve le domaine personnalisé.

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12324a">
+  <meta name="description" content="Étude de cas : modélisation 3D, liste des pièces, gamme d'assemblage en 16 étapes et réalisation d'une tente 8 places en bois rond.">
+  <title>Projet tente 8 places (version D) — Portfolio BUT GMP</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">GMP</span><span data-site="name">Prénom Nom</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" class="site-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="projet-tente.html">Projet tente</a>
+        <a href="competences.html">Compétences</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="profil.html">Profil</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <div class="wrap page-title">
+      <span class="kicker">Étude de cas · avant BUT</span>
+      <h1>Tente 8 places, version D</h1>
+      <p>Une structure en bois rond de 39 pièces, conçue en 3D, découpée et usinée selon une liste de pièces, puis assemblée en 16 étapes. Toute la chaîne d'un projet de production, à petite échelle.</p>
+    </div>
+    <nav class="toc" aria-label="Sections de la page"><div class="wrap"><a href="#contexte">Contexte</a> <a href="#modele-3d">Modèle 3D</a> <a href="#pieces">Pièces</a> <a href="#assemblage">Assemblage</a> <a href="#realisation">Réalisation</a> <a href="#retour">Retour</a> <a href="#documents">Documents</a></div></nav>
+
+    <section id="contexte">
+      <div class="wrap split">
+        <div>
+          <span class="kicker">01 · Besoin et contexte</span>
+          <h2>Héberger huit personnes, avec ce que la forêt fournit</h2>
+          <p><span class="todo">À compléter : qui a exprimé le besoin, quelles contraintes (nombre de places, durée du camp, matériaux, outils, nombre de personnes pour monter), pourquoi une version D.</span></p>
+          <p>Structure : pieds, traverses et équerres assemblés par tenons, mi-bois et ligatures ; faîtière pour porter la bâche.</p>
+        </div>
+        <figure><img src="assets/img/tente-baches-1600.webp" srcset="assets/img/tente-baches-800.webp 800w, assets/img/tente-baches-1600.webp 1600w" sizes="(min-width: 820px) 50vw, 100vw" width="1600" height="899" alt="Tente terminée, vue de face, avec sa bâche." loading="lazy"><figcaption>Résultat : la tente terminée.</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="modele-3d" class="band">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">02 · Conception</span><h2>Modèle 3D (FreeCAD)</h2><p>Le modèle est consultable directement : glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue. Les 14 références de pièces y apparaissent à l'échelle.</p></div>
+        <div class="viewer" id="viewer-box"><div class="placeholder"><p>Modèle 3D d'environ 1,7 Mo, chargé à la demande.</p><button class="btn" id="load-3d" type="button">Charger le modèle 3D</button></div></div>
+        <div class="viewer-bar" id="viewer-bar" hidden>
+          <button type="button" data-view="iso">Isométrique</button><button type="button" data-view="front">Face</button><button type="button" data-view="right">Droite</button><button type="button" data-view="top">Dessus</button>
+          <span class="hint">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="pieces">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">03 · Industrialisation</span><h2>Liste des pièces et usinages</h2><p>Chaque référence précise la quantité, la longueur, la plage de diamètre, la précision de coupe et les usinages à réaliser avant le montage.</p></div>
+        <div id="parts-root" aria-live="polite"></div>
+        <noscript><div class="wrap"><p>JavaScript est nécessaire pour afficher cette partie dynamique. Les documents sources restent disponibles dans la page « Projet tente ».</p></div></noscript>
+      </div>
+    </section>
+
+    <section id="assemblage" class="band">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">04 · Gamme d'assemblage</span><h2>Seize étapes, de 4 à 39 pièces</h2><p>On monte une première demi-structure (étapes 1 à 3), puis son symétrique (étape 4), avant de les relier par les traverses, équerres et la faîtière.</p></div>
+        <div id="stepper-root"></div>
+        <noscript><div class="wrap"><p>JavaScript est nécessaire pour afficher cette partie dynamique. Les documents sources restent disponibles dans la page « Projet tente ».</p></div></noscript>
+        <details style="margin-top:1.5rem"><summary>Voir la fiche de montage complète</summary>
+          <figure style="margin-top:1rem"><img src="assets/img/fiche-montage-1600.webp" width="1565" height="1067" alt="Fiche de montage : les 16 étapes en vues isométriques." loading="lazy"><figcaption>Fiche de montage 2025 (aperçu). Version vectorielle disponible dans les documents.</figcaption></figure>
+        </details>
+      </div>
+    </section>
+
+    <section id="realisation">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">05 · Réalisation</span><h2>Sur le terrain</h2><p>Le chantier en forêt : débit des rondins, usinage à la scie et à la tarière, ligatures, puis installation des couchages.</p></div>
+        <div class="gallery">
+          <figure><img src="assets/img/chantier-table-800.webp" srcset="assets/img/chantier-table-800.webp 800w, assets/img/chantier-table-1600.webp 1600w" sizes="(min-width: 900px) 33vw, 100vw" alt="Chantier : un scout usine un rondin, table en cours de montage derrière lui." loading="lazy"><figcaption>Usinage d'un rondin (visage flouté).</figcaption></figure>
+          <figure><img src="assets/img/couchages-800.webp" srcset="assets/img/couchages-800.webp 800w, assets/img/couchages-1600.webp 1600w" sizes="(min-width: 900px) 33vw, 100vw" alt="Intérieur de la tente : couchages surélevés et bagages, structure ligaturée." loading="lazy"><figcaption>Couchages surélevés sous la bâche.</figcaption></figure>
+          <figure><img src="assets/img/table-finie-800.webp" srcset="assets/img/table-finie-800.webp 800w, assets/img/table-finie-1600.webp 1600w" sizes="(min-width: 900px) 33vw, 100vw" alt="Table de camp à plateau en lattes sur pieds croisés en bois rond." loading="lazy"><figcaption>Mobilier associé : la table de camp.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="retour" class="band">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">06 · Retour d'expérience</span><h2>Bilan et pistes d'amélioration</h2></div>
+        <div class="cards">
+          <article class="card"><h3>Ce qui a fonctionné</h3><p><span class="todo">À compléter</span></p></article>
+          <article class="card"><h3>Écarts constatés</h3><p><span class="todo">À compléter : écarts de coupe, ajustements sur place, temps de montage réel.</span></p></article>
+          <article class="card"><h3>Version suivante</h3><p><span class="todo">À compléter : ce que je changerais (conception, gamme, organisation).</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="documents">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">Documents sources</span><h2>Télécharger</h2></div>
+        <div class="downloads">
+          <a class="btn ghost" href="assets/docs/fiche-montage-tente-2025.pdf">Fiche de montage (PDF)</a>
+          <a class="btn ghost" href="assets/docs/liste-pieces-detachees-tente-2025.pdf">Liste des pièces (PDF)</a>
+          <a class="btn ghost" href="assets/docs/liste-pieces-tente-2025.xlsx">Classeur Excel : coupe, usinage, assemblage</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Portfolio BUT Génie mécanique et productique · <span data-site="updated">2026</span></span>
+      <button id="print-button" type="button">Imprimer / enregistrer en PDF</button>
+    </div>
+  </footer>
+    <script type="module" src="assets/js/site.js"></script>
+    <script type="module" src="assets/js/parts.js"></script>
+    <script type="module" src="assets/js/steps.js"></script>
+    <script type="module" src="assets/js/viewer.js"></script>
+</body>
+</html>
