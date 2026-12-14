@@ -728,7 +728,8 @@
     "alt": {},
     "docs": [],
     "link": "stage-fldi.html",
-    "theme": "concevoir"
+    "theme": "concevoir",
+    "extra_html": "<h2>L'entreprise</h2>\n<div class=\"company\"><img src=\"assets/img/logo-fldi.webp\" width=\"254\" height=\"90\" alt=\"FLDI Groupe\"><p>FLDI conçoit, fabrique et vend des machines spéciales, réalisées sur mesure à partir d'un plan ou d'un cahier des charges : prototypes, petites séries, installation sur place, formation des utilisateurs et maintenance. Elle travaille pour l'industrie, l'agriculture et la viticulture, l'agroalimentaire et les collectivités. Elle est installée à La Force, dans l'Aude, et son site officiel est <a href=\"https://www.groupe-fldi.com/\">groupe-fldi.com</a>.</p></div>\n<p>Parmi ses machines, on trouve une récolteuse d'ombelles d'oignon (de 1 à 6 rangs, jusqu'à 8 hectares par jour), une ligne de séchage, de cassage et de calibrage de fruits à coque, et une tailleuse de vigne.</p>\n<h3>Photos sur le site de l'entreprise</h3>\n<ul class=\"plain-links\">\n<li><a href=\"https://www.groupe-fldi.com/img/recolteuse-a-oignon-lapeyre-fldi3.jpg\">La récolteuse d'ombelles d'oignon</a></li>\n<li><a href=\"https://www.groupe-fldi.com/images/produits/16-0300v-ligne-cassage-amande-sl3.jpg\">La ligne de séchage et de cassage de fruits à coque</a></li>\n<li><a href=\"https://www.groupe-fldi.com/images/produits/13-3300v-tailleuse-de-vigne-fldi.jpg\">La tailleuse de vigne</a></li>\n<li><a href=\"https://www.groupe-fldi.com/img/slider/661-1400v-416-6-decoupe-laser-plasma-fldi.jpg\">L'atelier : découpe laser et plasma</a></li>\n<li><a href=\"https://www.groupe-fldi.com/nos-machines/\">Toutes leurs machines</a></li>\n</ul>\n<p class=\"note\">Logo et photos © Groupe FLDI, tous droits réservés. Je reproduis le logo seulement pour identifier l'entreprise ; les photos restent sur son site, je ne fais que renvoyer vers elles.</p>"
   },
   {
     "id": "volet-roulant-esp32",
