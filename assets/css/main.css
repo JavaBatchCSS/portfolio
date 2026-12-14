@@ -389,3 +389,32 @@ section .logo-pair { margin-top: 1rem; }
 .brand-logo { display: grid; place-items: center; background: #fff; padding: 4px 8px; border-bottom: 3px solid var(--signal); }
 .brand-logo img { display: block; height: 40px; width: auto; }
 @media (max-width: 520px) { .brand [data-site="name"] { font-size: 1.05rem; } .brand-logo img { height: 32px; } }
+
+/* Navigation : quatre rubriques principales, accès secondaires à part */
+.site-nav .nav-home { display: none; }
+.site-nav .nav-sep { width: 1px; align-self: stretch; margin-block: .3rem; background: #3d5a75; }
+.site-nav a.nav-secondary { font-size: .95rem; color: #a9bccd; }
+.site-nav a.nav-secondary[aria-current] { color: #fff; }
+.page-index { position: sticky; top: 0; z-index: 20; background: #fff; border-block: 1px solid var(--line-strong); }
+.page-index .wrap { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; align-items: center; padding-block: .55rem; font: 500 .95rem var(--display); }
+.page-index span { color: #5a6f84; }
+.page-index a { color: var(--ink); text-decoration: none; padding: .15rem 0; border-bottom: 2px solid transparent; }
+.page-index a:hover, .page-index a[aria-current] { color: var(--blue); border-bottom-color: var(--signal); }
+section[id] { scroll-margin-top: 4.2rem; }
+@media (max-width: 960px) {
+  .site-nav .nav-home { display: block; }
+  .site-nav .nav-sep { width: auto; height: 1px; margin: .4rem 0; }
+  .page-index { position: static; }
+  .page-index .wrap { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
+}
+
+/* Réalisations groupées par thèmes */
+.theme { margin-top: 3rem; scroll-margin-top: 4.5rem; }
+.theme > h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); border-left: 4px solid var(--signal); padding-left: .8rem; }
+.theme-sum { color: var(--muted); max-width: 60ch; margin: .3rem 0 1.4rem .95rem; }
+.theme-cards { display: grid; gap: 1.5rem; }
+.proof h3 { font-family: var(--display); font-size: 1.5rem; margin: 0; }
+.theme-index { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+.theme-index a { text-decoration: none; padding: .45rem .8rem; border: 1px solid var(--line-strong); background: #fff; font: 500 1rem var(--display); color: var(--ink); }
+.theme-index a:hover { border-color: var(--blue); color: var(--blue); }
+.theme-index b { margin-left: .3rem; color: var(--signal); }

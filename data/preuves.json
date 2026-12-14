@@ -29,7 +29,8 @@
     ],
     "link": "projet-tente.html#modele-3d",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "froissartage"
+    "domain": "froissartage",
+    "theme": "concevoir"
   },
   {
     "id": "tente-liste-pieces",
@@ -61,7 +62,8 @@
     ],
     "link": "tente-2025.html#pieces",
     "reflection": "À compléter : comment les tolérances ont été choisies.",
-    "domain": "froissartage"
+    "domain": "froissartage",
+    "theme": "fabriquer"
   },
   {
     "id": "tente-gamme-assemblage",
@@ -93,7 +95,8 @@
     ],
     "link": "tente-2025.html#assemblage",
     "reflection": "À compléter.",
-    "domain": "froissartage"
+    "domain": "froissartage",
+    "theme": "fabriquer"
   },
   {
     "id": "tente-realisation",
@@ -125,7 +128,8 @@
     "docs": [],
     "link": "tente-2025.html#realisation",
     "reflection": "À compléter : bilan du camp, ce qui a bien ou mal fonctionné.",
-    "domain": "froissartage"
+    "domain": "froissartage",
+    "theme": "fabriquer"
   },
   {
     "id": "tente-2026-plans",
@@ -163,7 +167,8 @@
     ],
     "link": "tente-2026.html#plans-2026",
     "reflection": "À compléter : ce que la mise en plan m'a appris sur la cotation fonctionnelle.",
-    "domain": "froissartage"
+    "domain": "froissartage",
+    "theme": "concevoir"
   },
   {
     "id": "tente-2026-decoupes",
@@ -190,7 +195,8 @@
     "docs": [],
     "link": "tente-2026.html#debit-2026",
     "reflection": "À compléter.",
-    "domain": "froissartage"
+    "domain": "froissartage",
+    "theme": "fabriquer"
   },
   {
     "id": "tente-2026-evolution",
@@ -220,7 +226,8 @@
     "docs": [],
     "link": "tente-2026.html#evolution-2026",
     "reflection": "À compléter : ce qui a motivé chaque évolution.",
-    "domain": "froissartage"
+    "domain": "froissartage",
+    "theme": "concevoir"
   },
   {
     "id": "mobilier-camp",
@@ -248,7 +255,8 @@
     "docs": [],
     "link": "tente-2025.html#realisation",
     "reflection": "À compléter.",
-    "domain": "froissartage"
+    "domain": "froissartage",
+    "theme": "fabriquer"
   },
   {
     "id": "boutique-gdb-conception",
@@ -272,7 +280,8 @@
     "alt": {},
     "docs": [],
     "link": "service-informatique.html#boutique",
-    "reflection": "À compléter."
+    "reflection": "À compléter.",
+    "theme": "numerique"
   },
   {
     "id": "boutique-gdb-maintenance",
@@ -296,7 +305,8 @@
     "alt": {},
     "docs": [],
     "link": "service-informatique.html#cycle",
-    "reflection": "À compléter."
+    "reflection": "À compléter.",
+    "theme": "numerique"
   },
   {
     "id": "but-avion-tole",
@@ -329,7 +339,8 @@
     "docs": [],
     "link": "but-avion-tole.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "but"
+    "domain": "but",
+    "theme": "fabriquer"
   },
   {
     "id": "but-cadran-solaire",
@@ -362,7 +373,8 @@
     "docs": [],
     "link": "but-cadran-solaire.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "but"
+    "domain": "but",
+    "theme": "fabriquer"
   },
   {
     "id": "but-fonderie",
@@ -391,7 +403,8 @@
     "docs": [],
     "link": "but-fonderie.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "but"
+    "domain": "but",
+    "theme": "fabriquer"
   },
   {
     "id": "but-moteur-demontage",
@@ -418,7 +431,8 @@
     "docs": [],
     "link": "but-moteur-demontage.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "but"
+    "domain": "but",
+    "theme": "analyser"
   },
   {
     "id": "but-mesures",
@@ -445,7 +459,8 @@
     "docs": [],
     "link": "but-mesures.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "but"
+    "domain": "but",
+    "theme": "analyser"
   },
   {
     "id": "but-aile-bois",
@@ -481,7 +496,8 @@
     "link": "but-aile-bois.html",
     "reflection": "J'aurais dû laisser plus de place aux autres pour qu'ils s'approprient la SAÉ. La chaîne numérique (Excel, Catia, Inkscape, logiciel de soufflerie) n'a pas été continue : un seul logiciel aurait pu suffire, mais nous découvrions Catia.",
     "domain": "but",
-    "summary_long": "Résultats mesurés : décrochage à 14°, comme la théorie ; portance maximale mesurée 0,80 contre 1,21 en théorie 2D, un écart que l'équipe explique par les tourbillons marginaux d'une aile courte, et par la vitesse à corriger en cours d'essai. Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %."
+    "summary_long": "Résultats mesurés : décrochage à 14°, comme la théorie ; portance maximale mesurée 0,80 contre 1,21 en théorie 2D, un écart que l'équipe explique par les tourbillons marginaux d'une aile courte, et par la vitesse à corriger en cours d'essai. Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %.",
+    "theme": "analyser"
   },
   {
     "id": "but-electronique-embarquee",
@@ -509,7 +525,8 @@
     "docs": [],
     "link": "but-electronique-embarquee.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
-    "domain": "perso"
+    "domain": "perso",
+    "theme": "numerique"
   },
   {
     "year": 2026,
@@ -541,7 +558,8 @@
       "but-cd-nomenclature": "Vue éclatée numérotée : moteur, roues dentées, chariot, châssis, axe de guidage, carter, vis.",
       "but-cd-3d": "Modèle 3D du mécanisme : moteur, train d'engrenages et chariot à crémaillère."
     },
-    "link": "but-sae-1-1.html"
+    "link": "but-sae-1-1.html",
+    "theme": "analyser"
   },
   {
     "year": 2026,
@@ -571,7 +589,8 @@
       "but-levesac-sujet": "Sujet : lève-sac de tracteur, bras de 3,9 m de long, hauteur maximale 4,5 m.",
       "but-levesac-coupe": "Dessin à la main de la coupe A-A de la liaison pivot : bâti soudé, vérin, axe épaulé, entretoises, rondelle, circlips."
     },
-    "link": "but-sae-1-2.html"
+    "link": "but-sae-1-2.html",
+    "theme": "concevoir"
   },
   {
     "id": "but-dessin-ensemble",
@@ -597,6 +616,7 @@
     "alt": {
       "but-dessin-ensemble": "Mise en plan : vue de face, coupe A-A montrant le ressort et la vis, et vue isométrique de l'ensemble."
     },
-    "link": "but-dessin-ensemble.html"
+    "link": "but-dessin-ensemble.html",
+    "theme": "concevoir"
   }
 ]

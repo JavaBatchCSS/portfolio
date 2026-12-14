@@ -19,7 +19,7 @@ try {
     <article class="proof" id="${p.id}">
       <header>
         <span class="tag">${esc(p.period)} · ${domainChip(dById[p.domain])}</span>
-        <h2>${esc(p.title)}</h2>
+        <h3>${esc(p.title)}</h3>
         <div class="chips">${p.competencies.map((c) => competenceChip(c, cName[c])).join("")}${p.situations.map((s) => situationChip(s, sName[s])).join("")}</div>
       </header>
       ${(p.images || []).length ? `<div class="gallery">${p.images.map((i) => `<figure>${picture(i, p.alt[i], "(min-width: 900px) 33vw, 100vw")}</figure>`).join("")}</div>` : ""}
@@ -39,7 +39,9 @@ try {
 
   const render = (f) => {
     const rows = sorted.filter((p) => matches(p, f, domaines));
-    root.innerHTML = rows.map(card).join("") || '<p>Aucune réalisation ne correspond à ces filtres. <a href="realisations.html">Réinitialiser</a></p>';
+    const groups = (ref.themes || []).map((t) => ({ t, rows: rows.filter((p) => p.theme === t.id) })).filter((g) => g.rows.length);
+    const index = groups.length > 1 ? `<nav class="theme-index" aria-label="Thèmes">${groups.map((g) => `<a href="#theme-${g.t.id}">${esc(g.t.name)} <b>${g.rows.length}</b></a>`).join("")}</nav>` : "";
+    root.innerHTML = index + groups.map((g) => `<section class="theme" id="theme-${g.t.id}"><h2>${esc(g.t.name)}</h2><p class="theme-sum">${esc(g.t.summary)}</p><div class="theme-cards">${g.rows.map(card).join("")}</div></section>`).join("") || '<p>Aucune réalisation ne correspond à ces filtres. <a href="realisations.html">Réinitialiser</a></p>';
     count.textContent = `${rows.length} réalisation${rows.length > 1 ? "s" : ""} sur ${sorted.length}`;
     summary.textContent = describe(f, ref);
   };

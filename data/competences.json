@@ -95,5 +95,27 @@
       "summary": "Électronique embarquée, hors formation.",
       "page": "but-electronique-embarquee.html"
     }
+  ],
+  "themes": [
+    {
+      "id": "concevoir",
+      "name": "Concevoir et dessiner",
+      "summary": "Modèles 3D, plans, mises en plan et dimensionnement : de l'idée au dessin exploitable."
+    },
+    {
+      "id": "fabriquer",
+      "name": "Préparer et fabriquer",
+      "summary": "Listes de pièces, gammes de montage, découpe, usinage, moulage et réalisation."
+    },
+    {
+      "id": "analyser",
+      "name": "Analyser, mesurer et tester",
+      "summary": "Démontage de mécanismes, relevés, essais en soufflerie et lecture des résultats."
+    },
+    {
+      "id": "numerique",
+      "name": "Outils numériques et électronique",
+      "summary": "Boutique en ligne, maintenance et projets d'électronique embarquée."
+    }
   ]
 }

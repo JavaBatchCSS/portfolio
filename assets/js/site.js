@@ -31,3 +31,23 @@ try {
   const initial = site.name !== "Prénom Nom" ? ` — ${site.name}` : "";
   if (initial && !document.title.includes(site.name)) document.title += initial;
 } catch (error) { console.error(error); }
+
+// Sommaire de page : pour les pages à plusieurs sections, un bandeau d'ancres sous le titre
+(() => {
+  const secs = $$("main section[id]").filter((s) => s.querySelector("h2"));
+  if (secs.length < 3) return;
+  const bar = document.createElement("nav");
+  bar.className = "page-index";
+  bar.setAttribute("aria-label", "Sur cette page");
+  bar.innerHTML = '<div class="wrap"><span>Sur cette page</span>' + secs.map((s) =>
+    `<a href="#${s.id}">${s.querySelector("h2").textContent.trim()}</a>`).join("") + "</div>";
+  const title = document.querySelector("main .page-title, main .hero");
+  (title || document.querySelector("main")).after(bar);
+  const links = [...bar.querySelectorAll("a")];
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) links.forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + e.target.id));
+    });
+  }, { rootMargin: "-30% 0px -60% 0px" });
+  secs.forEach((s) => io.observe(s));
+})();
