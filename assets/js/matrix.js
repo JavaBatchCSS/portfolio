@@ -32,7 +32,7 @@ try {
         <td><a href="realisations.html#${p.id}">${esc(p.title)}</a>
           <span class="origin">${esc(p.period)} · <a href="realisations.html?d=${p.domain}">${esc(domainName[p.domain])}</a></span></td>
         <td><div class="chips">${p.situations.map((s) => situationChip(s, situations.find((x) => x.id === s)?.name)).join("")}</div></td>
-        ${competences.map((c) => `<td class="mark">${p.competencies.includes(c.id)
+        ${competences.map((c) => `<td class="mark${p.competencies.includes(c.id) ? " on" : ""}" data-c="${c.id}">${p.competencies.includes(c.id)
           ? `<a class="dot-link" href="realisations.html#${p.id}" aria-label="${c.id} mobilisée : voir la preuve « ${esc(p.title)} »"><span class="dot"></span></a>`
           : '<span class="sr-only">non</span>'}</td>`).join("")}
       </tr>`).join("") || `<tr><td colspan="${2 + competences.length}">Aucune réalisation ne correspond à ces filtres. <a href="competences.html">Réinitialiser</a></td></tr>`;
