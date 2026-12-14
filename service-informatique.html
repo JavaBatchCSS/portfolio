@@ -34,8 +34,8 @@
     <nav class="breadcrumb" aria-label="Fil d'Ariane"><div class="wrap"><ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Informatique</li></ol></div></nav>
     <div class="wrap page-title">
       <span class="kicker">Informatique · Service informatique de la fédération</span>
-      <h1>Une boutique en ligne, de la conception à la maintenance</h1>
-      <p>Le service informatique de la fédération développe et entretient ses outils en ligne. Je détaille la boutique, à partir de son guide de maintenance, puis deux autres outils. Rien de confidentiel n'est publié : ni accès, ni secret, ni donnée interne.</p>
+      <h1>Informatique : la boutique de la fédération et deux outils de camp</h1>
+      <p>La fédération a un service informatique qui développe et entretient ses outils en ligne. Je présente ici la boutique, à partir de son guide de maintenance, puis deux autres outils. Je n'y mets rien de confidentiel : ni accès, ni secret, ni donnée interne.</p>
       <p><span class="todo">À compléter : mon rôle exact, depuis quand, avec qui.</span></p>
     </div>
     <div class="wrap"><aside class="cartouche" aria-label="Repères de la page">
@@ -46,7 +46,7 @@
 
     <section id="boutique" style="padding-top:1rem">
       <div class="wrap">
-        <div class="section-head"><span class="kicker">01 · Conception</span><h2>Architecture</h2><p>Une application web sur Google Apps Script : un classeur Google Sheets joue le rôle de base de données, Drive stocke les documents (bordereaux, catalogues, images), HelloAsso encaisse les paiements par carte et Mondial Relay propose la livraison en point relais.</p></div>
+        <div class="section-head"><span class="kicker">01 · Conception</span><h2>Comment la boutique est construite</h2><p>Une application web sur Google Apps Script : un classeur Google Sheets joue le rôle de base de données, Drive stocke les documents (bordereaux, catalogues, images), HelloAsso encaisse les paiements par carte et Mondial Relay propose la livraison en point relais.</p></div>
         <p class="links ctx"><span>Compétences <a class="chip" href="competences.html?c=C1#matrice">C1</a> <a class="chip" href="competences.html?c=C2#matrice">C2</a></span> <span>Situations <a class="chip situation" href="competences.html?s=BE#matrice">BE</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span> <a href="realisations.html#boutique-gdb-conception">Voir la preuve</a> · <a href="competences.html#row-boutique-gdb-conception">Dans la matrice</a></p>
         <figure class="diagram"><svg class="arch" viewBox="0 0 920 400" role="img" aria-labelledby="arch-t arch-d">
           <title id="arch-t">Architecture de la boutique en ligne</title>
@@ -67,29 +67,24 @@
             <text x="795" y="296" text-anchor="middle">Mondial Relay</text><text class="sub" x="795" y="316" text-anchor="middle">livraison en point relais</text>
             <text x="795" y="356" text-anchor="middle">ChatGDB</text><text class="sub" x="795" y="376" text-anchor="middle">assistant IA intégré</text></g>
         </svg><figcaption>Architecture simplifiée de la boutique (schéma réalisé à partir du guide de maintenance).</figcaption></figure>
-        <div class="figures" style="margin-top:2rem">
-          <div><b>3</b><span>interfaces : client, vendeur, administrateur</span></div>
-          <div><b>51</b><span>fichiers servis par le déploiement</span></div>
-          <div><b>2</b><span>services externes intégrés : paiement, livraison</span></div>
-          <div><b>543</b><span>versions publiées de la boutique à ce jour</span></div>
-        </div>
+        <p class="prose" style="margin-top:2rem">En chiffres : trois interfaces, 51 fichiers, deux services externes (paiement et livraison) et 543 versions publiées à ce jour.</p>
       </div>
     </section>
 
     <section class="band" id="utilisateurs">
       <div class="wrap">
-        <div class="section-head"><span class="kicker">02 · Besoin</span><h2>Trois types d'utilisateurs, trois interfaces</h2><p>Chaque profil a ses écrans et ses droits : les fonctions sensibles sont protégées côté serveur, et la connexion peut se faire avec un compte Google.</p></div>
-        <div class="cards">
-          <article class="card"><span class="tag">Interface 1</span><h3>Client</h3><p>Parcourir le catalogue, commander, choisir le paiement et la livraison, suivre sa commande.</p></article>
-          <article class="card"><span class="tag">Interface 2</span><h3>Vendeur</h3><p>Traiter les commandes, préparer les colis, gérer les ruptures, régler paiement et livraison.</p></article>
-          <article class="card"><span class="tag">Interface 3</span><h3>Administrateur</h3><p>Paramétrer la boutique, gérer les accès et les réglages métier, piloter les statistiques.</p></article>
-        </div>
+        <div class="section-head"><span class="kicker">02 · Besoin</span><h2>Trois profils, trois interfaces</h2><p>Chacun a ses écrans et ses droits. Les fonctions sensibles sont protégées côté serveur, et on peut se connecter avec un compte Google.</p></div>
+        <ul class="plain-links">
+          <li><strong>Client</strong> : parcourir le catalogue, commander, choisir le paiement et la livraison, suivre sa commande.</li>
+          <li><strong>Vendeur</strong> : traiter les commandes, préparer les colis, gérer les ruptures, régler paiement et livraison.</li>
+          <li><strong>Administrateur</strong> : paramétrer la boutique, gérer les accès et les réglages, suivre les statistiques.</li>
+        </ul>
       </div>
     </section>
 
     <section id="cycle">
       <div class="wrap">
-        <div class="section-head"><span class="kicker">03 · Exploitation</span><h2>Cycle de développement et de publication</h2><p>La maintenance suit une procédure écrite, pour que le projet reste transmissible.</p></div>
+        <div class="section-head"><span class="kicker">03 · Exploitation</span><h2>Comment on modifie la boutique sans la casser</h2><p>La maintenance suit une procédure écrite, pour que quelqu'un d'autre puisse reprendre le projet.</p></div>
         <p class="links ctx"><span>Compétences <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip" href="competences.html?c=C4#matrice">C4</a></span> <span>Situations <a class="chip situation" href="competences.html?s=BM#matrice">BM</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span> <a href="realisations.html#boutique-gdb-maintenance">Voir la preuve</a> · <a href="competences.html#row-boutique-gdb-maintenance">Dans la matrice</a></p>
         <ol class="steps-list">
           <li><strong>Modifier</strong> le code sur une branche de travail.</li>
@@ -99,13 +94,13 @@
           <li><strong>Déployer</strong> sur l'environnement de développement, sans créer de version.</li>
           <li><strong>Publier</strong> une version, avec une description, pour mettre la production à jour.</li>
         </ol>
-        <p><strong>Règle d'économie.</strong> La boutique en est à sa 543e version. À ce rythme on ne publie pas à chaque retouche : les modifications d'un même lot partent ensemble, sauf correctif urgent.</p>
+        <p>La boutique en est à sa 543e version. Avec autant de versions, on ne publie pas à chaque petite retouche : les modifications d'un même lot partent ensemble, sauf correctif urgent.</p>
       </div>
     </section>
 
     <section class="band" id="lien-gmp">
       <div class="wrap">
-        <div class="section-head"><span class="kicker">04 · Lien avec le GMP</span><h2>La même démarche qu'en production</h2><p>Un outil numérique suit un cycle de vie comme un produit mécanique. Chaque compétence du BUT se retrouve ici.</p></div>
+        <div class="section-head"><span class="kicker">04 · Lien avec le GMP</span><h2>Le lien avec le GMP</h2><p>Un outil numérique a un cycle de vie comme un produit mécanique, et on y retrouve chacune des quatre compétences du BUT.</p></div>
         <div class="table-scroll"><table>
           <thead><tr><th scope="col">Compétence</th><th scope="col">Dans la boutique</th></tr></thead>
           <tbody>

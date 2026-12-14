@@ -6,7 +6,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente 8 places, version D",
     "title": "Modélisation 3D de la tente 8 places",
-    "summary": "Modèle numérique complet de la structure en bois rond réalisé sous FreeCAD, avec points de vue normalisés (iso, face, dessus…) et export X3D consultable en 3D dans le navigateur.",
+    "summary": "J'ai modélisé toute la structure de la tente sous FreeCAD. Le modèle se regarde sous plusieurs angles (isométrique, face, dessus) et on peut le faire tourner directement dans le navigateur.",
     "role": "À compléter : ce que j'ai modélisé moi-même.",
     "competencies": [
       "C2",
@@ -39,7 +39,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente 8 places, version D",
     "title": "Liste des pièces et gamme de coupe et d'usinage",
-    "summary": "14 références, 39 pièces, 81,4 m de bois rond. Pour chaque référence : quantité, longueur, plage de diamètre, précision de coupe (exacte à ± 15 cm) et usinages (tenons sciés, mi-bois, trous de tarière, fendage).",
+    "summary": "Avant de couper quoi que ce soit, il fallait savoir quoi couper : 14 références, 39 pièces, 81,4 m de bois rond au total. Pour chacune j'ai noté la quantité, la longueur, le diamètre accepté, la précision de coupe (± 15 cm) et les usinages à prévoir : tenons, mi-bois, trous de tarière, fendage.",
     "role": "À compléter : ma part dans la définition des pièces.",
     "competencies": [
       "C2",
@@ -72,7 +72,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente 8 places, version D",
     "title": "Gamme d'assemblage en 16 étapes",
-    "summary": "Séquence de montage : sous-ensembles, symétrie centrale, pièces ajoutées à chaque étape (4, 5, 9, 18 … 39 pièces cumulées), puis pose du paraboloïde hyperbolique (PH) ; vérification par recoupement des quantités par référence.",
+    "summary": "Le montage se fait en 16 étapes, par sous-ensembles. À chaque étape on ajoute des pièces (4, 5, 9, 18… jusqu'à 39), puis on pose le paraboloïde hyperbolique, la toile en forme de selle. Je recompte les pièces par référence à chaque fois pour vérifier qu'il n'en manque pas.",
     "role": "À compléter.",
     "competencies": [
       "C2",
@@ -105,7 +105,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Camp scout : réalisation de la tente",
     "title": "Réalisation sur le terrain et organisation du chantier",
-    "summary": "Coupe, usinage (scie, tarière, couteau) et assemblage par ligatures de la tente et de son mobilier, en patrouille, avec des moyens limités et des règles de sécurité.",
+    "summary": "Sur le terrain, on coupe, on perce à la tarière, on taille au couteau et on assemble par ligatures, en patrouille, avec peu de moyens et des règles de sécurité à respecter. La même méthode a servi pour la tente et pour le mobilier.",
     "role": "À compléter : mon rôle dans l'équipe.",
     "competencies": [
       "C3",
@@ -138,7 +138,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
     "title": "Plans de définition de la tente 2026 (vue d'ensemble et cotation)",
-    "summary": "Deux planches au cartouche normalisé (dessinateur, échelle 1:20 et 1:40, format A4, version 1) : une vue d'ensemble de la structure et une planche de cotation fonctionnelle (hauteurs, largeurs, entraxes, longueurs de pièces). Client : la patrouille du Cerf.",
+    "summary": "Deux planches pour la tente 2026 : une vue d'ensemble de la structure, et une planche de cotation avec les hauteurs, les largeurs, les entraxes et les longueurs de pièces. Échelles 1:20 et 1:40, format A4.",
     "role": "Dessinateur de la tente : modèle 3D et mise en plan.",
     "competencies": [
       "C1",
@@ -177,7 +177,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
     "title": "Liste de débit 2026 : 42 pièces, 74,8 m de bois rond",
-    "summary": "Tableau de débit de la version 2026 : dix références (pieds, équerres fendues, traverses de plusieurs longueurs) avec longueur, plage de section et quantité, plus les faîtières à ajuster sur place.",
+    "summary": "La liste de débit de 2026 : 42 pièces, 74,8 m de bois rond, réparties en dix références (pieds, équerres fendues, traverses de plusieurs longueurs). Les faîtières ne sont pas coupées d'avance, on les ajuste sur place.",
     "role": "À compléter : établissement de la liste, repérage des variantes.",
     "competencies": [
       "C2",
@@ -205,7 +205,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
     "title": "Évolution du projet : de la version D à la V2.0 « fermée »",
-    "summary": "Suite de modèles FreeCAD montrant l'évolution de la conception, des deux demi-structures initiales à la version V2.0 « fermée », avec export X3D consultable en 3D dans le navigateur.",
+    "summary": "La conception a beaucoup changé en cours de route. Ces modèles FreeCAD montrent le chemin : deux demi-structures au départ, puis la version V2.0 « fermée ». Chaque étape peut se regarder en 3D.",
     "role": "À compléter : choix de conception retenus et raisons.",
     "competencies": [
       "C1",
@@ -236,7 +236,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Camp scout : mobilier",
     "title": "Mobilier de camp en bois rond",
-    "summary": "Table à plateau en lattes et lits surélevés, assemblés par ligatures et entailles : dimensionner, choisir les pièces dans la matière disponible, assembler sans quincaillerie.",
+    "summary": "Une table à plateau en lattes et des lits surélevés, faits de la même façon que la tente : des pièces choisies dans le bois disponible, assemblées par ligatures et entailles, sans quincaillerie.",
     "role": "À compléter.",
     "competencies": [
       "C2",
@@ -266,7 +266,7 @@
     "ue": "Scoutisme · Service informatique de la fédération",
     "context": "Boutique en ligne de la fédération (« Boutique GDB »)",
     "title": "Boutique en ligne de la fédération : architecture et interfaces",
-    "summary": "Application web sur Google Apps Script : un classeur Google Sheets sert de base de données, Drive stocke documents et images, le paiement par carte passe par HelloAsso et la livraison en point relais par Mondial Relay. Trois interfaces (client, vendeur, administrateur) aux droits distincts, et un assistant IA intégré.",
+    "summary": "La fédération vend ses articles en ligne, et j'ai travaillé sur cette boutique. Elle tourne sur Google Apps Script : un classeur Google Sheets sert de base de données, Drive garde les documents et les images, HelloAsso prend les paiements par carte et Mondial Relay gère la livraison en point relais. Il y a trois interfaces, une pour le client, une pour le vendeur et une pour l'administration.",
     "role": "À compléter : ma part dans la conception et le développement.",
     "competencies": [
       "C1",
@@ -291,7 +291,7 @@
     "ue": "Scoutisme · Service informatique de la fédération",
     "context": "Boutique en ligne de la fédération (« Boutique GDB »)",
     "title": "Maintenance, tests et déploiement versionné de la boutique",
-    "summary": "Application de 51 fichiers, déjà à sa 543e version. Chaque changement suit le même cycle écrit : modification, vérification de cohérence, tests automatisés, aperçu local, déploiement de développement, puis publication. J'ai aussi rédigé un guide de maintenance pour transmettre le projet.",
+    "summary": "La boutique compte 51 fichiers et en est à sa 543e version. Pour éviter de casser quelque chose, chaque changement suit toujours les mêmes étapes : je modifie, je vérifie la cohérence, je lance les tests, je regarde le résultat en local, je déploie en développement, et seulement après je publie.",
     "role": "À compléter : ma part dans la maintenance et la documentation.",
     "competencies": [
       "C3",
@@ -315,7 +315,7 @@
     "ue": "BUT 1 GMP",
     "context": "TP de fabrication : tôlerie",
     "title": "Maquette d'avion en tôle : découpe, gravure et pliage",
-    "summary": "Avion en tôle dont les pièces sont découpées et gravées (« IUT », « GMP », « Toulouse »), puis pliées à la plieuse et assemblées sur un socle en tôle.",
+    "summary": "Un avion en tôle : les pièces sont découpées et gravées (« IUT », « GMP », « Toulouse »), pliées à la plieuse puis montées sur un socle, en tôle aussi.",
     "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
     "competencies": [
       "C2",
@@ -349,7 +349,7 @@
     "ue": "BUT 1 GMP",
     "context": "TP de fabrication : usinage",
     "title": "Cadran solaire : programmation et usinage CNC",
-    "summary": "Dossier de fabrication « Cadran solaire » : calcul des coordonnées de rainurages et de gravures, programmation, puis usinage sur centre d'usinage à commande numérique d'une pièce d'aluminium gravée « BUT GMP Toulouse ».",
+    "summary": "Pour ce cadran solaire, j'ai calculé les coordonnées des rainures et des gravures, écrit le programme, puis usiné la pièce en aluminium sur un centre d'usinage à commande numérique. Elle porte la gravure « BUT GMP Toulouse ».",
     "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
     "competencies": [
       "C2",
@@ -383,7 +383,7 @@
     "ue": "BUT 1 GMP",
     "context": "TP de fabrication : fonderie",
     "title": "Fonderie : moulage au sable et pièce coulée",
-    "summary": "Moule en sable (châssis ouvert, empreinte, noyaux) et pièce coulée en alliage léger reproduisant une croix occitane, avec sa queue d'attache.",
+    "summary": "Un moule en sable (châssis ouvert, empreinte, noyaux) et la pièce coulée dedans, en alliage léger : une croix occitane, avec sa queue d'attache.",
     "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
     "competencies": [
       "C2",
@@ -413,7 +413,7 @@
     "ue": "BUT 1 GMP",
     "context": "TP d'analyse de systèmes",
     "title": "Démontage d'un moteur thermique et analyse fonctionnelle",
-    "summary": "Moteur monocylindre démonté sur poste de travail, avec une fiche guidant le démontage, l'analyse fonctionnelle des pièces et la chaîne d'énergie.",
+    "summary": "Démonter un moteur monocylindre sur un poste de travail, en suivant une fiche, puis comprendre à quoi sert chaque pièce et comment l'énergie circule dans le moteur.",
     "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
     "competencies": [
       "C1",
@@ -441,7 +441,7 @@
     "ue": "BUT 1 GMP",
     "context": "TP n°2 · Thermistance",
     "title": "TP d'électricité : capteur de température à thermistance",
-    "summary": "Caractérisation d'un capteur de température : pont diviseur de tension, tension aux bornes de la thermistance relevée en fonction de la température d'un bain chauffé, et comparateur intégré, en respectant les consignes de sécurité du TP.",
+    "summary": "Ce TP d'électricité portait sur un capteur de température à thermistance. J'ai monté un pont diviseur de tension, relevé la tension aux bornes de la thermistance pendant qu'un bain chauffait, et utilisé le comparateur intégré, en respectant les consignes de sécurité.",
     "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
     "competencies": [
       "C2",
@@ -469,7 +469,7 @@
     "ue": "BUT 1 GMP",
     "context": "SAÉ 1.3 · Équipe de quatre",
     "title": "SAÉ 1.3 : profil d'aile NACA 23015, de la conception à la soufflerie",
-    "summary": "Profil d'aile NACA 23015 conçu et réalisé en balsa : points du profil sous Excel, nervures et gabarit de ponçage modélisés sous Catia, découpe et gravure laser, puis mesures de portance en soufflerie comparées à la théorie.",
+    "summary": "Un profil d'aile NACA 23015 en balsa, de bout en bout : points du profil sous Excel, nervures et gabarit de ponçage modélisés sous Catia, découpe et gravure au laser, puis mesures de portance en soufflerie, comparées à la théorie.",
     "role": "J'ai participé à toutes les étapes, en compensant des absences dans l'équipe (d'après mon compte rendu personnel).",
     "competencies": [
       "C2",
@@ -506,7 +506,7 @@
     "ue": "Projet personnel",
     "context": "Projet personnel",
     "title": "Électronique embarquée : émetteur 433 MHz et caméra ESP32-S3",
-    "summary": "Boîtier avec carte radio 433 MHz, antenne et bornier, câblé sur plaque à trous ; carte ESP32-S3 avec caméra fixée dans un boîtier de caméra de surveillance détournée.",
+    "summary": "Deux montages d'électronique : un boîtier avec une carte radio 433 MHz, son antenne et un bornier, câblé sur plaque à trous, et une carte ESP32-S3 avec caméra, placée dans un boîtier de caméra de surveillance récupéré.",
     "role": "À compléter : conception, câblage et programmation (projet personnel).",
     "competencies": [
       "C2"
@@ -537,7 +537,7 @@
     "id": "but-sae-1-1",
     "context": "SAÉ 1.1 · Binôme",
     "title": "SAÉ 1.1 : analyse du mécanisme de déplacement du laser d'un lecteur CD",
-    "summary": "Lecteur CD démonté : nomenclature, classes d'équivalence, graphe des liaisons, schéma cinématique, puis calcul de la vitesse du chariot (3,6 mm/s) à partir d'un rapport de réduction de 1/35.",
+    "summary": "On a démonté un lecteur CD pour comprendre comment il déplace son laser : nomenclature, classes d'équivalence, graphe des liaisons, schéma cinématique. J'ai fini par calculer la vitesse du chariot, 3,6 mm/s, à partir d'un rapport de réduction de 1/35.",
     "summary_long": "Moteur à 500 tr/min, deux trains d'engrenages (10/60 puis 12/70) : le pignon qui entraîne la crémaillère (pas 1,25 mm) tourne à 14,3 tr/min, d'où une vitesse de chariot de 3,57·10⁻³ m/s.",
     "role": "À compléter : ma part du travail dans le binôme (démontage, schéma cinématique, calculs).",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
@@ -570,7 +570,7 @@
     "id": "but-sae-1-2",
     "context": "SAÉ 1.2 · Travail individuel",
     "title": "SAÉ 1.2 : modification d'un lève-sac de tracteur",
-    "summary": "Étude d'un bras de levage à vérin : statique graphique à cinq hauteurs du bras (1,5 à 4,5 m), course minimale du vérin, effort critique, puis dessin d'une liaison pivot en coupe A-A.",
+    "summary": "Le sujet : modifier un lève-sac de tracteur. J'ai fait la statique graphique pour cinq hauteurs du bras (de 1,5 à 4,5 m), cherché la course minimale du vérin et l'effort critique, puis dessiné une liaison pivot en coupe A-A.",
     "summary_long": "Le tracé donne un vérin de 660 à 960 mm (course minimale 300 mm) et un effort qui monte de 24 400 N à 35 200 N en haut de course : c'est l'effort critique qui dimensionne le vérin. Le dessin d'ensemble représente le pivot : axe épaulé, entretoises, rondelle et circlips.",
     "role": "Travail individuel, rendu en jalons : tracés à l'échelle, relevés au papier millimétré, dessin à la main.",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
@@ -601,7 +601,7 @@
     "domain": "but",
     "context": "Dessin technique assisté par ordinateur",
     "title": "Mise en plan d'un ensemble mécanique à ressort",
-    "summary": "Mise en plan d'un ensemble à ressort et vis : vue de face, coupe A-A et vue isométrique, avec traits d'axe, hachures et filetages normalisés.",
+    "summary": "Une mise en plan d'un ensemble à ressort et vis : vue de face, coupe A-A et vue isométrique, avec traits d'axe, hachures et filetages normalisés.",
     "role": "À compléter : contexte du dessin (TP ou SAÉ) et ce que j'ai modélisé.",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "competencies": [
@@ -638,7 +638,7 @@
     "id": "igr-scoutmap",
     "context": "Outil en ligne de la fédération",
     "title": "IGR ScoutMap : préparer itinéraires, grands jeux et raids",
-    "summary": "Application web de tracé d'itinéraires sur carte IGN au 1:20 000 : aller simple ou boucle, parcours optimisé, mode sans carte pour la boussole, export PDF.",
+    "summary": "Une application web pour préparer des itinéraires, des grands jeux ou des raids sur la carte IGN au 1:20 000. On trace un aller simple ou une boucle, elle propose un parcours optimisé, et il y a un mode sans carte pour travailler à la boussole. Le résultat s'exporte en PDF.",
     "images": [
       "tool-scoutmap"
     ],
@@ -666,7 +666,7 @@
     "id": "soleadworks",
     "context": "Outil en ligne de la fédération",
     "title": "SoLeadWorks : concevoir du mobilier en bois rond",
-    "summary": "Application web de conception de mobilier de froissartage : traverses, assemblages en tenons et mi-bois, plan coté et liste du bois à couper.",
+    "summary": "Une application web pour concevoir du mobilier de froissartage : on place les traverses, on choisit les assemblages (tenons, mi-bois), et elle sort un plan coté et la liste du bois à couper.",
     "images": [
       "tool-soleadworks"
     ],
@@ -683,7 +683,7 @@
     "domain": "perso",
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'une centrale vapeur Bosch Sensixx",
-    "summary": "Centrale vapeur Bosch Sensixx B22L ouverte pour chercher la panne : accès à la chaudière, à l'électrovanne, à la carte électronique et au câblage, avec un montage de test provisoire par pinces crocodiles.",
+    "summary": "J'ai ouvert une centrale vapeur Bosch Sensixx B22L pour chercher la panne. On accède à la chaudière, à l'électrovanne, à la carte électronique et au câblage, et j'ai monté un circuit de test provisoire avec des pinces crocodiles.",
     "role": "À compléter : la panne constatée, le diagnostic, la pièce remplacée et le résultat.",
     "reflection": "À compléter : ce que cette réparation m'a appris, difficultés rencontrées.",
     "competencies": [

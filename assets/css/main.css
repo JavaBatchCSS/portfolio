@@ -562,3 +562,18 @@ section[id] { scroll-margin-top: 4.2rem; }
 .results .res-kind { margin-left: .7rem; color: #6a7b88; font-size: .85rem; }
 .results p { margin: .25rem 0 0; color: #3a4b55; }
 @media (max-width: 960px) { .site-search { margin: .6rem 0 0; } .site-search input { width: 100%; min-height: 44px; } }
+
+/* Apparence plus sobre : pas de surtitres, texte courant en colonne */
+.kicker { display: none; }
+.prose { max-width: 40rem; }
+.prose h2 { margin-bottom: 1rem; }
+.prose p { margin: 0 0 1.1rem; line-height: 1.65; }
+.prose-band { padding-block: 3rem; }
+.plain-links { list-style: none; margin: 0 0 1.2rem; padding: 0; }
+.plain-links li { padding: .55rem 0; border-top: 1px solid var(--line); line-height: 1.5; }
+.plain-links li:last-child { border-bottom: 1px solid var(--line); }
+.plain-links a { font-weight: 600; }
+.formation-grid > p { margin: 0; max-width: 34rem; }
+.facts span { text-transform: none; letter-spacing: 0; font-size: .9rem; }
+.prose-band > .wrap.prose { max-width: none; }
+.prose-band > .wrap.prose > * { max-width: 40rem; }
