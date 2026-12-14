@@ -476,3 +476,9 @@ section[id] { scroll-margin-top: 4.2rem; }
 .site-nav { gap: .4rem; }
 .site-nav a[aria-current] { color: #fff; background: rgba(255,255,255,.12); border-bottom-color: var(--signal); }
 @media (max-width: 960px) { .site-nav a, .site-nav a[aria-current] { padding: .8rem 0; } }
+
+/* Logo collé au bord gauche de l'en-tête */
+.site-header > .wrap { max-width: none; padding-left: 0; padding-right: clamp(1rem, 3vw, 2.5rem); }
+.facts a[data-site-github] { font-size: .85rem; color: #5a6f84; text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.facts a[data-site-github]:hover { color: var(--blue); }
+.site-header > .wrap { width: 100%; margin-inline: 0; box-sizing: border-box; }

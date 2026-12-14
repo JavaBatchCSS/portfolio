@@ -674,5 +674,29 @@
       "tool-soleadworks": "SoLeadWorks : accueil avec le modèle 3D d'un établi de camp."
     },
     "link": "service-informatique.html#soleadworks"
+  },
+  {
+    "id": "but-centrale-vapeur",
+    "year": 2026,
+    "period": "2026",
+    "ue": "Projet personnel",
+    "domain": "perso",
+    "context": "Projet personnel · Dépannage d'un appareil domestique",
+    "title": "Réparation d'une centrale vapeur Bosch Sensixx",
+    "summary": "Centrale vapeur Bosch Sensixx B22L ouverte pour chercher la panne : accès à la chaudière, à l'électrovanne, à la carte électronique et au câblage, avec un montage de test provisoire par pinces crocodiles.",
+    "role": "À compléter : la panne constatée, le diagnostic, la pièce remplacée et le résultat.",
+    "reflection": "À compléter : ce que cette réparation m'a appris, difficultés rencontrées.",
+    "competencies": [
+      "C1",
+      "C4"
+    ],
+    "situations": [
+      "BM"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "theme": "analyser",
+    "link": "but-centrale-vapeur.html"
   }
 ]
