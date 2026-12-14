@@ -1,13 +1,13 @@
 {
-  "name": "Prénom Nom",
+  "name": "Jean-Baptiste Combet",
   "program": "BUT Génie mécanique et productique",
-  "year": "1re année",
-  "institution": "IUT à compléter",
-  "email": "",
+  "year": "BUT 1 (1re année)",
+  "institution": "IUT de Toulouse · Département GMP · Maison de la Formation Jacqueline Auriol",
+  "email": "jb.combet@fsggb.fr",
   "pitch": "39 pièces de bois rond, de la modélisation 3D à l'assemblage final. Mes compétences de GMP se sont d'abord construites en camp scout, par le froissartage.",
   "about": [
-    "À compléter : qui je suis, ce qui m'a conduit au BUT GMP, ce que le scoutisme m'a appris.",
-    "À compléter : projet professionnel et poursuite d'études visée."
+    "Étudiant en première année de BUT Génie mécanique et productique à l'IUT de Toulouse, en formation GMP pour l'aéronautique et le spatial à la Maison de la Formation Jacqueline Auriol.",
+    "À compléter : ce qui m'a conduit au GMP, ce que le scoutisme et le froissartage m'ont appris, mon projet professionnel."
   ],
   "updated": "2026"
 }

@@ -60,7 +60,8 @@ test("preuves : compétences, situations, images et documents valides", () => {
   }
 });
 
-test("confidentialité : aucune adresse e-mail réelle dans les données", () => {
-  const all = JSON.stringify([site, preuves, referentiel]);
-  assert.ok(!/@fsggb\.fr/i.test(all));
+test("identité : nom et e-mail renseignés, e-mail bien formé, aucun e-mail dans les autres données", () => {
+  assert.notEqual(site.name, "Prénom Nom");
+  assert.match(site.email, /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i);
+  assert.ok(!JSON.stringify([preuves, referentiel, pieces, steps]).includes("@"));
 });

@@ -168,3 +168,7 @@ td ul { margin: 0; padding-left: 1.1em; } td li { margin: 0; }
 .site-footer button { background: transparent; color: #fff; border: 1px solid #5d7a8e; border-radius: var(--r); padding: .5rem .9rem; font: inherit; cursor: pointer; }
 .site-footer button:hover { background: #1b4663; }
 noscript .wrap { padding: 1rem; background: var(--wood-soft); }
+
+.logos { display: flex; flex-wrap: wrap; gap: 2rem 3rem; align-items: center; }
+.logos img { height: 96px; width: auto; max-width: 100%; border-radius: 0; background: transparent; }
+.note { font-size: .82rem; color: var(--muted); margin-top: 1rem; }

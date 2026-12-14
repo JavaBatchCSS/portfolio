@@ -27,7 +27,7 @@
     "id":"tente-gamme-assemblage","year":2025,"period":"2025","origin":"avant-but",
     "ue":"Avant BUT · Scoutisme (froissartage)","context":"Projet de camp : tente 8 places, version D",
     "title":"Gamme d'assemblage en 16 étapes",
-    "summary":"Séquence de montage : sous-ensembles, symétrie centrale, pièces ajoutées à chaque étape (4, 5, 9, 18 … 39 pièces cumulées), avec vérification par recoupement des quantités par référence.",
+    "summary":"Séquence de montage : sous-ensembles, symétrie centrale, pièces ajoutées à chaque étape (4, 5, 9, 18 … 39 pièces cumulées), puis pose du paraboloïde hyperbolique (PH) ; vérification par recoupement des quantités par référence.",
     "role":"À compléter.",
     "competencies":["C2","C3"],"situations":["BM"],
     "images":["fiche-montage"],"alt":{"fiche-montage":"Les 16 étapes de montage, de la première traverse à la structure complète."},
