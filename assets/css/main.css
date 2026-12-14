@@ -599,3 +599,5 @@ main figcaption, main .links, main .count { text-align: left; hyphens: none; }
 main .hero p, main .page-title p, main .prose p { max-width: 62ch; }
 @media (max-width: 520px) { main p, main .plain-links li, main .timeline span { text-align: left; hyphens: none; } }
 main figure figcaption, main figcaption { font-size: .875rem !important; }
+.gallery-3 { grid-template-columns: repeat(3, 1fr); align-items: end; }
+@media (max-width: 820px) { .gallery-3 { grid-template-columns: 1fr; } }
