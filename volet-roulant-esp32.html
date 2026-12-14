@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12324a">
+  <meta name="description" content="L'électronique d'un volet roulant Somfy était en panne. Je l'ai remplacée par une carte ESP32-S3 avec un récepteur radio et des relais, en gardant le moteur d'origine et en écrivant un nouveau logiciel pour que les télécommandes d'origine marchent toujours.">
+  <title>Volet roulant : une carte ESP32 à la place de la commande Somfy — Portfolio BUT GMP</title>
+  <link rel="preload" href="assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+</head>
+<body data-nav="profil.html">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Jean-Baptiste Combet, accueil"><img class="site-logo" src="assets/img/logo-site-1x.webp" srcset="assets/img/logo-site-1x.webp 1x, assets/img/logo-site-2x.webp 2x" width="148" height="56" alt=""><span class="brand-name">Jean-Baptiste COMBET</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav id="navigation" class="site-nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-home">Accueil</a>
+        <a href="scoutisme.html">Scoutisme</a>
+        <a href="service-informatique.html">Informatique</a>
+        <a href="but-gmp.html">BUT GMP</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="profil.html" class="nav-secondary">Profil</a>
+        <form class="site-search" role="search" action="recherche.html" method="get"><label class="sr-only" for="q-head">Rechercher dans le site</label><input id="q-head" name="q" type="search" placeholder="Rechercher" autocomplete="off"><button type="submit" aria-label="Lancer la recherche"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></form>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+<nav class="breadcrumb" aria-label="Fil d'Ariane"><div class="wrap"><ol><li><a href="index.html">Accueil</a></li><li><a href="profil.html">Profil</a></li><li aria-current="page">Volet roulant</li></ol></div></nav>
+    <div class="wrap page-title">
+      <span class="kicker">Projet personnel · Dépannage et refonte de la commande d'un volet roulant Somfy</span>
+      <h1>Volet roulant : une carte ESP32 à la place de la commande Somfy</h1>
+      <p>L'électronique d'un volet roulant Somfy était en panne. Je l'ai remplacée par une carte ESP32-S3 avec un récepteur radio et des relais, en gardant le moteur d'origine et en écrivant un nouveau logiciel pour que les télécommandes d'origine marchent toujours.</p>
+    </div>
+    <div class="wrap"><aside class="cartouche" aria-label="Repères de la page">
+      <div class="cell"><span class="cell-label">Domaine</span><span class="cell-value"><span class="dom">Projet personnel</span></span></div>
+      <div class="cell"><span class="cell-label">Compétences travaillées</span><span class="cell-value"><a class="chip" href="competences.html?c=C1#matrice">C1</a> <a class="chip" href="competences.html?c=C2#matrice">C2</a> <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip" href="competences.html?c=C4#matrice">C4</a> <a class="chip situation" href="competences.html?s=BE#matrice">BE</a></span></div>
+      <div class="cell wide"><span class="cell-label">Liens</span><ul class="cell-links"><li><a href="profil.html">Profil</a></li><li><a href="competences.html#row-volet-roulant-esp32">Dans la matrice</a></li><li><a href="realisations.html#volet-roulant-esp32">Dans les réalisations</a></li></ul></div>
+    </aside></div>
+    <section><div class="wrap">
+        <div class="gallery photos"></div>
+        <div class="proof-notes"><p>Je voulais garder le moteur tubulaire 230 V et ses fins de course mécaniques, et ne changer que la commande. Le module est construit autour d'un ESP32-S3 Mini, d'un récepteur radio CC1101 (433,42 MHz) et d'une carte relais. Il doit rester compatible avec la télécommande Somfy Telis 1 RTS qu'on utilisait déjà, et il ajoute un contrôle par le réseau pour la domotique.</p><p>Première étape, la radio. J'ai capté et analysé les signaux de la télécommande pour décoder le protocole Somfy RTS : l'adresse de la télécommande, la commande (monter, descendre, stop, programmation) et le code tournant, qui change à chaque appui. Ce code est gardé en mémoire non volatile, pour que le module le retrouve après une coupure de courant. L'appairage se fait avec un bouton virtuel.</p><p>Deuxième étape, le câblage. Ma carte réunissait en un seul bloc le lecteur microSD et le CC1101, et plusieurs broches de l'ESP32-S3 n'étaient pas utilisables. J'ai donc adapté tout le brochage à ce matériel figé, et alimenté le CC1101 depuis une broche de l'ESP32. Cela permet aussi de le redémarrer par logiciel s'il se bloque.</p><p>Troisième étape, la puissance. Avec deux relais indépendants, un bug au démarrage aurait pu alimenter la montée et la descente en même temps et détruire le moteur. Dans un moteur de volet, un condensateur relie les deux enroulements : quand l'un est alimenté, une tension élevée apparaît sur l'autre fil. J'ai donc changé de schéma : un premier relais marche-arrêt, puis un second qui choisit le sens. Il est ainsi physiquement impossible d'alimenter les deux sens, et le premier relais coupe tout à l'arrêt.</p><p>Le vrai problème est venu ensuite. À vide, tout marchait. Avec le moteur branché, l'ESP32 se figeait, le bus SPI se bloquait et la carte redémarrait, toujours au moment où le moteur s'arrêtait. Le moteur est une charge inductive : quand le relais s'ouvre, la coupure brutale du courant crée une surtension et un arc entre les contacts, et le bruit gagne la radio et l'ESP32. J'ai posé des filtres RC (snubbers) sur les contacts, séparé l'alimentation des bobines de relais de celle de la logique, réparti les tâches sur les deux cœurs de l'ESP32, filtré les interruptions de la radio et ajouté un court temps d'attente juste après chaque commutation. Si le SPI se désynchronise malgré tout, le CC1101 est réinitialisé.</p><p><span class="todo">À compléter : seul ou avec de l'aide, et l'état actuel (installé ? depuis quand ?) et les valeurs exactes des composants des filtres.</span></p><p><span class="todo">À compléter : ce que ce projet m'a appris, notamment sur les parasites électromagnétiques et sur la sécurité du 230 V.</span></p></div>
+      </div></section>
+    <nav class="pager wrap" aria-label="Pages voisines"><a class="prev" href="stage-fldi.html">← Stage de 3e chez FLDI</a><span></span></nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-id"><strong data-site="name">Jean-Baptiste Combet</strong><span>BUT 1 Génie mécanique et productique<br>IUT de Toulouse · MFJA<br><a class="gh-link" data-site-github href="https://github.com/javabatchcss" aria-label="GitHub" title="GitHub"><svg class="gh-logo" viewBox="0 0 16 16" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a></span></div>
+        <nav class="foot-nav" aria-label="Plan du site">
+          <ul><li><a href="index.html">Accueil</a></li><li><a href="scoutisme.html">Scoutisme</a></li><li><a href="service-informatique.html">Informatique</a></li><li><a href="but-gmp.html">BUT GMP</a></li></ul>
+          <ul><li><a href="projet-tente.html">La tente 2023-2026</a></li><li><a href="competences.html">Matrice des compétences</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="profil.html">Profil</a></li></ul>
+        </nav>
+      </div>
+      <div class="foot-filters">
+        <span class="foot-label">Retrouver une preuve par</span>
+        <span class="foot-group"><b>compétence</b><a href="competences.html?c=C1#matrice">C1</a><a href="competences.html?c=C2#matrice">C2</a><a href="competences.html?c=C3#matrice">C3</a><a href="competences.html?c=C4#matrice">C4</a></span>
+        <span class="foot-group"><b>situation</b><a href="competences.html?s=BE#matrice">BE</a><a href="competences.html?s=BM#matrice">BM</a><a href="competences.html?s=OPI#matrice">OPI</a></span>
+        <span class="foot-group"><b>domaine</b><a href="realisations.html?d=scoutisme">Scoutisme</a><a href="realisations.html?d=froissartage">Froissartage</a><a href="realisations.html?d=informatique">Informatique</a><a href="realisations.html?d=but">BUT GMP</a><a href="realisations.html?d=perso">Projets perso</a></span>
+      </div>
+      <div class="foot-line">
+        <span>Portfolio personnel d'étudiant · <span data-site="updated">2026</span></span>
+        <button id="print-button" type="button">Imprimer ou enregistrer en PDF</button>
+      </div>
+    </div>
+  </footer>
+    <script type="module" src="assets/js/site.js"></script>
+</body>
+</html>

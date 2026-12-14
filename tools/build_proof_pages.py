@@ -47,7 +47,7 @@ groups = {d: [x for x in P if x["domain"] == d] for d in ("but", "perso")}
 for dom, items in groups.items():
     for i, x in enumerate(items):
         figs = "".join(f'<figure><a href="assets/img/{im}-1600.webp"><img src="assets/img/{im}-800.webp" alt="{x["alt"][im]}" loading="lazy"></a><figcaption>{x["alt"][im]}</figcaption></figure>' for im in x["images"])
-        notes = "".join(f"<p>{t}</p>" if not t.startswith("À compléter") else f'<p><span class="todo">{t}</span></p>' for t in ([x["summary_long"]] if x.get("summary_long") else []) + [x["role"], x["reflection"]])
+        notes = "".join(f"<p>{t}</p>" if not t.startswith("À compléter") else f'<p><span class="todo">{t}</span></p>' for t in ((x["summary_long"] if isinstance(x.get("summary_long"),list) else [x["summary_long"]]) if x.get("summary_long") else []) + [x["role"], x["reflection"]])
         parent = ("but-gmp.html", "BUT GMP") if dom == "but" else ("profil.html", "Profil")
         dd = '<span class="dom d-but">BUT GMP</span>' if dom == "but" else '<span class="dom">Projet personnel</span>'
         links = [f'<a href="{parent[0]}">{parent[1]}</a>', f'<a href="competences.html#row-{x["id"]}">Dans la matrice</a>', f'<a href="realisations.html#{x["id"]}">Dans les réalisations</a>']

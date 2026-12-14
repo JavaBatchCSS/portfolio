@@ -683,8 +683,8 @@
     "domain": "perso",
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'une centrale vapeur Bosch Sensixx",
-    "summary": "J'ai ouvert une centrale vapeur Bosch Sensixx B22L pour chercher la panne. On accède à la chaudière, à l'électrovanne, à la carte électronique et au câblage, et j'ai monté un circuit de test provisoire avec des pinces crocodiles.",
-    "role": "À compléter : la panne constatée, le diagnostic, la pièce remplacée et le résultat.",
+    "summary": "Ma centrale vapeur Bosch Sensixx B22L ne marchait plus. Je l'ai ouverte et j'ai trouvé la panne : la valve qui redirige l'eau entre la cuve et le trop-plein vers la réserve, placée après la pompe, était défaillante. Il y avait aussi de la boue dans un filtre.",
+    "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. Le diagnostic : la valve de redirection, après la pompe, ne fonctionnait plus correctement, et un filtre était encrassé par de la boue. À compléter : la pièce remplacée ou nettoyée, et le résultat final.",
     "reflection": "À compléter : ce que cette réparation m'a appris, difficultés rencontrées.",
     "competencies": [
       "C1",
@@ -729,5 +729,38 @@
     "docs": [],
     "link": "stage-fldi.html",
     "theme": "concevoir"
+  },
+  {
+    "id": "volet-roulant-esp32",
+    "year": 2026,
+    "period": "Mai à juillet 2026",
+    "ue": "Projet personnel",
+    "domain": "perso",
+    "context": "Projet personnel · Dépannage et refonte de la commande d'un volet roulant Somfy",
+    "title": "Volet roulant : une carte ESP32 à la place de la commande Somfy",
+    "summary": "L'électronique d'un volet roulant Somfy était en panne. Je l'ai remplacée par une carte ESP32-S3 avec un récepteur radio et des relais, en gardant le moteur d'origine et en écrivant un nouveau logiciel pour que les télécommandes d'origine marchent toujours.",
+    "summary_long": [
+      "Je voulais garder le moteur tubulaire 230 V et ses fins de course mécaniques, et ne changer que la commande. Le module est construit autour d'un ESP32-S3 Mini, d'un récepteur radio CC1101 (433,42 MHz) et d'une carte relais. Il doit rester compatible avec la télécommande Somfy Telis 1 RTS qu'on utilisait déjà, et il ajoute un contrôle par le réseau pour la domotique.",
+      "Première étape, la radio. J'ai capté et analysé les signaux de la télécommande pour décoder le protocole Somfy RTS : l'adresse de la télécommande, la commande (monter, descendre, stop, programmation) et le code tournant, qui change à chaque appui. Ce code est gardé en mémoire non volatile, pour que le module le retrouve après une coupure de courant. L'appairage se fait avec un bouton virtuel.",
+      "Deuxième étape, le câblage. Ma carte réunissait en un seul bloc le lecteur microSD et le CC1101, et plusieurs broches de l'ESP32-S3 n'étaient pas utilisables. J'ai donc adapté tout le brochage à ce matériel figé, et alimenté le CC1101 depuis une broche de l'ESP32. Cela permet aussi de le redémarrer par logiciel s'il se bloque.",
+      "Troisième étape, la puissance. Avec deux relais indépendants, un bug au démarrage aurait pu alimenter la montée et la descente en même temps et détruire le moteur. Dans un moteur de volet, un condensateur relie les deux enroulements : quand l'un est alimenté, une tension élevée apparaît sur l'autre fil. J'ai donc changé de schéma : un premier relais marche-arrêt, puis un second qui choisit le sens. Il est ainsi physiquement impossible d'alimenter les deux sens, et le premier relais coupe tout à l'arrêt.",
+      "Le vrai problème est venu ensuite. À vide, tout marchait. Avec le moteur branché, l'ESP32 se figeait, le bus SPI se bloquait et la carte redémarrait, toujours au moment où le moteur s'arrêtait. Le moteur est une charge inductive : quand le relais s'ouvre, la coupure brutale du courant crée une surtension et un arc entre les contacts, et le bruit gagne la radio et l'ESP32. J'ai posé des filtres RC (snubbers) sur les contacts, séparé l'alimentation des bobines de relais de celle de la logique, réparti les tâches sur les deux cœurs de l'ESP32, filtré les interruptions de la radio et ajouté un court temps d'attente juste après chaque commutation. Si le SPI se désynchronise malgré tout, le CC1101 est réinitialisé."
+    ],
+    "role": "À compléter : seul ou avec de l'aide, et l'état actuel (installé ? depuis quand ?) et les valeurs exactes des composants des filtres.",
+    "reflection": "À compléter : ce que ce projet m'a appris, notamment sur les parasites électromagnétiques et sur la sécurité du 230 V.",
+    "competencies": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "link": "volet-roulant-esp32.html",
+    "theme": "numerique"
   }
 ]
