@@ -1,0 +1,11 @@
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff; font-size: 10.5pt; }
+  .site-header, .site-footer, .toolbar, .viewer, .viewer-bar, .step-nav, .menu-toggle, .skip-link, .btn-row, .toc { display: none !important; }
+  section { padding-block: 1.2rem; break-inside: avoid-page; }
+  .proof, .card, tr, figure { break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+  .table-scroll { overflow: visible; border: 0; }
+  thead th { background: #fff !important; color: #000; border-bottom: 2px solid #000; }
+  .todo { background: none; border: 0; }
+}

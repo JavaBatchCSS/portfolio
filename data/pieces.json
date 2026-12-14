@@ -1,0 +1,16 @@
+[
+  {"id":"grands-pieds","ref":"Grands pieds","n":1,"qty":4,"length":1.9,"diameter":"15 - 20 cm","precision":"exacte","features":["1 tenon scié","1 mi-bois"],"cut":7.6},
+  {"id":"petits-pieds","ref":"Petits pieds","n":4,"qty":4,"length":0.4,"diameter":"15 - 20 cm","precision":"exacte","features":["1 tenon scié"],"cut":1.6},
+  {"id":"MB1A","ref":"Traverse M-B1-A","n":2,"qty":2,"length":0.9,"diameter":null,"precision":"exacte","features":["2 mi-bois (angles opposés)"],"cut":1.8},
+  {"id":"MB1B","ref":"Traverse M-B1-B","n":2,"qty":2,"length":0.9,"diameter":"10 - 15 cm","precision":"exacte","features":["2 mi-bois (angles opposés)"],"cut":1.8},
+  {"id":"MB2","ref":"Traverse M-B2","n":5,"qty":4,"length":2.2,"diameter":"10 - 15 cm","precision":"± 5 cm","features":["2 mi-bois (même axe, même côté)"],"cut":8.8},
+  {"id":"MB3","ref":"Traverse M-B3","n":6,"qty":2,"length":2.5,"diameter":"10 - 15 cm","precision":"± 5 cm","features":["2 mi-bois (même axe, même côté)"],"cut":5},
+  {"id":"MB4","ref":"Traverse M-B4","n":7,"qty":2,"length":2.5,"diameter":"10 - 15 cm","precision":"± 5 cm","features":["4 mi-bois (même angle, même côté)"],"cut":5},
+  {"id":"MB5","ref":"Traverse M-B5","n":8,"qty":2,"length":2.5,"diameter":"10 - 15 cm","precision":"± 5 cm","features":["4 mi-bois (même angle)","2 mi-bois extérieurs // 2 mi-bois intérieurs, côtés opposés"],"cut":5},
+  {"id":"MB6","ref":"Traverse M-B6","n":9,"qty":2,"length":6,"diameter":"10 - 20 cm","precision":"± 10 cm","features":["5 mi-bois (même angle)","2 mi-bois extérieurs // 2 mi-bois intérieurs, côtés opposés","3 trous de tarière + ceux des mi-bois"],"cut":12},
+  {"id":"T1","ref":"Traverse T1","n":10,"qty":2,"length":1.5,"diameter":"10 - 15 cm","precision":"± 15 cm","features":["2 tenons sciés"],"cut":3},
+  {"id":"T2","ref":"Traverse T2","n":11,"qty":6,"length":2.6,"diameter":"10 - 15 cm","precision":"± 5 cm","features":["2 tenons sciés"],"cut":15.6},
+  {"id":"T3","ref":"Traverse T3","n":12,"qty":2,"length":2.6,"diameter":"10 - 15 cm","precision":"± 5 cm","features":["2 tenons sciés"],"cut":5.2},
+  {"id":"faitiere","ref":"Faîtière","n":13,"qty":1,"length":2.6,"diameter":"7 - 15 cm","precision":"± 5 cm","features":["2 trous de tarière"],"cut":2.6},
+  {"id":"equerres","ref":"Équerres","n":14,"qty":4,"length":1.6,"diameter":"15 - 20 cm","precision":"± 10 cm","features":["fendu","2 trous de tarière"],"cut":6.4}
+]

@@ -1,0 +1,13 @@
+{
+  "competences": [
+    {"id":"C1","name":"Spécifier","summary":"Déterminer le besoin d'un client.","level":"Niveau 1 · cas simple"},
+    {"id":"C2","name":"Développer","summary":"Proposer des solutions adaptées au besoin et aux contraintes.","level":"Niveau 1 · cas simple"},
+    {"id":"C3","name":"Réaliser","summary":"Concrétiser une solution.","level":"Niveau 1 · cas simple"},
+    {"id":"C4","name":"Exploiter","summary":"Comprendre le cycle de vie du produit et du système de production.","level":"Niveau 1 · cas simple"}
+  ],
+  "situations": [
+    {"id":"BE","name":"Bureau d'études","subtitle":"Concevoir un produit","description":"Partir du besoin des utilisateurs pour proposer, concevoir et faire évoluer une solution mécanique.","actions":{"C1":"Identifier les besoins des utilisateurs finaux et définir le cahier des charges.","C2":"Proposer des solutions préliminaires ; étudier le prédimensionnement cinématique, statique ou dynamique.","C3":"Réaliser une conception détaillée : maquette numérique, cotation et dimensionnement.","C4":"Prendre en compte le cycle de vie du produit et les retours clients."}},
+    {"id":"BM","name":"Bureau des méthodes","subtitle":"Industrialiser un produit","description":"Préparer les procédés, les moyens et les documents nécessaires à la fabrication et à l'assemblage.","actions":{"C1":"Identifier les paramètres produit, les contraintes client (quantité, qualité, coût, délai) et les moyens disponibles.","C2":"Élaborer et valider l'APEF, la gamme de fabrication et la gamme d'assemblage.","C3":"Préparer un dossier de production et mettre en œuvre des postes ou îlots de production.","C4":"Analyser les indicateurs, proposer des actions correctives et contribuer à l'amélioration continue."}},
+    {"id":"OPI","name":"Organisation industrielle","subtitle":"Organiser et piloter une production","description":"Organiser les ressources et suivre une production en intégrant ses contraintes humaines et techniques.","actions":{"C1":"Identifier les contraintes de production et les capacités des moyens disponibles.","C2":"Définir l'implantation d'une ligne selon la cadence, les procédés, la sécurité et l'ergonomie.","C3":"Définir des indicateurs qualité et des documents de suivi et de contrôle.","C4":"Contribuer à la planification, à l'amélioration continue et à la remontée des données."}}
+  ]
+}

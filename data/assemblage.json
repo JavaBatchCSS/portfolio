@@ -1,0 +1,18 @@
+[
+  {"step":1,"cumul":4,"pieces":{"T2":1,"MB1A":1,"MB1B":1,"MB3":1}},
+  {"step":2,"cumul":5,"pieces":{"T2":1}},
+  {"step":3,"cumul":9,"pieces":{"grands-pieds":2,"petits-pieds":2}},
+  {"step":4,"cumul":18,"pieces":{"T2":2,"MB1A":1,"MB1B":1,"MB3":1,"grands-pieds":2,"petits-pieds":2},"note":"Second demi-structure, en symétrie centrale de la première. La fiche Excel indique une M-B2 ; je l'ai notée M-B3 pour rester cohérent avec la liste des pièces (les 4 M-B2 sont posées à l'étape 13). À confirmer."},
+  {"step":5,"cumul":20,"pieces":{"MB4":2}},
+  {"step":6,"cumul":21,"pieces":{"MB6":1}},
+  {"step":7,"cumul":23,"pieces":{"T2":2}},
+  {"step":8,"cumul":26,"pieces":{"MB6":1,"MB5":2}},
+  {"step":9,"cumul":27,"pieces":{"equerres":1}},
+  {"step":10,"cumul":28,"pieces":{"T3":1}},
+  {"step":11,"cumul":29,"pieces":{"equerres":1}},
+  {"step":12,"cumul":32,"pieces":{"equerres":2,"T3":1}},
+  {"step":13,"cumul":36,"pieces":{"MB2":4}},
+  {"step":14,"cumul":38,"pieces":{"T1":2}},
+  {"step":15,"cumul":39,"pieces":{"faitiere":1}},
+  {"step":16,"cumul":39,"pieces":{},"note":"Finalisation avec le « PH » (abréviation de la fiche, à préciser)."}
+]
