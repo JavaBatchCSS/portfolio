@@ -464,3 +464,5 @@ section[id] { scroll-margin-top: 4.2rem; }
 .facts > div { border-bottom: 1px solid var(--line-strong); }
 .facts .btn-off { border: 0; padding: 0; text-transform: none; letter-spacing: 0; font: inherit; text-decoration: underline dotted; }
 .band .links.ctx, .links.ctx { background: none; border: 0; border-left: 3px solid var(--line-strong); }
+
+.site-nav .nav-home { display: inline; }
