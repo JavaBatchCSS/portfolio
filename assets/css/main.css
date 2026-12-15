@@ -623,3 +623,8 @@ main figure figcaption, main figcaption { font-size: .875rem !important; }
 /* Petit logo FLDI dans le texte */
 .fldi-mark { display: inline-block; vertical-align: middle; line-height: 0; border-bottom: 0 !important; }
 .fldi-mark img { height: 1.7em; width: auto; background: #fff; padding: .1em .25em; margin-inline: .1em; }
+
+/* Justification étendue aux cartes et aux notes des fiches */
+.cards-photo .card p, .card p, .proof-notes p, .gen-cards p, main dd, .brief p { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+.card .links, .cards-photo .card .links { text-align: left; hyphens: none; }
+@media (max-width: 520px) { .cards-photo .card p, .card p, .proof-notes p, .gen-cards p, main dd { text-align: left; hyphens: none; } }

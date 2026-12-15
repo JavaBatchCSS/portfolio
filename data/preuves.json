@@ -838,5 +838,30 @@
     "docs": [],
     "theme": "concevoir",
     "link": "projet-tente.html"
+  },
+  {
+    "id": "entretien-materiel",
+    "year": 2025,
+    "period": "2025",
+    "ue": "Scoutisme",
+    "domain": "froissartage",
+    "context": "Préparation des camps · Entretien du matériel",
+    "title": "Préparer et affûter le matériel de camp",
+    "summary": "Toute l'année, il faut préparer le matériel : réparer, racheter des scies et des lames de scie, réaiguiser, affûter. En 2025, j'ai passé environ quatre heures à aiguiser les haches avec précision.",
+    "role": "J'ai affûté les haches avec les méthodes les plus efficaces que j'ai trouvées, sans abîmer l'outil. À compléter : la méthode (pierres, angles, contrôle du tranchant), et ce que j'ai racheté ou réparé d'autre.",
+    "reflection": "À compléter : ce que j'ai appris sur l'affûtage, et le temps que ça fait gagner ensuite au chantier.",
+    "competencies": [
+      "C3",
+      "C4"
+    ],
+    "situations": [
+      "BM",
+      "OPI"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "theme": "fabriquer",
+    "link": "scoutisme.html#materiel"
   }
 ]
