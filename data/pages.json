@@ -68,5 +68,15 @@
   "url": "lycee.html",
   "title": "Au lycée",
   "text": "Équipe atelier, chapelle Saint-Michel, atelier, plans 3D FreeCAD, WC primaires, soudure, tabourets, architecte"
+ },
+ {
+  "url": "arbre-installation.html",
+  "title": "De l'arbre à l'installation",
+  "text": "Quatre étapes, bois coupé sur place, matière brute, brutes, usinage, assemblage, ligature, tout refaire chaque année"
+ },
+ {
+  "url": "scoutisme-apport.html",
+  "title": "Ce que le scoutisme m'apporte",
+  "text": "Répartir les tâches, délais, sécurité, rendre compte, technicien supérieur, patrouille"
  }
 ]

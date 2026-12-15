@@ -722,10 +722,29 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
   .site-nav a[aria-current]:hover { background: #fff; color: #0d2640; }
 }
 /* Entre 961 et 1180 px, on garde le logo seul pour que le menu ne chevauche pas le nom */
-@media (min-width: 961px) and (max-width: 1180px) { .brand-name { display: none; } .site-nav { gap: .05rem; } .site-nav a { padding-inline: .5rem; font-size: .93rem; } .site-search input { width: 6.5rem; } }
+@media (min-width: 961px) and (max-width: 1180px) { .site-nav { gap: .05rem; } .site-nav a { padding-inline: .5rem; font-size: .93rem; } .site-search input { width: 6.5rem; } }
 
 .foot-ia { margin: 0; padding-top: 1rem; color: #9fb4c8; font-size: .92rem; max-width: 60rem; }
 .foot-ia a { text-decoration: underline; text-underline-offset: 3px; }
 .foot-id .wa-link { margin-top: .4rem; }
 .viewer-select:has(option:only-child) { display: none; }
 .gh-link.wa-link { display: inline-flex; gap: .5rem; align-items: center; }
+
+/* Téléphone : on allège. Les fiches deviennent des lignes (vignette, titre), toute la ligne est cliquable. */
+@media (max-width: 600px) {
+  .cards, .cards-photo, .entry-cards { grid-template-columns: 1fr; gap: .7rem; row-gap: .7rem; }
+  .group .cards-photo .card, .cards-photo .card, .card, .entry-cards .card { position: relative; display: grid; grid-template-columns: 6rem 1fr; column-gap: .9rem; row-gap: .1rem; align-items: center; padding: .7rem .8rem; border-top-width: 3px; }
+  .card.card-plain, .entry-cards .card { grid-template-columns: 1fr; }
+  .cards-photo .card .thumb-link { grid-row: 1 / span 3; margin: 0; }
+  .cards-photo .card .thumb-link img { width: 6rem; height: 4.8rem; aspect-ratio: auto; border: 0; margin: 0; }
+  .card > p, .card .links, .card .card-link, .feature-text > p, .feature-text .plain-links { display: none; }
+  .feature-text > p:first-of-type { display: block; }
+  .card h3 { margin: 0; font-size: 1.15rem; }
+  .card h3 a::after { content: ""; position: absolute; inset: 0; }
+  .card .tag { font-size: .85rem; }
+  .cartouche .cell.wide { display: none; }
+  .foot-filters { display: none; }
+  .feature { grid-template-columns: 1fr; padding: .9rem; }
+  .feature-text .links, .feature-text .card-link { display: block; }
+  .group-head p { font-size: 1rem; }
+}
