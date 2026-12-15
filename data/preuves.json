@@ -838,13 +838,13 @@
   {
     "id": "taille-tenons",
     "year": 2023,
-    "period": "2023",
+    "period": "2023-2024",
     "ue": "Scoutisme",
     "domain": "froissartage",
     "context": "Projet personnel pour les camps · Machine à tailler les tenons",
     "title": "Un taille-tenons manuel, comme un gros taille-crayon",
     "summary": "En 2023, j'ai conçu et fabriqué une machine pour tailler les tenons sans hachette ni ciseau à bois. Elle fonctionnait comme un gros taille-crayon. Elle n'a pas marché, mais j'ai compris pourquoi.",
-    "role": "J'ai dessiné les plans et fabriqué le modèle réel. À compléter : les dimensions, la forme de la lame, la façon de la tourner, et avec ou sans aide.",
+    "role": "J'ai dessiné les plans et fabriqué le modèle réel. À compléter : la forme exacte de la lame, la façon de la tourner, et avec ou sans aide.",
     "reflection": "Le modèle n'a pas fonctionné, pour trois raisons. La lame coupait mal, et ses angles n'avaient pas été réglés assez précisément. Les efforts en jeu étaient sans commune mesure avec ceux d'un taille-crayon, qu'on tient et qu'on serre d'une main : ici, il aurait fallu que quelqu'un maintienne le bois pendant qu'on tournait la machine. Et c'est peu pratique sur des perches de 4 mètres ou plus. Même si elle avait marché, je me demande aujourd'hui si elle aurait fait gagner du temps. C'est un échec instructif : un dimensionnement mal estimé, et une solution qui n'était pas adaptée au besoin.",
     "competencies": [
       "C1",
@@ -856,11 +856,27 @@
       "BE",
       "BM"
     ],
-    "images": [],
-    "alt": {},
+    "images": [
+      "taille-tenon-3d",
+      "taille-tenon-presentation",
+      "taille-tenon-dimensions"
+    ],
+    "alt": {
+      "taille-tenon-3d": "Modèle 3D du taille-tenon n°3 : un cône avec deux manches, des rouleaux et une lame.",
+      "taille-tenon-presentation": "Planche de présentation du taille-tenon n°3, avec la vis de serrage, la lame, les manches et les rouleaux repérés.",
+      "taille-tenon-dimensions": "Planche de dimensions du taille-tenon n°3 : vues cotées (diamètre de 213 mm, manches de 260 mm)."
+    },
     "docs": [],
     "theme": "concevoir",
-    "link": "projet-tente.html"
+    "link": "taille-tenons.html",
+    "page": true,
+    "hub": "scout",
+    "summary_long": [
+      "L'idée : tailler un tenon sans hachette ni ciseau à bois, avec une machine qui marche comme un gros taille-crayon. Un cône reçoit la perche, une lame tourne autour, et des rouleaux la maintiennent. Les manches servent à faire tourner la machine ; une vis de serrage règle la prise.",
+      "J'en ai dessiné trois versions. La troisième, datée de janvier 2024, pèse environ 4 kg d'après mon estimation. Elle a demandé de la découpe, de l'usinage, du perçage, du formage, de la reprise d'usinage, de la soudure et un montage : un vrai petit projet de fabrication.",
+      "Le modèle 3D présenté ici n'est pas celui d'origine : je l'ai refait l'an dernier, dans une version plus propre et plus professionnelle. L'original n'existe plus. Les plans cotés et de présentation sont ceux de la version 3."
+    ],
+    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"taille-tenon\">Taille-tenon n°3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
   },
   {
     "id": "entretien-materiel",
@@ -898,10 +914,13 @@
     "summary": "J'ai ouvert une caméra de surveillance motorisée et j'y ai logé une carte ESP32-S3 avec une mini-caméra OV3660, fixée sur une plaquette de bois. Les moteurs pas à pas du boîtier servent à orienter l'ensemble.",
     "summary_long": [
       "À l'intérieur du boîtier, on trouve deux petites cartes de commande vertes, reliées à la main par un faisceau de fils soudés, et un moteur pas à pas de 5 V.",
-      "Dans la tête, la carte ESP32-S3 est fixée sur une plaquette de contreplaqué, calée par de la mousse et serrée par deux colliers. La mini-caméra OV3660 est reliée par une nappe, et la carte reste accessible par ses ports USB-C."
+      "Dans la tête, la carte ESP32-S3 est fixée sur une plaquette de contreplaqué, calée par de la mousse et serrée par deux colliers. La mini-caméra OV3660 est reliée par une nappe, et la carte reste accessible par ses ports USB-C.",
+      "Le projet est une caméra orientable sur deux axes, panoramique et inclinaison, avec des moteurs pas à pas du type 28BYJ-48 et leurs cartes de commande. Des capteurs de fin de course servent à recaler les positions à chaque démarrage.",
+      "Je l'ai fait évoluer vers deux microcontrôleurs : une ESP32-S3 s'occupe du flux vidéo, une ESP32-S3 Mini commande les moteurs. Cette séparation évite que le pilotage des moteurs perturbe la vidéo. Il a fallu choisir des broches compatibles avec la carte SD et surveiller l'alimentation, car les moteurs provoquaient des chutes de tension.",
+      "Côté logiciel, les tâches sont réparties sur les deux cœurs de l'ESP32 et synchronisées par un verrou (mutex). J'ai aussi corrigé des erreurs d'allocation mémoire (malloc failed) qui apparaissaient avec le flux vidéo. Une interface web légère permet de piloter la caméra (panoramique, inclinaison, zoom) et de régler le capteur."
     ],
-    "role": "À compléter : ce que la caméra fait aujourd'hui, ce que j'ai gardé du matériel d'origine, ce que j'ai programmé.",
-    "reflection": "À compléter : ce qui a marché, ce qui a posé problème, et ce que je referais autrement.",
+    "role": "J'ai conçu l'ensemble : le montage matériel dans le boîtier, la séparation en deux cartes, le programme et l'interface web. À compléter : ce qui est encore perfectible, avec ou sans aide.",
+    "reflection": "Les problèmes les plus instructifs étaient des problèmes de ressources : mémoire, alimentation, temps partagé entre vidéo et moteurs. Cela m'a appris à séparer les rôles plutôt qu'à tout empiler sur une seule carte. À compléter : ce que je referais autrement.",
     "competencies": [
       "C2",
       "C3"
@@ -922,20 +941,21 @@
     "theme": "numerique"
   },
   {
-    "id": "ecole-plans-3d",
+    "id": "ecole-chapelle-3d",
+    "hub": "lycee",
     "year": 2025,
-    "period": "À compléter",
-    "ue": "Projet pour l'école",
+    "period": "Années scolaires 2024-2025 et 2025-2026",
+    "ue": "Projet pour le lycée",
     "domain": "perso",
-    "context": "Projet pour l'école · Modélisation 3D de bâtiments",
-    "title": "Plans 3D de bâtiments pour l'école : la chapelle et l'atelier",
-    "summary": "J'ai modélisé en 3D deux bâtiments de l'école, une chapelle et un atelier, pour visualiser les projets avant de les confier à l'architecte. Chaque bâtiment existe en plusieurs versions, de la première à la dernière.",
+    "context": "Chapelle Saint-Michel · Modélisation 3D",
+    "title": "Chapelle Saint-Michel : trois versions d'un projet en 3D",
+    "summary": "J'ai modélisé en 3D la chapelle Saint-Michel : la première version représente l'état actuel du bâtiment, les suivantes les projets qui en découlent.",
     "summary_long": [
       "Ce n'était pas le travail de l'architecte, mais un pré-travail : on modélise le bâtiment pour le voir, le discuter et se mettre d'accord sur l'idée. Quand on s'adresse ensuite à l'architecte, le projet est déjà bien clair, ce qui évite des modifications et des évolutions de projet. Elles coûtent cher, car l'architecte se paie à chaque fois.",
-      "Les modèles sont faits sous FreeCAD. Les versions se suivent : on voit le projet évoluer, de la première idée à la dernière version. Tu peux les parcourir ci-dessous, et tourner dans chaque modèle."
+      "La version 1 est l'état actuel de la chapelle. Les versions 2 et 3 sont les projets qui en partent. Les modèles sont faits sous FreeCAD, et on peut tourner dans chacun d'eux ci-dessous."
     ],
-    "role": "À compléter : qui m'a confié ces plans, avec qui j'ai travaillé, ce qui a changé d'une version à l'autre et pourquoi.",
-    "reflection": "À compléter : ce que cela m'a appris, et ce que l'architecte a retenu de mes plans.",
+    "role": "À compléter : qui m'a confié ces plans, avec qui j'ai travaillé, ce qui change entre l'état actuel et les projets.",
+    "reflection": "À compléter : ce que ce travail m'a appris, et ce que l'architecte a retenu de mes plans.",
     "competencies": [
       "C1",
       "C2"
@@ -946,38 +966,104 @@
     "images": [
       "ecole-chapelle-1",
       "ecole-chapelle-2",
-      "ecole-chapelle-3",
+      "ecole-chapelle-3"
+    ],
+    "alt": {
+      "ecole-chapelle-1": "La chapelle Saint-Michel dans son état actuel (version 1 du modèle 3D).",
+      "ecole-chapelle-2": "La chapelle, projet : deuxième version.",
+      "ecole-chapelle-3": "La chapelle, projet : troisième version, la plus récente."
+    },
+    "docs": [],
+    "link": "ecole-chapelle-3d.html",
+    "theme": "concevoir",
+    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-chapelle-1\">Version 1, état actuel</option><option value=\"ecole-chapelle-2\">Version 2</option><option value=\"ecole-chapelle-3\">Version 3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+  },
+  {
+    "id": "ecole-atelier-3d",
+    "hub": "lycee",
+    "year": 2025,
+    "period": "Années scolaires 2024-2025 et 2025-2026",
+    "ue": "Projet pour le lycée",
+    "domain": "perso",
+    "context": "Atelier du lycée · Modélisation 3D et plans",
+    "title": "Un atelier pour le lycée : quatre versions en 3D et les plans cotés",
+    "summary": "J'ai dessiné un bâtiment d'atelier en quatre versions successives, puis je l'ai mis en plan à l'échelle avec cotes pour le présenter.",
+    "summary_long": [
+      "Même méthode que pour la chapelle : modéliser avant de s'adresser à l'architecte, pour arriver avec un projet clair et éviter les modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m de haut.",
+      "Les quatre versions montrent le projet qui évolue. La version 4 a été mise en plan sous FreeCAD (vue globale et plan intérieur, à l'échelle, avec cotes), en janvier 2025."
+    ],
+    "role": "À compléter : qui m'a confié ce projet, ce qui a changé d'une version à l'autre et pourquoi.",
+    "reflection": "À compléter : ce que ce travail m'a appris, et ce que l'architecte a retenu.",
+    "competencies": [
+      "C1",
+      "C2"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
       "ecole-atelier-1",
       "ecole-atelier-2",
       "ecole-atelier-3",
-      "ecole-atelier-4"
+      "ecole-atelier-4",
+      "ecole-atelier-plan-vue",
+      "ecole-atelier-plan-interieur"
     ],
     "alt": {
-      "ecole-chapelle-1": "La chapelle, première version du modèle 3D.",
-      "ecole-chapelle-2": "La chapelle, deuxième version.",
-      "ecole-chapelle-3": "La chapelle, version la plus récente.",
       "ecole-atelier-1": "L'atelier, première version du modèle 3D.",
       "ecole-atelier-2": "L'atelier, deuxième version.",
       "ecole-atelier-3": "L'atelier, troisième version.",
-      "ecole-atelier-4": "L'atelier, quatrième version."
+      "ecole-atelier-4": "L'atelier, quatrième version.",
+      "ecole-atelier-plan-vue": "Plan de l'atelier, version 4 : façade cotée (20,3 m de long, 6,5 m de haut) et trois vues 3D.",
+      "ecole-atelier-plan-interieur": "Plan de l'atelier, version 4 : plan intérieur coté, avec les cloisons et les ouvertures."
     },
     "docs": [],
-    "link": "ecole-plans-3d.html",
+    "link": "ecole-atelier-3d.html",
     "theme": "concevoir",
-    "extra_html": "<h3>Explorer les modèles en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue. Les versions sont rangées de la première à la dernière.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-chapelle-1\">Chapelle, version 1</option><option value=\"ecole-chapelle-2\">Chapelle, version 2</option><option value=\"ecole-chapelle-3\">Chapelle, version 3</option><option value=\"ecole-atelier-1\">Atelier, version 1</option><option value=\"ecole-atelier-2\">Atelier, version 2</option><option value=\"ecole-atelier-3\">Atelier, version 3</option><option value=\"ecole-atelier-4\">Atelier, version 4</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèles 3D de 0,1 à 0,4 Mo, chargés à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-atelier-1\">Version 1</option><option value=\"ecole-atelier-2\">Version 2</option><option value=\"ecole-atelier-3\">Version 3</option><option value=\"ecole-atelier-4\">Version 4</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+  },
+  {
+    "id": "ecole-wc-plan",
+    "hub": "lycee",
+    "year": 2025,
+    "period": "Année scolaire 2024-2025",
+    "ue": "Projet pour le lycée",
+    "domain": "perso",
+    "context": "Atelier du lycée · Plan d'aménagement",
+    "title": "Plan des WC primaires : cloisons, cabines et cotes",
+    "summary": "J'ai dessiné et coté l'aménagement d'un bloc de WC pour les élèves de primaire : cabines, cloisons et passages, en vue globale et en vues 3D.",
+    "role": "J'ai dessiné le plan sous FreeCAD, en avril 2025 (version 5). À compléter : à quelle demande, quelles contraintes, et ce qui a été réalisé.",
+    "reflection": "À compléter : ce que j'ai appris sur les cotes d'aménagement, et la suite donnée au plan.",
+    "competencies": [
+      "C1",
+      "C2"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "ecole-wc-plan"
+    ],
+    "alt": {
+      "ecole-wc-plan": "Plan des WC primaires, version 5 : vue globale cotée (5 150 mm de long) et quatre vues 3D des cloisons."
+    },
+    "docs": [],
+    "link": "ecole-wc-plan.html",
+    "theme": "concevoir"
   },
   {
     "id": "ecole-soudure-tabourets",
+    "hub": "lycee",
     "year": 2025,
-    "period": "À compléter",
-    "ue": "Projet pour l'école",
+    "period": "Années scolaires 2024-2025 et 2025-2026",
+    "ue": "Projet pour le lycée",
     "domain": "perso",
-    "context": "Projet pour l'école · Équipe atelier",
-    "title": "Souder des tabourets pour l'école : 297 sur 320",
-    "summary": "Plutôt que d'acheter des tabourets, ce qui coûtait cher, l'école a acheté des barres de métal déjà découpées au laser, à souder soi-même. Sur 320 tabourets, j'en ai soudé 297.",
+    "context": "Atelier du lycée · Équipe atelier",
+    "title": "Souder des tabourets pour le lycée : 297 sur 320",
+    "summary": "Plutôt que d'acheter des tabourets, ce qui coûtait cher, le lycée a acheté des barres de métal déjà découpées au laser, à souder soi-même. Sur 320 tabourets, j'en ai soudé 297.",
     "summary_long": [
       "Acheter les tabourets neufs coûtait cher. Il revenait moins cher d'acheter la matière première prédécoupée au laser, c'est-à-dire des barres de métal prêtes à assembler, et de les souder nous-mêmes.",
-      "Dans le cadre de l'équipe atelier, j'ai participé à de nombreux chantiers pour l'école, et celui-ci en fait partie : il a fallu souder environ 300 tabourets. Sur les 320, j'en ai soudé 297."
+      "Dans le cadre de l'équipe atelier, j'ai participé à de nombreux chantiers pour le lycée, et celui-ci en fait partie : il a fallu souder environ 300 tabourets. Sur les 320, j'en ai soudé 297."
     ],
     "role": "J'ai assuré l'essentiel de la soudure. À compléter : le procédé de soudage, le temps par tabouret, les contrôles faits, et les photos.",
     "reflection": "À compléter : ce que la série m'a appris (régularité, gabarit, cadence) et l'économie réalisée.",

@@ -2,6 +2,15 @@ import { $, $$ } from "./lib.js";
 
 // Points de vue repris des exports FreeCAD (unités : mm). Un modèle = un fichier X3D + son centre + ses vues.
 const MODELS = {
+  "taille-tenon": {
+    label: "Taille-tenon n°3", file: "assets/3d/taille-tenon.x3d", center: "0.749985 -10.4314 -82.5104",
+    views: {
+      iso: { label: "Isométrique", position: "600.709 -610.39 517.448", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "0.749985 -1049.59 -82.5104", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "1039.91 -10.4314 -82.5104", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "0.749985 -10.4314 956.649", orientation: "0 0 1 0" },
+    },
+  },
   "ecole-chapelle-1": {
     label: "Chapelle, version 1", file: "assets/3d/ecole-chapelle-1.x3d", center: "0 -1312.5 2125",
     views: {

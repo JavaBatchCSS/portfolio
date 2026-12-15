@@ -43,19 +43,34 @@ def pager(prev, nxt):
     return f'<nav class="pager wrap" aria-label="Pages voisines">{a}{b}</nav>'
 
 short = lambda t: t.split(" : ")[0]
-groups = {d: [x for x in P if x["domain"] == d] for d in ("but", "perso")}
+# Pages de preuve : BUT et perso, plus les preuves marquées "page" (ex. taille-tenons).
+# "hub" regroupe des fiches sous une page parente (lycee.html, scoutisme.html).
+HUBS = {
+    "lycee": (("lycee.html", "Au lycée"), '<span class="dom">Projet pour le lycée</span>', "profil.html"),
+    "scout": (("scoutisme.html", "Scoutisme"), '<span class="dom d-scout">Froissartage</span>', "scoutisme.html"),
+}
+keyof = lambda x: x.get("hub") or x["domain"]
+groups = {}
+for x in P:
+    if x["domain"] in ("but", "perso") or x.get("page"):
+        groups.setdefault(keyof(x), []).append(x)
+groups.setdefault("but", [])
 for dom, items in groups.items():
     for i, x in enumerate(items):
         figs = "".join(f'<figure><a href="assets/img/{im}-1600.webp"><img src="assets/img/{im}-800.webp" alt="{x["alt"][im]}" loading="lazy"></a><figcaption>{x["alt"][im]}</figcaption></figure>' for im in x["images"])
         notes = "".join(f"<p>{t}</p>" if not t.startswith("À compléter") else f'<p><span class="todo">{t}</span></p>' for t in ((x["summary_long"] if isinstance(x.get("summary_long"),list) else [x["summary_long"]]) if x.get("summary_long") else []) + [x["role"], x["reflection"]])
-        parent = ("but-gmp.html", "BUT GMP") if dom == "but" else ("profil.html", "Profil")
-        dd = '<span class="dom d-but">BUT GMP</span>' if dom == "but" else '<span class="dom">Projet personnel</span>'
+        if dom in HUBS:
+            parent, dd, navp = HUBS[dom]
+        else:
+            parent = ("but-gmp.html", "BUT GMP") if dom == "but" else ("profil.html", "Profil")
+            dd = '<span class="dom d-but">BUT GMP</span>' if dom == "but" else '<span class="dom">Projet personnel</span>'
+            navp = "but-gmp.html" if dom == "but" else "profil.html"
         links = [f'<a href="{parent[0]}">{parent[1]}</a>', f'<a href="competences.html#row-{x["id"]}">Dans la matrice</a>', f'<a href="realisations.html#{x["id"]}">Dans les réalisations</a>']
         main = f'    <section><div class="wrap">\n        <div class="gallery photos{" gallery-grid" if len(x["images"]) >= 3 else ""}">{figs}</div>\n        <div class="proof-notes">{notes}{x.get("extra_html","")}</div>\n      </div></section>'
         prev = (items[i - 1]["id"] + ".html", short(items[i - 1]["title"])) if i else None
         nxt = (items[i + 1]["id"] + ".html", short(items[i + 1]["title"])) if i < len(items) - 1 else None
         body = "\n    ".join([crumbs([("index.html", "Accueil"), parent, (x["id"] + ".html", short(x["title"]))]), title(x["context"], x["title"], x["summary"]), cart(dd, x["competencies"], links, x["situations"])])
-        wr(x["id"] + ".html", page(x["title"], x["summary"], body + "\n" + main + "\n    " + pager(prev, nxt), "but-gmp.html" if dom == "but" else "profil.html"))
+        wr(x["id"] + ".html", page(x["title"], x["summary"], body + "\n" + main + "\n    " + pager(prev, nxt), navp))
 
 cards = "".join(f'''
           <article class="card"><a href="{x["id"]}.html" class="thumb-link"><img src="assets/img/{x["images"][0]}-800.webp" alt="{x["alt"][x["images"][0]]}" loading="lazy"></a><h3><a href="{x["id"]}.html">{x["title"]}</a></h3><p>{x["summary"]}</p>

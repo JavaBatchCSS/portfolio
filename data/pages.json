@@ -63,5 +63,10 @@
   "url": "boutique-gdb.html",
   "title": "La boutique en ligne de la fédération",
   "text": "Boutique en ligne, Google Apps Script, Google Sheets, HelloAsso, Mondial Relay, trois profils client vendeur administrateur, maintenance, versions, lien avec le GMP"
+ },
+ {
+  "url": "lycee.html",
+  "title": "Au lycée",
+  "text": "Équipe atelier, chapelle Saint-Michel, atelier, plans 3D FreeCAD, WC primaires, soudure, tabourets, architecte"
  }
 ]
