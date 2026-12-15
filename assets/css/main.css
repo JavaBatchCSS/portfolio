@@ -715,3 +715,11 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .entry-cards .card p { text-align: left; hyphens: none; }
 @media (max-width: 900px) { .entry-cards { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .entry-cards { grid-template-columns: 1fr; } }
+
+/* Onglet actif : pastille blanche, texte foncé, impossible à manquer */
+@media (min-width: 961px) {
+  .site-nav a[aria-current], .site-nav a.nav-secondary[aria-current] { background: #fff; color: #0d2640; font-weight: 700; border-bottom-color: var(--signal, #d6232b); border-radius: 2px; }
+  .site-nav a[aria-current]:hover { background: #fff; color: #0d2640; }
+}
+/* Entre 961 et 1180 px, on garde le logo seul pour que le menu ne chevauche pas le nom */
+@media (min-width: 961px) and (max-width: 1180px) { .brand-name { display: none; } .site-nav { gap: .05rem; } .site-nav a { padding-inline: .5rem; font-size: .93rem; } .site-search input { width: 6.5rem; } }

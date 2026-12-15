@@ -39,12 +39,12 @@ const MODELS = {
     },
   },
   "ecole-atelier-1": {
-    label: "Atelier, version 1", file: "assets/3d/ecole-atelier-1.x3d", center: "-5050 5000 3005.17",
+    label: "Atelier, version 1", file: "assets/3d/ecole-atelier-1.x3d", center: "-11600 5200 2996.06",
     views: {
-      iso: { label: "Isométrique", position: "11597.5 -11647.5 19652.7", orientation: "0.742906 0.307722 0.594473 1.21712" },
-      front: { label: "Face", position: "-5050 -23834.3 3005.17", orientation: "1 0 0 1.5708" },
-      right: { label: "Droite", position: "23784.3 5000 3005.17", orientation: "0.57735 0.57735 0.57735 2.0944" },
-      top: { label: "Dessus", position: "-5050 5000 31839.5", orientation: "0 0 1 0" },
+      iso: { label: "Isométrique", position: "7357.49 -13757.5 21953.5", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "-11600 -27635.3 2996.06", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "21235.3 5200 2996.06", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "-11600 5200 35831.4", orientation: "0 0 1 0" },
     },
   },
   "ecole-atelier-2": {
@@ -57,12 +57,12 @@ const MODELS = {
     },
   },
   "ecole-atelier-3": {
-    label: "Atelier, version 3", file: "assets/3d/ecole-atelier-3.x3d", center: "-11600 5200 2996.06",
+    label: "Atelier, version 3", file: "assets/3d/ecole-atelier-3.x3d", center: "-5050 5000 3005.17",
     views: {
-      iso: { label: "Isométrique", position: "7357.49 -13757.5 21953.5", orientation: "0.742906 0.307722 0.594473 1.21712" },
-      front: { label: "Face", position: "-11600 -27635.3 2996.06", orientation: "1 0 0 1.5708" },
-      right: { label: "Droite", position: "21235.3 5200 2996.06", orientation: "0.57735 0.57735 0.57735 2.0944" },
-      top: { label: "Dessus", position: "-11600 5200 35831.4", orientation: "0 0 1 0" },
+      iso: { label: "Isométrique", position: "11597.5 -11647.5 19652.7", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "-5050 -23834.3 3005.17", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "23784.3 5000 3005.17", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "-5050 5000 31839.5", orientation: "0 0 1 0" },
     },
   },
   "ecole-atelier-4": {

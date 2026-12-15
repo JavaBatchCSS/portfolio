@@ -601,7 +601,8 @@
     "link": "but-electronique-embarquee.html",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "domain": "perso",
-    "theme": "numerique"
+    "theme": "numerique",
+    "nav": "service-informatique.html"
   },
   {
     "year": 2026,
@@ -862,7 +863,8 @@
     "docs": [],
     "link": "volet-roulant-esp32.html",
     "theme": "numerique",
-    "extra_html": "<h3>Le logiciel</h3><p>Le programme (version 6.4) tourne sur l'ESP32-S3. Le décodage de la radio se fait sur un cœur, à partir des impulsions captées par le CC1101, pour que l'autre cœur reste libre de piloter les relais. Chaque trame reçue est vérifiée (somme de contrôle), puis comparée au code tournant déjà vu pour cette télécommande : un doublon ou un code trop en avance est refusé, ce qui empêche de rejouer une trame enregistrée.</p><p>Côté sécurité, le moteur ne peut jamais être alimenté dans les deux sens à la fois, les fins de course matériels coupent le mouvement, et un délai maximal de 60 secondes arrête le moteur s'il ne s'arrête pas de lui-même. Après chaque arrêt, la radio est ignorée pendant 200 ms pour ne pas capter le bruit du relais. L'appairage d'une nouvelle télécommande se fait avec un bouton sur la carte ; un appui de plus de 8 secondes efface tout.</p><p class=\"links\"><a href=\"assets/docs/somfy-rts-volet-v6-4.ino\" download>Télécharger le programme (.ino)</a></p>"
+    "extra_html": "<h3>Le logiciel</h3><p>Le programme (version 6.4) tourne sur l'ESP32-S3. Le décodage de la radio se fait sur un cœur, à partir des impulsions captées par le CC1101, pour que l'autre cœur reste libre de piloter les relais. Chaque trame reçue est vérifiée (somme de contrôle), puis comparée au code tournant déjà vu pour cette télécommande : un doublon ou un code trop en avance est refusé, ce qui empêche de rejouer une trame enregistrée.</p><p>Côté sécurité, le moteur ne peut jamais être alimenté dans les deux sens à la fois, les fins de course matériels coupent le mouvement, et un délai maximal de 60 secondes arrête le moteur s'il ne s'arrête pas de lui-même. Après chaque arrêt, la radio est ignorée pendant 200 ms pour ne pas capter le bruit du relais. L'appairage d'une nouvelle télécommande se fait avec un bouton sur la carte ; un appui de plus de 8 secondes efface tout.</p><p class=\"links\"><a href=\"assets/docs/somfy-rts-volet-v6-4.ino\" download>Télécharger le programme (.ino)</a></p>",
+    "nav": "service-informatique.html"
   },
   {
     "id": "lave-vaisselle-2018",
@@ -1017,7 +1019,8 @@
     },
     "docs": [],
     "link": "camera-esp32-s3.html",
-    "theme": "numerique"
+    "theme": "numerique",
+    "nav": "service-informatique.html"
   },
   {
     "id": "ecole-chapelle-3d",

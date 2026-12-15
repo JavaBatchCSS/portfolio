@@ -46,7 +46,7 @@ short = lambda t: t.split(" : ")[0]
 # Pages de preuve : BUT et perso, plus les preuves marquées "page" (ex. taille-tenons).
 # "hub" regroupe des fiches sous une page parente (lycee.html, scoutisme.html).
 HUBS = {
-    "lycee": (("lycee.html", "Au lycée"), '<span class="dom">Projet pour le lycée</span>', "profil.html"),
+    "lycee": (("lycee.html", "Au lycée"), '<span class="dom">Projet pour le lycée</span>', "lycee.html"),
     "info": (("service-informatique.html", "Informatique"), '<span class="dom d-info">Informatique</span>', "service-informatique.html"),
     "scout": (("scoutisme.html", "Scoutisme"), '<span class="dom d-scout">Froissartage</span>', "scoutisme.html"),
 }
@@ -71,7 +71,7 @@ for dom, items in groups.items():
         prev = (items[i - 1]["id"] + ".html", short(items[i - 1]["title"])) if i else None
         nxt = (items[i + 1]["id"] + ".html", short(items[i + 1]["title"])) if i < len(items) - 1 else None
         body = "\n    ".join([crumbs([("index.html", "Accueil"), parent, (x["id"] + ".html", short(x["title"]))]), title(x["context"], x["title"], x["summary"]), cart(dd, x["competencies"], links, x["situations"])])
-        wr(x["id"] + ".html", page(x["title"], x["summary"], body + "\n" + main + "\n    " + pager(prev, nxt), navp))
+        wr(x["id"] + ".html", page(x["title"], x["summary"], body + "\n" + main + "\n    " + pager(prev, nxt), x.get("nav", navp)))
 
 cards = "".join(f'''
           <article class="card"><a href="{x["id"]}.html" class="thumb-link"><img src="assets/img/{x["images"][0]}-800.webp" alt="{x["alt"][x["images"][0]]}" loading="lazy"></a><h3><a href="{x["id"]}.html">{x["title"]}</a></h3><p>{x["summary"]}</p>
