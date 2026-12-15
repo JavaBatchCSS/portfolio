@@ -42,6 +42,9 @@ try {
   bar.setAttribute("aria-label", "Sur cette page");
   bar.innerHTML = '<div class="wrap"><span>Sur cette page</span>' + secs.map((s) =>
     `<a href="#${s.id}">${s.querySelector("h2").textContent.trim()}</a>`).join("") + "</div>";
+  const head = document.querySelector(".site-header");
+  const place = () => document.documentElement.style.setProperty("--header-h", (head ? head.offsetHeight : 0) + "px");
+  place(); addEventListener("resize", place);
   const title = document.querySelector("main .page-title, main .hero");
   (title || document.querySelector("main")).after(bar);
   const links = [...bar.querySelectorAll("a")];

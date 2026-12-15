@@ -699,3 +699,19 @@ main figure figcaption, main figcaption { font-size: .875rem !important; }
 }
 .feature-shot img { border-radius: 0; }
 @media (max-width: 760px) { .feature { grid-template-columns: 1fr; } }
+
+/* La barre « Sur cette page » se cale sous l'en-tête collant au lieu de le recouvrir */
+.page-index { top: var(--header-h, 64px); z-index: 19; }
+main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px) + 3.2rem); }
+.entry-cards { margin-top: 2rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.entry-cards .card h3 { margin: 0; }
+.entry-cards .card p { margin: 0; }
+.site-nav a { white-space: nowrap; }
+@media (min-width: 821px) and (max-width: 1150px) { .site-nav { gap: .1rem; } .site-nav a { padding-inline: .55rem; font-size: .95rem; } .brand span, .brand-name { font-size: 1.05rem; } .site-search input { width: 7.5rem; } }
+@media (max-width: 700px) { main table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; } }
+.page-index { overflow-x: auto; }
+.viewer-select select { max-width: 100%; }
+.entry-cards { grid-template-columns: repeat(3, 1fr); }
+.entry-cards .card p { text-align: left; hyphens: none; }
+@media (max-width: 900px) { .entry-cards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .entry-cards { grid-template-columns: 1fr; } }
