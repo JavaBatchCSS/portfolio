@@ -304,7 +304,7 @@
     "context": "Camp scout : mobilier",
     "title": "Mobilier de camp",
     "summary": "Une table à plateau en lattes et des lits surélevés, faits de la même façon que la tente : des pièces choisies dans le bois disponible, assemblées par ligatures et entailles, sans quincaillerie.",
-    "role": "À compléter.",
+    "role": "À compléter : ce que j'ai dessiné et construit moi-même parmi ces installations, et avec qui. Davantage de photos viendront.",
     "competencies": [
       "C2",
       "C3"
@@ -314,10 +314,12 @@
       "BM"
     ],
     "images": [
+      "chantier-table",
       "table-finie"
     ],
     "alt": {
-      "table-finie": "Table de camp à plateau en lattes, montée sur des pieds croisés."
+      "table-finie": "Table de camp à plateau en lattes, montée sur des pieds croisés.",
+      "chantier-table": "Construction de la table de préparation et du vaisselier en 2025 : un scout à genoux scie un morceau de bois, visage flouté."
     },
     "docs": [],
     "link": "mobilier-camp.html",
@@ -325,7 +327,11 @@
     "domain": "froissartage",
     "theme": "fabriquer",
     "page": true,
-    "hub": "scout"
+    "hub": "scout",
+    "summary_long": [
+      "Chaque année, il faut refaire les installations autour de la tente. Je n'en présente pas une par année, ce serait trop long : je montre surtout la construction de la table de préparation et du vaisselier en 2025.",
+      "Sur la photo du chantier, un scout est à genoux par terre en train de scier un morceau : les pièces sont taillées sur place, au fur et à mesure, à partir des arbres coupés."
+    ]
   },
   {
     "id": "boutique-gdb-conception",
