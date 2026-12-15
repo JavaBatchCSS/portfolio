@@ -1040,7 +1040,7 @@
     "summary": "La chapelle Saint-Michel n'a jamais été terminée : seule la voûte existe. J'ai modélisé en 3D son état actuel, puis les versions du projet qui doit la finir, prévu cette année scolaire.",
     "summary_long": [
       "Le chantier avait été entrepris par un retraité, et il s'est arrêté à sa mort : seule la voûte avait été construite. Cela fait peut-être quarante ans. On a décidé de reprendre le projet pour avoir quelque chose de plus joli, au lieu d'un bâtiment qui ressemble à un bunker.",
-      "La mission m'a été demandée par le directeur de l'établissement, par l'intermédiaire d'un de ses adjoints. C'était possible parce que l'établissement est petit : 340 élèves, tout le monde se connaît, et les professeurs connaissent presque tous les élèves.",
+      "La mission m'a été demandée par le directeur de l'établissement, par l'intermédiaire d'un de ses adjoints. C'était possible parce que l'établissement est petit : quelques centaines d'élèves, tout le monde se connaît, et les professeurs connaissent presque tous les élèves.",
       "J'ai travaillé avec cet adjoint, qui s'occupait de tous les aspects pratiques, même si ce n'était pas sa fonction officielle. Je lui rendais une version, il me disait ce qu'il fallait mettre à jour ou modifier, et je repartais sur une nouvelle version, jusqu'à en avoir une satisfaisante sous tous les points de vue.",
       "Il n'y aura pas d'architecte : la chapelle sera reconstruite directement sur ces modèles, qui sont donc le document de travail du chantier. Il n'a pas encore commencé, mais il est inscrit au budget et doit se faire dans le courant de l'année.",
       "J'ai relevé les dimensions avec un mètre, en mesurant tout ce qui pouvait l'être. Certaines cotes ont été déduites : la voûte a la forme d'un cercle, donc quelques valeurs se calculent à partir des autres. La précision est de l'ordre du centimètre.",
@@ -1081,8 +1081,9 @@
     "title": "Un atelier pour le lycée : quatre versions en 3D et les plans cotés",
     "summary": "J'ai dessiné un bâtiment d'atelier en quatre versions successives, puis je l'ai mis en plan à l'échelle avec cotes pour le présenter.",
     "summary_long": [
-      "Pour l'atelier, la modélisation sert de pré-travail avant de s'adresser à l'architecte : on arrive avec un projet clair, ce qui évite des modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m de haut.",
-      "Les quatre versions montrent le projet qui évolue. La version 4 a été mise en plan sous FreeCAD (vue globale et plan intérieur, à l'échelle, avec cotes), en janvier 2025."
+      "Pour l'atelier, la modélisation sert de pré-travail avant de passer par l'architecte : on arrive avec un projet clair, ce qui évite des modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m de haut.",
+      "Les quatre versions montrent le projet qui évolue. La version 4 a été mise en plan sous FreeCAD (vue globale et plan intérieur, à l'échelle, avec cotes), en janvier 2025.",
+      "Un architecte a repris le projet, mais les travaux sont repoussés : une ligne électrique passe juste au-dessus du terrain, et la société qui gère le réseau doit d'abord la déplacer."
     ],
     "role": "À compléter : qui m'a confié ce projet, ce qui a changé d'une version à l'autre et pourquoi.",
     "reflection": "À compléter : ce que ce travail m'a appris, et ce que l'architecte a retenu.",
