@@ -73,14 +73,38 @@ for dom, items in groups.items():
         body = "\n    ".join([crumbs([("index.html", "Accueil"), parent, (x["id"] + ".html", short(x["title"]))]), title(x["context"], x["title"], x["summary"]), cart(dd, x["competencies"], links, x["situations"])])
         wr(x["id"] + ".html", page(x["title"], x["summary"], body + "\n" + main + "\n    " + pager(prev, nxt), x.get("nav", navp)))
 
-cards = "".join(f'''
-          <article class="card"><a href="{x["id"]}.html" class="thumb-link"><img src="assets/img/{x["images"][0]}-800.webp" alt="{x["alt"][x["images"][0]]}" loading="lazy"></a><h3><a href="{x["id"]}.html">{x["title"]}</a></h3><p>{x["summary"]}</p>
-            <p class="links"><span>{" ".join(f'<a class="chip" href="competences.html?c={c}#matrice">{c}</a>' for c in x["competencies"])} {" ".join(f'<a class="chip situation" href="competences.html?s={s}#matrice">{s}</a>' for s in x["situations"])}</span></p><a class="card-link" href="{x["id"]}.html">Lire la fiche</a></article>''' for x in groups["but"])
+def first_sentence(t, limit=170):
+    if len(t) <= limit: return t
+    m = re.match(r"(.{40,}?[.!?])(\s|$)", t)
+    return m.group(1) if m else t
+
+def card(x):
+    return f'''
+          <article class="card"><a href="{x["id"]}.html" class="thumb-link"><img src="assets/img/{x["images"][0]}-800.webp" alt="{x["alt"][x["images"][0]]}" loading="lazy"></a><h3><a href="{x["id"]}.html">{x["title"]}</a></h3><p>{first_sentence(x["summary"])}</p>
+            <p class="links"><span>{" ".join(f'<a class="chip" href="competences.html?c={c}#matrice">{c}</a>' for c in x["competencies"])} {" ".join(f'<a class="chip situation" href="competences.html?s={s}#matrice">{s}</a>' for s in x["situations"])}</span></p><a class="card-link" href="{x["id"]}.html">Lire la fiche</a></article>'''
+
+BUT_GROUPS = [
+    ("fabriquer", "Fabriquer", "Découper, plier, usiner, couler : des pièces réelles.", ["but-avion-tole", "but-cadran-solaire", "but-fonderie"]),
+    ("concevoir", "Concevoir", "Imaginer une solution, la dessiner, la mettre en plan.", ["but-sae-1-2", "but-dessin-ensemble"]),
+    ("analyser", "Analyser et mesurer", "Comprendre un système existant, le mesurer, le tester.", ["but-moteur-demontage", "but-sae-1-1", "but-aile-bois", "but-mesures"]),
+]
+byid = {x["id"]: x for x in groups["but"]}
+placed = {i for *_, ids in BUT_GROUPS for i in ids}
+rest = [x for x in groups["but"] if x["id"] not in placed]
+cards = ""
+for gid, gt, gd, ids in BUT_GROUPS:
+    items_ = [byid[i] for i in ids if i in byid]
+    if items_:
+        cards += f'''
+    <section class="group" id="{gid}"><div class="wrap"><div class="group-head"><h2>{gt}</h2><p>{gd}</p></div><div class="cards cards-photo">{"".join(card(x) for x in items_)}
+        </div></div></section>'''
+if rest:
+    cards += f'''
+    <section class="group" id="autres"><div class="wrap"><div class="group-head"><h2>Autres travaux</h2></div><div class="cards cards-photo">{"".join(card(x) for x in rest)}</div></div></section>'''
 body = "\n    ".join([crumbs([("index.html", "Accueil"), ("but-gmp.html", "BUT GMP")]), title("BUT 1 · Génie mécanique et productique", "Travaux de formation", "Les travaux de première année à l'IUT de Toulouse, à la Maison de la Formation Jacqueline Auriol. Chaque travail a sa page, reliée aux compétences du BUT GMP."),
     cart('<span class="dom d-but">BUT GMP</span>', ["C1", "C2", "C3", "C4"], ['<a href="projet-tente.html">Froissartage</a> (construire avec du bois coupé sur place)', '<a href="service-informatique.html">Informatique</a> (outils numériques)', '<a href="competences.html?d=but#matrice">Matrice filtrée</a>'])])
-body += f'''
-    <section><div class="wrap"><div class="cards cards-photo">{cards}
-        </div>
-        <p class="links" style="margin-top:2rem">Hors formation : <a href="but-electronique-embarquee.html">projet personnel d'électronique embarquée</a> · <a href="realisations.html?d=but">toutes les preuves BUT</a></p>
+body += f'''{cards}
+    <section><div class="wrap">
+        <p class="links">Hors formation : <a href="but-electronique-embarquee.html">projet personnel d'électronique embarquée</a> · <a href="realisations.html?d=but">toutes les preuves BUT</a></p>
     </div></section>'''
 wr("but-gmp.html", page("BUT GMP : travaux de formation", "Travaux de première année du BUT GMP : SAÉ profil d'aile, tôlerie, usinage CNC, fonderie, analyse de systèmes, mesures.", body, "but-gmp.html"))

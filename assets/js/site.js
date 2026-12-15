@@ -62,10 +62,11 @@ try {
     const site = await loadJSON("site");
     $$("[data-site-github]").forEach((el) => { if (site.github) { el.href = site.github; el.rel = "me"; } });
     $$("[data-site-whatsapp]").forEach((el) => {
-      const digits = String(site.whatsapp || "").replace(/\D/g, "");
+      let digits = String(site.whatsapp || "").replace(/\D/g, "");
       if (!digits) return;
-      el.href = `https://wa.me/${digits}`; el.rel = "noopener"; el.textContent = site.whatsapp; el.hidden = false;
-      if (!el.closest("[data-whatsapp-row]")) el.textContent = `WhatsApp : ${site.whatsapp}`;
+      if (digits.startsWith("0")) digits = "33" + digits.slice(1);
+      const label = el.querySelector(".gh-text") || el;
+      el.href = `https://wa.me/${digits}`; el.rel = "noopener"; label.textContent = site.whatsapp; el.hidden = false;
       el.closest("[data-whatsapp-row]")?.removeAttribute("hidden");
     });
     $$("[data-site-cv]").forEach((el) => {

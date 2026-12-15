@@ -32,7 +32,7 @@
     "docs": [],
     "theme": "concevoir",
     "link": "tente-2021.html",
-    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"2021\">Plateforme de 7 lits (2021)</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "extra_html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"2021\">Plateforme de 7 lits (2021)</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
   },
   {
     "id": "tente-2022",
@@ -66,7 +66,7 @@
     "docs": [],
     "theme": "concevoir",
     "link": "tente-2022.html",
-    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"2022\">Tente en U (2022)</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "extra_html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"2022\">Tente en U (2022)</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
   },
   {
     "id": "tente-modele-3d",
@@ -955,7 +955,7 @@
       "J'en ai dessiné trois versions. La troisième, datée de janvier 2024, pèse environ 4 kg d'après mon estimation. Elle a demandé de la découpe, de l'usinage, du perçage, du formage, de la reprise d'usinage, de la soudure et un montage : un vrai petit projet de fabrication.",
       "Le modèle 3D présenté ici n'est pas celui d'origine : je l'ai refait l'an dernier, dans une version plus propre et plus professionnelle. L'original n'existe plus. Les plans cotés et de présentation sont ceux de la version 3."
     ],
-    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"taille-tenon\">Taille-tenon n°3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "extra_html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"taille-tenon\">Taille-tenon n°3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
   },
   {
     "id": "entretien-materiel",
@@ -1058,7 +1058,7 @@
     "docs": [],
     "link": "ecole-chapelle-3d.html",
     "theme": "concevoir",
-    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-chapelle-1\">Version 1, état actuel</option><option value=\"ecole-chapelle-2\">Version 2</option><option value=\"ecole-chapelle-3\">Version 3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "extra_html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-chapelle-1\">Version 1, état actuel</option><option value=\"ecole-chapelle-2\">Version 2</option><option value=\"ecole-chapelle-3\">Version 3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
   },
   {
     "id": "ecole-atelier-3d",
@@ -1102,7 +1102,7 @@
     "docs": [],
     "link": "ecole-atelier-3d.html",
     "theme": "concevoir",
-    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-atelier-1\">Version 1</option><option value=\"ecole-atelier-2\">Version 2</option><option value=\"ecole-atelier-3\">Version 3</option><option value=\"ecole-atelier-4\">Version 4</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "extra_html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-atelier-1\">Version 1</option><option value=\"ecole-atelier-2\">Version 2</option><option value=\"ecole-atelier-3\">Version 3</option><option value=\"ecole-atelier-4\">Version 4</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
   },
   {
     "id": "ecole-wc-plan",
@@ -1162,5 +1162,38 @@
     "docs": [],
     "link": "ecole-soudure-tabourets.html",
     "theme": "fabriquer"
+  },
+  {
+    "id": "portfolio-site",
+    "year": 2026,
+    "period": "2026",
+    "ue": "Projet personnel",
+    "domain": "informatique",
+    "hub": "info",
+    "page": true,
+    "context": "Ce portfolio · Réalisation avec une IA",
+    "title": "Ce portfolio : un site fait avec une IA, à partir de mon contenu",
+    "summary": "Le fond de ce site est le mien : projets, photos, dates, réussites et échecs. La mise en page et le code ont été réalisés avec Claude, une IA, que j'ai dirigée et dont j'ai relu le travail.",
+    "summary_long": [
+      "Les projets sont réels et les photos le prouvent. Rien n'a été inventé pour remplir une page. Ce que l'IA a fait, c'est le contenant : le HTML, le CSS, un peu de JavaScript, et les pages qui rangent mes travaux par compétence et par situation.",
+      "C'est un site statique : des pages, des fichiers de données et des tests automatiques qui vérifient que chaque lien et chaque image existent. Il est mis en ligne avec GitHub Pages, et les tests passent avant chaque publication.",
+      "Une grande partie du travail a consisté à cadrer : ne rien publier de confidentiel, flouter les visages, ne pas citer les autres par leur nom, garder une écriture à la première personne. Je relisais chaque page et je demandais des corrections."
+    ],
+    "role": "J'ai décidé du contenu, de l'organisation et de ce qui devait rester caché, puis j'ai relu et fait corriger le résultat. À compléter : le temps passé, et ce que j'ai refusé ou changé.",
+    "reflection": "Avec une IA, le plus dur n'est pas d'obtenir une page, c'est de savoir ce qu'on veut et de vérifier que c'est vrai : je dois pouvoir expliquer chaque phrase du site. À compléter : ce que je referais autrement.",
+    "competencies": [
+      "C1",
+      "C2",
+      "C4"
+    ],
+    "situations": [
+      "BE",
+      "OPI"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "theme": "numerique",
+    "link": "portfolio-site.html"
   }
 ]
