@@ -316,7 +316,7 @@
     "context": "TP de fabrication : tôlerie",
     "title": "Maquette d'avion en tôle : découpe, gravure et pliage",
     "summary": "Un avion en tôle : les pièces sont découpées et gravées (« IUT », « GMP », « Toulouse »), pliées à la plieuse puis montées sur un socle, en tôle aussi.",
-    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "role": "À compléter : mon rôle exact (seul ou en binôme). J'ai en tout cas réalisé le pliage de l'empennage, repéré l'erreur de butée et expliqué la correction à mes camarades.",
     "competencies": [
       "C2",
       "C3"
@@ -338,9 +338,15 @@
     },
     "docs": [],
     "link": "but-avion-tole.html",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "reflection": "Je me suis fié à une butée sans vérifier que c'était la bonne : un décalage de 2 mm a suffi à plier au mauvais endroit. Je vérifie désormais l'appui avant de plier. À compléter : ce que j'ai retenu d'autre sur le pliage.",
     "domain": "but",
-    "theme": "fabriquer"
+    "theme": "fabriquer",
+    "summary_long": [
+      "Un avion en tôle : les pièces sont découpées et gravées (« IUT », « GMP », « Toulouse »), pliées à la plieuse puis montées sur un socle, en tôle aussi.",
+      "Pour plier l'empennage, je me suis calé contre les butées de la machine, qui se règlent automatiquement, comme prévu. Mais j'ai pris appui sur une butée qui n'en était pas une. J'étais donc très légèrement décalé, et le pli s'est fait à l'extrémité de la plieuse, à un endroit où il n'aurait pas dû y en avoir un. La tôle s'est gondolée.",
+      "Heureusement, le défaut ne touchait que 2 mm. J'ai pu redresser à la main puis à la pince, et ça se voit à peine : il reste une toute petite encoche arrondie sur l'empennage. Comme elle est symétrique, le résultat est plutôt joli.",
+      "Pour les autres pièces de la série, j'ai prévenu mes camarades du problème et je leur ai montré comment se décaler de 2 mm au calage pour l'éviter."
+    ]
   },
   {
     "id": "but-cadran-solaire",
