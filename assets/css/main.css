@@ -628,3 +628,11 @@ main figure figcaption, main figcaption { font-size: .875rem !important; }
 .cards-photo .card p, .card p, .proof-notes p, .gen-cards p, main dd, .brief p { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
 .card .links, .cards-photo .card .links { text-align: left; hyphens: none; }
 @media (max-width: 520px) { .cards-photo .card p, .card p, .proof-notes p, .gen-cards p, main dd { text-align: left; hyphens: none; } }
+
+/* Justification partout, y compris sur téléphone (césure activée) */
+@media (max-width: 520px) {
+  .prose p, .page-title p, .hero p, .plain-links li, .section-head p, main p, main .plain-links li, main .timeline span,
+  .cards-photo .card p, .card p, .proof-notes p, .gen-cards p, main dd { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+  main figcaption, main .links, main .count, .card .links { text-align: left; hyphens: none; }
+}
+.cards-photo .card p { text-align: justify; hyphens: auto; }
