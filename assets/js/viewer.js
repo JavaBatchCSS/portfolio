@@ -166,7 +166,7 @@ const loadScript = (src) => new Promise((resolve, reject) => {
 
 const sceneFor = (key) => {
   const m = MODELS[key];
-  return `<x3d id="x3d" aria-label="Modèle 3D interactif de la tente, ${m.label}"><scene>
+  return `<x3d id="x3d" aria-label="Modèle 3D interactif, ${m.label}"><scene>
     <navigationinfo type='"examine" "any"'></navigationinfo>
     <background skycolor="0.93 0.95 0.96"></background>
     ${Object.entries(m.views).map(([id, v]) => `<viewpoint id="vp-${id}" centerofrotation="${m.center}" position="${closer(v.position, m.center)}" orientation="${v.orientation}" fieldofview="0.9" description="${v.label}"></viewpoint>`).join("")}
@@ -193,6 +193,32 @@ button?.addEventListener("click", async () => {
 });
 
 select?.addEventListener("change", () => { if (!bar.hidden) show(select.value).catch(console.error); });
+
+// Onglets collés à la fenêtre 3D : ils pilotent le sélecteur (gardé caché, il sert d'état)
+if (select && select.options.length > 1 && !document.querySelector(".viewer-tabs")) {
+  const tabs = document.createElement("div");
+  tabs.className = "viewer-tabs"; tabs.setAttribute("role", "tablist"); tabs.setAttribute("aria-label", "Modèle affiché");
+  const buttons = [...select.options].map((o) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.setAttribute("role", "tab"); b.textContent = o.dataset.tab || o.textContent;
+    b.setAttribute("aria-selected", String(o.selected));
+    b.addEventListener("click", () => {
+      select.value = o.value;
+      buttons.forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+      select.dispatchEvent(new Event("change"));
+    });
+    tabs.append(b);
+    return b;
+  });
+  box.before(tabs);
+  tabs.addEventListener("keydown", (e) => {
+    const i = buttons.indexOf(document.activeElement);
+    if (i < 0 || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+    const n = buttons[(i + (e.key === "ArrowRight" ? 1 : buttons.length - 1)) % buttons.length];
+    n.focus(); n.click();
+  });
+  select.closest(".viewer-select")?.setAttribute("hidden", "");
+}
 
 $$("[data-view]", bar).forEach((b) => b.addEventListener("click", () => {
   document.getElementById(`vp-${b.dataset.view}`)?.setAttribute("set_bind", "true");
