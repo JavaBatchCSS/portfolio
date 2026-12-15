@@ -920,5 +920,79 @@
     "docs": [],
     "link": "camera-esp32-s3.html",
     "theme": "numerique"
+  },
+  {
+    "id": "ecole-plans-3d",
+    "year": 2025,
+    "period": "À compléter",
+    "ue": "Projet pour l'école",
+    "domain": "perso",
+    "context": "Projet pour l'école · Modélisation 3D de bâtiments",
+    "title": "Plans 3D de bâtiments pour l'école : la chapelle et l'atelier",
+    "summary": "J'ai modélisé en 3D deux bâtiments de l'école, une chapelle et un atelier, pour visualiser les projets avant de les confier à l'architecte. Chaque bâtiment existe en plusieurs versions, de la première à la dernière.",
+    "summary_long": [
+      "Ce n'était pas le travail de l'architecte, mais un pré-travail : on modélise le bâtiment pour le voir, le discuter et se mettre d'accord sur l'idée. Quand on s'adresse ensuite à l'architecte, le projet est déjà bien clair, ce qui évite des modifications et des évolutions de projet. Elles coûtent cher, car l'architecte se paie à chaque fois.",
+      "Les modèles sont faits sous FreeCAD. Les versions se suivent : on voit le projet évoluer, de la première idée à la dernière version. Tu peux les parcourir ci-dessous, et tourner dans chaque modèle."
+    ],
+    "role": "À compléter : qui m'a confié ces plans, avec qui j'ai travaillé, ce qui a changé d'une version à l'autre et pourquoi.",
+    "reflection": "À compléter : ce que cela m'a appris, et ce que l'architecte a retenu de mes plans.",
+    "competencies": [
+      "C1",
+      "C2"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "ecole-chapelle-1",
+      "ecole-chapelle-2",
+      "ecole-chapelle-3",
+      "ecole-atelier-1",
+      "ecole-atelier-2",
+      "ecole-atelier-3",
+      "ecole-atelier-4"
+    ],
+    "alt": {
+      "ecole-chapelle-1": "La chapelle, première version du modèle 3D.",
+      "ecole-chapelle-2": "La chapelle, deuxième version.",
+      "ecole-chapelle-3": "La chapelle, version la plus récente.",
+      "ecole-atelier-1": "L'atelier, première version du modèle 3D.",
+      "ecole-atelier-2": "L'atelier, deuxième version.",
+      "ecole-atelier-3": "L'atelier, troisième version.",
+      "ecole-atelier-4": "L'atelier, quatrième version."
+    },
+    "docs": [],
+    "link": "ecole-plans-3d.html",
+    "theme": "concevoir",
+    "extra_html": "<h3>Explorer les modèles en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue. Les versions sont rangées de la première à la dernière.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-chapelle-1\">Chapelle, version 1</option><option value=\"ecole-chapelle-2\">Chapelle, version 2</option><option value=\"ecole-chapelle-3\">Chapelle, version 3</option><option value=\"ecole-atelier-1\">Atelier, version 1</option><option value=\"ecole-atelier-2\">Atelier, version 2</option><option value=\"ecole-atelier-3\">Atelier, version 3</option><option value=\"ecole-atelier-4\">Atelier, version 4</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèles 3D de 0,1 à 0,4 Mo, chargés à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+  },
+  {
+    "id": "ecole-soudure-tabourets",
+    "year": 2025,
+    "period": "À compléter",
+    "ue": "Projet pour l'école",
+    "domain": "perso",
+    "context": "Projet pour l'école · Équipe atelier",
+    "title": "Souder des tabourets pour l'école : 297 sur 320",
+    "summary": "Plutôt que d'acheter des tabourets, ce qui coûtait cher, l'école a acheté des barres de métal déjà découpées au laser, à souder soi-même. Sur 320 tabourets, j'en ai soudé 297.",
+    "summary_long": [
+      "Acheter les tabourets neufs coûtait cher. Il revenait moins cher d'acheter la matière première prédécoupée au laser, c'est-à-dire des barres de métal prêtes à assembler, et de les souder nous-mêmes.",
+      "Dans le cadre de l'équipe atelier, j'ai participé à de nombreux chantiers pour l'école, et celui-ci en fait partie : il a fallu souder environ 300 tabourets. Sur les 320, j'en ai soudé 297."
+    ],
+    "role": "J'ai assuré l'essentiel de la soudure. À compléter : le procédé de soudage, le temps par tabouret, les contrôles faits, et les photos.",
+    "reflection": "À compléter : ce que la série m'a appris (régularité, gabarit, cadence) et l'économie réalisée.",
+    "competencies": [
+      "C3",
+      "C4"
+    ],
+    "situations": [
+      "BM",
+      "OPI"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "link": "ecole-soudure-tabourets.html",
+    "theme": "fabriquer"
   }
 ]

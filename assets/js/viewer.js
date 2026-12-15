@@ -2,6 +2,69 @@ import { $, $$ } from "./lib.js";
 
 // Points de vue repris des exports FreeCAD (unités : mm). Un modèle = un fichier X3D + son centre + ses vues.
 const MODELS = {
+  "ecole-chapelle-1": {
+    label: "Chapelle, version 1", file: "assets/3d/ecole-chapelle-1.x3d", center: "0 -1312.5 2125",
+    views: {
+      iso: { label: "Isométrique", position: "7013.26 -8325.76 9138.26", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "0 -13459.8 2125", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "12147.3 -1312.5 2125", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "0 -1312.5 14272.3", orientation: "0 0 1 0" },
+    },
+  },
+  "ecole-chapelle-2": {
+    label: "Chapelle, version 2", file: "assets/3d/ecole-chapelle-2.x3d", center: "0 -1173.71 2394.33",
+    views: {
+      iso: { label: "Isométrique", position: "7521.56 -8695.27 9915.89", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "0 -14201.4 2394.33", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "13027.7 -1173.71 2394.33", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "0 -1173.71 15422.1", orientation: "0 0 1 0" },
+    },
+  },
+  "ecole-chapelle-3": {
+    label: "Chapelle, version 3", file: "assets/3d/ecole-chapelle-3.x3d", center: "0 -1198.71 2957.72",
+    views: {
+      iso: { label: "Isométrique", position: "7921.24 -9119.96 10879", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "0 -14918.7 2957.72", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "13720 -1198.71 2957.72", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "0 -1198.71 16677.7", orientation: "0 0 1 0" },
+    },
+  },
+  "ecole-atelier-1": {
+    label: "Atelier, version 1", file: "assets/3d/ecole-atelier-1.x3d", center: "-5050 5000 3005.17",
+    views: {
+      iso: { label: "Isométrique", position: "11597.5 -11647.5 19652.7", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "-5050 -23834.3 3005.17", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "23784.3 5000 3005.17", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "-5050 5000 31839.5", orientation: "0 0 1 0" },
+    },
+  },
+  "ecole-atelier-2": {
+    label: "Atelier, version 2", file: "assets/3d/ecole-atelier-2.x3d", center: "-11600 5200 3252.5",
+    views: {
+      iso: { label: "Isométrique", position: "7269.48 -13669.5 22122", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "-11600 -27482.9 3252.5", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "21082.9 5200 3252.5", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "-11600 5200 35935.4", orientation: "0 0 1 0" },
+    },
+  },
+  "ecole-atelier-3": {
+    label: "Atelier, version 3", file: "assets/3d/ecole-atelier-3.x3d", center: "-11600 5200 2996.06",
+    views: {
+      iso: { label: "Isométrique", position: "7357.49 -13757.5 21953.5", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "-11600 -27635.3 2996.06", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "21235.3 5200 2996.06", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "-11600 5200 35831.4", orientation: "0 0 1 0" },
+    },
+  },
+  "ecole-atelier-4": {
+    label: "Atelier, version 4", file: "assets/3d/ecole-atelier-4.x3d", center: "-11000 5000 1785.19",
+    views: {
+      iso: { label: "Isométrique", position: "14852.1 -20852.1 27637.3", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face", position: "-11000 -39777.2 1785.19", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite", position: "33777.2 5000 1785.19", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top: { label: "Dessus", position: "-11000 5000 46562.4", orientation: "0 0 1 0" },
+    },
+  },
   "2021": {
     label: "Plateforme de 7 lits (2021)", file: "assets/3d/tente-2021.x3d", center: "-4035 1188.5 -711.328",
     views: {
