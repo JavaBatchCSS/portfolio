@@ -1,5 +1,74 @@
 [
   {
+    "id": "tente-2021",
+    "year": 2021,
+    "period": "2021",
+    "ue": "Scoutisme · Froissartage",
+    "domain": "froissartage",
+    "hub": "scout",
+    "page": true,
+    "context": "Camp scout · Tente de 2021 (modèle 3D refait après coup)",
+    "title": "Tente de 2021 : une plateforme de sept lits",
+    "summary": "En 2021, l'installation était une plateforme : six lits côte à côte sur un plateau, et un septième en dessous. Je n'avais pas encore commencé les plans 3D : je l'ai modélisée après coup.",
+    "summary_long": [
+      "Quand j'ai décidé de commencer à dessiner mes installations en 3D, j'ai d'abord essayé de refaire celles des années passées. C'est pourquoi la tente de 2021 existe en 3D alors qu'elle a été construite avant que je modélise quoi que ce soit.",
+      "Ce modèle sert de point de départ : on voit d'où l'on part, avant les tentes de 2022, 2023, 2024, 2025 et 2026."
+    ],
+    "role": "J'ai construit cette installation avec la patrouille et je l'ai modélisée plus tard. À compléter : mon rôle exact cette année-là, et des photos du camp.",
+    "reflection": "À compléter : ce que cette installation a bien et mal fait, et ce qu'elle a appris à la patrouille pour les années suivantes.",
+    "competencies": [
+      "C1",
+      "C2"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "tente-2021-3d"
+    ],
+    "alt": {
+      "tente-2021-3d": "Modèle 3D de la plateforme de 2021 : six lits côte à côte sur un plateau et un septième en dessous."
+    },
+    "docs": [],
+    "theme": "concevoir",
+    "link": "tente-2021.html",
+    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"2021\">Plateforme de 7 lits (2021)</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+  },
+  {
+    "id": "tente-2022",
+    "year": 2022,
+    "period": "2022",
+    "ue": "Scoutisme · Froissartage",
+    "domain": "froissartage",
+    "hub": "scout",
+    "page": true,
+    "context": "Camp scout · Tente de 2022 (modèle 3D refait après coup)",
+    "title": "Tente de 2022 : la tente en U",
+    "summary": "En 2022, la patrouille a construit une tente en U. Comme celle de 2021, je l'ai modélisée en 3D après coup, quand j'ai commencé à dessiner mes installations.",
+    "summary_long": [
+      "Le modèle montre la forme en U de l'installation. Il fait partie de la série que j'ai refaite en remontant le temps, pour pouvoir comparer toutes les tentes sur le même plan."
+    ],
+    "role": "J'ai participé à la construction avec la patrouille. À compléter : mon rôle exact et des photos du camp.",
+    "reflection": "À compléter : les avantages et les défauts de la forme en U, comparés aux autres années.",
+    "competencies": [
+      "C1",
+      "C2"
+    ],
+    "situations": [
+      "BE"
+    ],
+    "images": [
+      "tente-2022-3d"
+    ],
+    "alt": {
+      "tente-2022-3d": "Modèle 3D de la tente en U de 2022."
+    },
+    "docs": [],
+    "theme": "concevoir",
+    "link": "tente-2022.html",
+    "extra_html": "<h3>Explorer en 3D</h3><p>Glisser pour tourner, molette pour zoomer, boutons pour changer de point de vue.</p><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"2022\">Tente en U (2022)</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+  },
+  {
     "id": "tente-modele-3d",
     "year": 2025,
     "period": "2025",
@@ -251,10 +320,12 @@
       "table-finie": "Table de camp à plateau en lattes, montée sur des pieds croisés."
     },
     "docs": [],
-    "link": "tente-2025.html#realisation",
+    "link": "mobilier-camp.html",
     "reflection": "À compléter.",
     "domain": "froissartage",
-    "theme": "fabriquer"
+    "theme": "fabriquer",
+    "page": true,
+    "hub": "scout"
   },
   {
     "id": "boutique-gdb-conception",
@@ -649,7 +720,10 @@
     "alt": {
       "tool-scoutmap": "ScoutMap : itinéraire à pied tracé sur une carte IGN, avec le panneau des points de passage."
     },
-    "link": "service-informatique.html#igr-scoutmap"
+    "link": "igr-scoutmap.html",
+    "page": true,
+    "hub": "info",
+    "extra_html": "<p><a class=\"btn\" href=\"https://fsggb.github.io/ScoutMap/\">Ouvrir ScoutMap</a></p>"
   },
   {
     "year": 2026,
@@ -677,7 +751,10 @@
     "alt": {
       "tool-soleadworks": "SoLeadWorks : accueil avec le modèle 3D d'un établi de camp."
     },
-    "link": "service-informatique.html#soleadworks"
+    "link": "soleadworks.html",
+    "page": true,
+    "hub": "info",
+    "extra_html": "<p><span class=\"todo\">À compléter : le lien public de SoLeadWorks, si je le publie.</span></p>"
   },
   {
     "id": "but-centrale-vapeur",
@@ -901,7 +978,9 @@
     "alt": {},
     "docs": [],
     "theme": "fabriquer",
-    "link": "scoutisme.html#materiel"
+    "link": "entretien-materiel.html",
+    "page": true,
+    "hub": "scout"
   },
   {
     "id": "camera-esp32-s3",

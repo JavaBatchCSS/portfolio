@@ -47,6 +47,7 @@ short = lambda t: t.split(" : ")[0]
 # "hub" regroupe des fiches sous une page parente (lycee.html, scoutisme.html).
 HUBS = {
     "lycee": (("lycee.html", "Au lycée"), '<span class="dom">Projet pour le lycée</span>', "profil.html"),
+    "info": (("service-informatique.html", "Informatique"), '<span class="dom d-info">Informatique</span>', "service-informatique.html"),
     "scout": (("scoutisme.html", "Scoutisme"), '<span class="dom d-scout">Froissartage</span>', "scoutisme.html"),
 }
 keyof = lambda x: x.get("hub") or x["domain"]
