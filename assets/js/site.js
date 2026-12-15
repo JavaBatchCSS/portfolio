@@ -72,26 +72,33 @@ try {
   } catch (error) { console.error(error); }
 })();
 
-// Galeries : agrandissement des photos au clic, avec flèches et Échap
+// Galeries : agrandissement des photos au clic, avec flèches et Échap (galeries ajoutées après coup comprises)
 (() => {
-  const links = [...document.querySelectorAll(".gallery-grid figure a")];
-  if (!links.length) return;
-  const dlg = document.createElement("dialog");
-  dlg.className = "lightbox"; dlg.setAttribute("aria-label", "Photo agrandie");
-  dlg.innerHTML = '<figure><img alt=""><figcaption></figcaption><div class="lb-bar"><button type="button" data-lb="prev">Précédente</button><button type="button" data-lb="next">Suivante</button><button type="button" data-lb="close">Fermer</button></div></figure>';
-  document.body.append(dlg);
-  const img = dlg.querySelector("img"), cap = dlg.querySelector("figcaption");
-  let i = 0;
+  let dlg = null, img, cap, links = [], i = 0;
+  const build = () => {
+    dlg = document.createElement("dialog");
+    dlg.className = "lightbox"; dlg.setAttribute("aria-label", "Photo agrandie");
+    dlg.innerHTML = '<figure><img alt=""><figcaption></figcaption><div class="lb-bar"><button type="button" data-lb="prev">Précédente</button><button type="button" data-lb="next">Suivante</button><button type="button" data-lb="close">Fermer</button></div></figure>';
+    document.body.append(dlg);
+    img = dlg.querySelector("img"); cap = dlg.querySelector("figcaption");
+    dlg.addEventListener("click", (e) => {
+      const k = e.target.dataset?.lb;
+      if (k === "prev") show(i - 1); else if (k === "next") show(i + 1); else if (k === "close" || e.target === dlg) dlg.close();
+    });
+    dlg.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") show(i - 1); if (e.key === "ArrowRight") show(i + 1); });
+  };
   const show = (n) => {
     i = (n + links.length) % links.length;
     const a = links[i], im = a.querySelector("img");
     img.src = a.getAttribute("href"); img.alt = im?.alt || "";
     cap.textContent = a.parentElement.querySelector("figcaption")?.textContent || "";
   };
-  links.forEach((a, n) => a.addEventListener("click", (e) => { e.preventDefault(); show(n); dlg.showModal(); }));
-  dlg.addEventListener("click", (e) => {
-    const k = e.target.dataset?.lb;
-    if (k === "prev") show(i - 1); else if (k === "next") show(i + 1); else if (k === "close" || e.target === dlg) dlg.close();
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest?.(".gallery-grid figure a");
+    if (!a) return;
+    e.preventDefault();
+    if (!dlg) build();
+    links = [...a.closest(".gallery-grid").querySelectorAll("figure a")];
+    show(links.indexOf(a)); dlg.showModal();
   });
-  dlg.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") show(i - 1); if (e.key === "ArrowRight") show(i + 1); });
 })();

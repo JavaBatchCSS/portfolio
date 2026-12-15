@@ -22,7 +22,7 @@ try {
         <h3>${esc(p.title)}</h3>
         <div class="chips">${p.competencies.map((c) => competenceChip(c, cName[c])).join("")}${p.situations.map((s) => situationChip(s, sName[s])).join("")}</div>
       </header>
-      ${(p.images || []).length ? `<div class="gallery">${p.images.map((i) => `<figure>${picture(i, p.alt[i], "(min-width: 900px) 33vw, 100vw")}</figure>`).join("")}</div>` : ""}
+      ${(p.images || []).length >= 3 ? `<div class="gallery gallery-grid">${p.images.map((i) => `<figure><a href="assets/img/${esc(i)}-1600.webp">${picture(i, p.alt[i], "(min-width: 900px) 25vw, 50vw")}</a><figcaption>${esc(p.alt[i])}</figcaption></figure>`).join("")}</div>` : (p.images || []).length ? `<div class="gallery">${p.images.map((i) => `<figure>${picture(i, p.alt[i], "(min-width: 900px) 33vw, 100vw")}</figure>`).join("")}</div>` : ""}
       <dl>
         <dt>Contexte</dt><dd>${esc(p.context)}</dd>
         <dt>Résultat</dt><dd>${esc(p.summary)}</dd>

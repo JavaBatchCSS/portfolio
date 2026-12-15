@@ -20,6 +20,24 @@ const MODELS = {
       top:   { label: "Dessus",      position: "-1405 2250 7668.91", orientation: "0 0 1 0" },
     },
   },
+  "2024-c": {
+    label: "Tente de 7 places, version C (2024)", file: "assets/3d/tente-2024-c.x3d", center: "2800 1500 800.818",
+    views: {
+      iso:   { label: "Isométrique", position: "7521.62 -3221.62 5522.44", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face",        position: "2800 -6678.09 800.818",   orientation: "1 0 0 1.5708" },
+      right: { label: "Droite",      position: "10978.1 1500 800.818",    orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top:   { label: "Dessus",      position: "2800 1500 8978.91",       orientation: "0 0 1 0" },
+    },
+  },
+  "2024-d": {
+    label: "Tente de 7 places, version D (2024)", file: "assets/3d/tente-2024-d.x3d", center: "1950 -1950 755",
+    views: {
+      iso:   { label: "Isométrique", position: "6006.41 -6006.41 4811.41", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face",        position: "1950 -8975.91 755",       orientation: "1 0 0 1.5708" },
+      right: { label: "Droite",      position: "8975.91 -1950 755",       orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top:   { label: "Dessus",      position: "1950 -1950 7780.91",      orientation: "0 0 1 0" },
+    },
+  },
   "2023": {
     label: "Tente en arc du Cerf (2023)", file: "assets/3d/tente-2023.x3d", center: "-1577.5 -2079 1000",
     views: {

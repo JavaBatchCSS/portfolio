@@ -51,7 +51,7 @@ for dom, items in groups.items():
         parent = ("but-gmp.html", "BUT GMP") if dom == "but" else ("profil.html", "Profil")
         dd = '<span class="dom d-but">BUT GMP</span>' if dom == "but" else '<span class="dom">Projet personnel</span>'
         links = [f'<a href="{parent[0]}">{parent[1]}</a>', f'<a href="competences.html#row-{x["id"]}">Dans la matrice</a>', f'<a href="realisations.html#{x["id"]}">Dans les réalisations</a>']
-        main = f'    <section><div class="wrap">\n        <div class="gallery photos{" gallery-grid" if len(x["images"]) >= 4 else ""}">{figs}</div>\n        <div class="proof-notes">{notes}{x.get("extra_html","")}</div>\n      </div></section>'
+        main = f'    <section><div class="wrap">\n        <div class="gallery photos{" gallery-grid" if len(x["images"]) >= 3 else ""}">{figs}</div>\n        <div class="proof-notes">{notes}{x.get("extra_html","")}</div>\n      </div></section>'
         prev = (items[i - 1]["id"] + ".html", short(items[i - 1]["title"])) if i else None
         nxt = (items[i + 1]["id"] + ".html", short(items[i + 1]["title"])) if i < len(items) - 1 else None
         body = "\n    ".join([crumbs([("index.html", "Accueil"), parent, (x["id"] + ".html", short(x["title"]))]), title(x["context"], x["title"], x["summary"]), cart(dd, x["competencies"], links, x["situations"])])

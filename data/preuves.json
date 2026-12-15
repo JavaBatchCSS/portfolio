@@ -117,12 +117,10 @@
     ],
     "images": [
       "tente-baches",
-      "couchages",
       "chantier-table"
     ],
     "alt": {
       "tente-baches": "Tente recouverte d'une bâche, deux couchages surélevés dessous.",
-      "couchages": "Intérieur de la tente : couchages surélevés et bagages, structure ligaturée.",
       "chantier-table": "Chantier : table en cours de fabrication, abattage et débit des arbres au sol."
     },
     "docs": [],
