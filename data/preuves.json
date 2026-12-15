@@ -1032,18 +1032,18 @@
     "id": "ecole-chapelle-3d",
     "hub": "lycee",
     "year": 2025,
-    "period": "Années scolaires 2024-2025 et 2025-2026",
+    "period": "Depuis 2024-2025, en cours",
     "ue": "Projet pour le lycée",
     "domain": "perso",
     "context": "Chapelle Saint-Michel · Modélisation 3D",
     "title": "Chapelle Saint-Michel : trois versions d'un projet en 3D",
-    "summary": "J'ai modélisé en 3D la chapelle Saint-Michel : la première version représente l'état actuel du bâtiment, les suivantes les projets qui en découlent.",
+    "summary": "J'ai modélisé en 3D la chapelle Saint-Michel : la première version représente l'état actuel du bâtiment, les suivantes le projet de reconstruction, qui doit être réalisé cette année scolaire.",
     "summary_long": [
-      "Ce n'était pas le travail de l'architecte, mais un pré-travail : on modélise le bâtiment pour le voir, le discuter et se mettre d'accord sur l'idée. Quand on s'adresse ensuite à l'architecte, le projet est déjà bien clair, ce qui évite des modifications et des évolutions de projet. Elles coûtent cher, car l'architecte se paie à chaque fois.",
-      "La version 1 est l'état actuel de la chapelle. Les versions 2 et 3 sont les projets qui en partent. Les modèles sont faits sous FreeCAD, et on peut tourner dans chacun d'eux ci-dessous."
+      "Il n'y aura pas d'architecte pour la chapelle : c'est directement sur ces modèles qu'elle sera reconstruite. Les plans 3D sont donc le document de travail du chantier, et non un simple pré-travail.",
+      "La version 1 est l'état actuel de la chapelle. Les versions 2 et 3 sont les projets qui en partent. Le chantier est en cours et doit se faire au cours de l'année scolaire. Les modèles sont faits sous FreeCAD, et on peut tourner dans chacun d'eux ci-dessous."
     ],
-    "role": "À compléter : qui m'a confié ces plans, avec qui j'ai travaillé, ce qui change entre l'état actuel et les projets.",
-    "reflection": "À compléter : ce que ce travail m'a appris, et ce que l'architecte a retenu de mes plans.",
+    "role": "À compléter : qui m'a confié ces plans, avec qui je travaille sur le chantier, ce qui change entre l'état actuel et le projet, et où en est la reconstruction.",
+    "reflection": "À compléter : ce que ce travail m'apprend, et comment le chantier suit (ou corrige) les modèles.",
     "competencies": [
       "C1",
       "C2"
@@ -1077,7 +1077,7 @@
     "title": "Un atelier pour le lycée : quatre versions en 3D et les plans cotés",
     "summary": "J'ai dessiné un bâtiment d'atelier en quatre versions successives, puis je l'ai mis en plan à l'échelle avec cotes pour le présenter.",
     "summary_long": [
-      "Même méthode que pour la chapelle : modéliser avant de s'adresser à l'architecte, pour arriver avec un projet clair et éviter les modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m de haut.",
+      "Pour l'atelier, la modélisation sert de pré-travail avant de s'adresser à l'architecte : on arrive avec un projet clair, ce qui évite des modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m de haut.",
       "Les quatre versions montrent le projet qui évolue. La version 4 a été mise en plan sous FreeCAD (vue globale et plan intérieur, à l'échelle, avec cotes), en janvier 2025."
     ],
     "role": "À compléter : qui m'a confié ce projet, ce qui a changé d'une version à l'autre et pourquoi.",
