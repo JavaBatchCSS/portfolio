@@ -21,9 +21,10 @@ try {
     const value = site[el.dataset.site];
     if (typeof value === "string" && value) el.textContent = value;
   });
+  const MARK = '<a class="fldi-mark" href="https://www.groupe-fldi.com/" title="Site officiel de FLDI"><img src="assets/img/logo-fldi.webp" width="254" height="90" alt="FLDI"></a>';
   $$("[data-site-list]").forEach((el) => {
     const items = site[el.dataset.siteList];
-    if (Array.isArray(items)) el.innerHTML = items.map((t) => `<p>${/^À compléter/.test(t) ? `<span class="todo">${esc(t)}</span>` : esc(t)}</p>`).join("");
+    if (Array.isArray(items)) el.innerHTML = items.map((t) => `<p>${/^À compléter/.test(t) ? `<span class="todo">${esc(t)}</span>` : esc(t).replace("{FLDI}", MARK)}</p>`).join("");
   });
   $$("[data-site-email]").forEach((el) => {
     if (site.email) { el.href = `mailto:${site.email}`; el.textContent = site.email; }
