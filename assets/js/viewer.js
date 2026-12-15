@@ -2,6 +2,15 @@ import { $, $$ } from "./lib.js";
 
 // Points de vue repris des exports FreeCAD (unités : mm). Un modèle = un fichier X3D + son centre + ses vues.
 const MODELS = {
+  "2023": {
+    label: "Tente en arc du Cerf (2023)", file: "assets/3d/tente-2023.x3d", center: "-1577.5 -2079 1000",
+    views: {
+      iso:   { label: "Isométrique", position: "3220.24 -6876.74 5797.74", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face",        position: "-1577.5 -10388.9 1000",   orientation: "1 0 0 1.5708" },
+      right: { label: "Droite",      position: "6732.44 -2079 1000",      orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top:   { label: "Dessus",      position: "-1577.5 -2079 9309.94",   orientation: "0 0 1 0" },
+    },
+  },
   "2025": {
     label: "Version D (2025)", file: "assets/3d/tente-2025.x3d", center: "-2405 1700 1779.89",
     views: {
