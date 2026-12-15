@@ -58,5 +58,10 @@
   "url": "profil.html",
   "title": "Profil",
   "text": "À propos, formation, IUT de Toulouse, MFJA, contact, GitHub, CV"
+ },
+ {
+  "url": "boutique-gdb.html",
+  "title": "La boutique en ligne de la fédération",
+  "text": "Boutique en ligne, Google Apps Script, Google Sheets, HelloAsso, Mondial Relay, trois profils client vendeur administrateur, maintenance, versions, lien avec le GMP"
  }
 ]

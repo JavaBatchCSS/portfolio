@@ -34,8 +34,8 @@
     <nav class="breadcrumb" aria-label="Fil d'Ariane"><div class="wrap"><ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Informatique</li></ol></div></nav>
     <div class="wrap page-title">
       <span class="kicker">Informatique · Service informatique de la fédération</span>
-      <h1>Informatique : des outils de la fédération aux cartes ESP32</h1>
-      <p>Une grande part de mon travail informatique sert le scoutisme : je présente ici la boutique en ligne de la fédération, à partir de son guide de maintenance, puis deux outils pour préparer les camps. J'y ajoute mes projets d'électronique programmée, comme un <a href="volet-roulant-esp32.html">volet roulant piloté par une carte ESP32</a> et <a href="but-electronique-embarquee.html">un émetteur radio avec une caméra ESP32-S3</a>. Je n'y mets rien de confidentiel : ni accès, ni secret, ni donnée interne.</p>
+      <h1>Informatique</h1>
+      <p>Une grande part de mon travail informatique sert le scoutisme : la boutique en ligne de la fédération et deux outils pour préparer les camps. J'y ajoute mes projets d'électronique programmée, autour de cartes ESP32. Je n'y mets rien de confidentiel : ni accès, ni secret, ni donnée interne.</p>
       <p><span class="todo">À compléter : mon rôle exact, depuis quand, avec qui.</span></p>
     </div>
     <div class="wrap"><aside class="cartouche" aria-label="Repères de la page">
@@ -44,133 +44,7 @@
       <div class="cell wide"><span class="cell-label">Liens</span><ul class="cell-links"><li><a href="scoutisme.html">Scoutisme</a> (la fédération)</li><li><a href="projet-tente.html">Froissartage</a></li><li><a href="competences.html?d=informatique#matrice">Matrice filtrée</a></li></ul></div>
     </aside></div>
 
-    <section id="boutique" style="padding-top:1rem">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">01 · Conception</span><h2>Comment la boutique est construite</h2><p>Une application web sur Google Apps Script : un classeur Google Sheets joue le rôle de base de données, Drive stocke les documents (bordereaux, catalogues, images), HelloAsso encaisse les paiements par carte et Mondial Relay propose la livraison en point relais.</p></div>
-        <p class="links ctx"><span>Compétences <a class="chip" href="competences.html?c=C1#matrice">C1</a> <a class="chip" href="competences.html?c=C2#matrice">C2</a></span> <span>Situations <a class="chip situation" href="competences.html?s=BE#matrice">BE</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span> <a href="realisations.html#boutique-gdb-conception">Voir la preuve</a> · <a href="competences.html#row-boutique-gdb-conception">Dans la matrice</a></p>
-        <figure class="diagram"><svg class="arch" viewBox="0 0 920 400" role="img" aria-labelledby="arch-t arch-d">
-          <title id="arch-t">Architecture de la boutique en ligne</title>
-          <desc id="arch-d">Trois interfaces (client, vendeur, administrateur) accèdent à une application web Google Apps Script, qui s'appuie sur Google Sheets, Google Drive, HelloAsso, Mondial Relay et un assistant IA.</desc>
-          <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#12324a"/></marker></defs>
-          <g class="lines" marker-end="url(#ah)">
-            <path d="M210 90H330"/><path d="M210 180H330"/><path d="M210 270H330"/>
-            <path d="M570 160H690" /><path d="M570 190H690"/><path d="M570 220H690"/><path d="M570 120H690"/><path d="M570 250H690"/>
-          </g>
-          <g class="box"><rect x="20" y="60" width="190" height="60" rx="6"/><rect x="20" y="150" width="190" height="60" rx="6"/><rect x="20" y="240" width="190" height="60" rx="6"/></g>
-          <g class="lbl"><text x="115" y="96" text-anchor="middle">Client</text><text x="115" y="186" text-anchor="middle">Vendeur</text><text x="115" y="276" text-anchor="middle">Administrateur</text></g>
-          <rect class="core" x="330" y="80" width="240" height="220" rx="8"/>
-          <g class="lbl light"><text x="450" y="170" text-anchor="middle">Application web</text><text x="450" y="195" text-anchor="middle">Google Apps Script</text><text class="sub" x="450" y="230" text-anchor="middle">51 fichiers servis</text></g>
-          <g class="box"><rect x="690" y="92" width="210" height="56" rx="6"/><rect x="690" y="152" width="210" height="56" rx="6"/><rect x="690" y="212" width="210" height="56" rx="6"/><rect x="690" y="272" width="210" height="56" rx="6"/><rect x="690" y="332" width="210" height="56" rx="6"/></g>
-          <g class="lbl small"><text x="795" y="116" text-anchor="middle">Google Sheets</text><text class="sub" x="795" y="136" text-anchor="middle">base de données</text>
-            <text x="795" y="176" text-anchor="middle">Google Drive</text><text class="sub" x="795" y="196" text-anchor="middle">documents et images</text>
-            <text x="795" y="236" text-anchor="middle">HelloAsso</text><text class="sub" x="795" y="256" text-anchor="middle">paiement par carte</text>
-            <text x="795" y="296" text-anchor="middle">Mondial Relay</text><text class="sub" x="795" y="316" text-anchor="middle">livraison en point relais</text>
-            <text x="795" y="356" text-anchor="middle">ChatGDB</text><text class="sub" x="795" y="376" text-anchor="middle">assistant IA intégré</text></g>
-        </svg><figcaption>Architecture simplifiée de la boutique (schéma réalisé à partir du guide de maintenance).</figcaption></figure>
-        <p class="prose" style="margin-top:2rem">En chiffres : trois interfaces, 51 fichiers, deux services externes (paiement et livraison) et 543 versions publiées à ce jour.</p>
-      </div>
-    </section>
-
-    <section class="band" id="utilisateurs">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">02 · Besoin</span><h2>Trois profils, trois interfaces</h2><p>Chacun a ses écrans et ses droits. Les fonctions sensibles sont protégées côté serveur, et on peut se connecter avec un compte Google.</p></div>
-        <ul class="plain-links">
-          <li><strong>Client</strong> : parcourir le catalogue, commander, choisir le paiement et la livraison, suivre sa commande.</li>
-          <li><strong>Vendeur</strong> : traiter les commandes, préparer les colis, gérer les ruptures, régler paiement et livraison.</li>
-          <li><strong>Administrateur</strong> : paramétrer la boutique, gérer les accès et les réglages, suivre les statistiques.</li>
-        </ul>
-        <figure class="shot">
-          <img src="assets/img/tool-boutique-1600.webp" srcset="assets/img/tool-boutique-800.webp 800w, assets/img/tool-boutique-1600.webp 1600w" sizes="(min-width: 820px) 60vw, 100vw" width="1600" height="770" alt="Page d'accueil de la boutique officielle : barre de recherche, filtres par unité et par groupe, catégories (chant, équipement, insignes, livres, progression) et premiers articles avec leur prix." loading="lazy">
-          <figcaption>L'interface client : recherche, filtres par unité et par groupe, catégories et fiches d'articles.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/img/tool-boutique-vendeur-1600.webp" srcset="assets/img/tool-boutique-vendeur-800.webp 800w, assets/img/tool-boutique-vendeur-1600.webp 1600w" sizes="(min-width: 820px) 60vw, 100vw" width="1600" height="766" alt="Interface vendeur : onglets Accueil et statistiques, articles et stocks, filtres, approvisionnement, commandes, comptes et paramètres ; tableau de bord avec indicateurs, répartition des ventes et articles les plus commandés." loading="lazy">
-          <figcaption>L'interface vendeur : tableau de bord, stocks, commandes et approvisionnement.</figcaption>
-        </figure>
-        <figure class="shot">
-          <img src="assets/img/tool-boutique-admin-1600.webp" srcset="assets/img/tool-boutique-admin-800.webp 800w, assets/img/tool-boutique-admin-1600.webp 1600w" sizes="(min-width: 820px) 60vw, 100vw" width="1600" height="755" alt="Centre de pilotage de l'administration : onglets vue d'ensemble, commandes, activité, import, surveillance, Drive, connexions, liens, voir comme et paramètres ; graphiques de connexions du vendeur par heure et par jour." loading="lazy">
-          <figcaption>Le centre de pilotage de l'administrateur : suivi de l'activité et de l'état de la boutique.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="cycle">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">03 · Exploitation</span><h2>Comment on modifie la boutique sans la casser</h2><p>La maintenance suit une procédure écrite, pour que quelqu'un d'autre puisse reprendre le projet.</p></div>
-        <p class="links ctx"><span>Compétences <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip" href="competences.html?c=C4#matrice">C4</a></span> <span>Situations <a class="chip situation" href="competences.html?s=BM#matrice">BM</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span> <a href="realisations.html#boutique-gdb-maintenance">Voir la preuve</a> · <a href="competences.html#row-boutique-gdb-maintenance">Dans la matrice</a></p>
-        <ol class="steps-list">
-          <li><strong>Modifier</strong> le code sur une branche de travail.</li>
-          <li><strong>Vérifier</strong> la syntaxe et la cohérence (carte des fichiers, registre des fonctions).</li>
-          <li><strong>Tester</strong> : tests automatisés côté serveur.</li>
-          <li><strong>Prévisualiser</strong> en local, sans déployer.</li>
-          <li><strong>Déployer</strong> sur l'environnement de développement, sans créer de version.</li>
-          <li><strong>Publier</strong> une version, avec une description, pour mettre la production à jour.</li>
-        </ol>
-        <p>La boutique en est à sa 543e version. Avec autant de versions, on ne publie pas à chaque petite retouche : les modifications d'un même lot partent ensemble, sauf correctif urgent.</p>
-      </div>
-    </section>
-
-    <section class="band" id="lien-gmp">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">04 · Lien avec le GMP</span><h2>Le lien avec le GMP</h2><p>Un outil numérique a un cycle de vie comme un produit mécanique, et on y retrouve chacune des quatre compétences du BUT.</p></div>
-        <div class="table-scroll"><table>
-          <thead><tr><th scope="col">Compétence</th><th scope="col">Dans la boutique</th></tr></thead>
-          <tbody>
-            <tr><th scope="row"><a class="chip" href="competences.html?c=C1#matrice">C1</a> Spécifier</th><td>Identifier trois profils d'utilisateurs et leurs besoins (commander, traiter, administrer).</td></tr>
-            <tr><th scope="row"><a class="chip" href="competences.html?c=C2#matrice">C2</a> Développer</th><td>Choisir une architecture et des services adaptés aux moyens d'une association (base de données tableur, paiement, livraison).</td></tr>
-            <tr><th scope="row"><a class="chip" href="competences.html?c=C3#matrice">C3</a> Réaliser</th><td>Développer les écrans et les fonctions, tester, mettre en production par versions.</td></tr>
-            <tr><th scope="row"><a class="chip" href="competences.html?c=C4#matrice">C4</a> Exploiter</th><td>Documenter, maintenir, suivre les versions et les retours des utilisateurs.</td></tr>
-          </tbody></table></div>
-        <p class="links" style="margin-top:1rem"><a href="competences.html?d=informatique#matrice">Matrice filtrée sur le service informatique →</a> · <a href="scoutisme.html">Retour au scoutisme</a> · <a href="projet-tente.html">Voir aussi le froissartage</a></p>
-      </div>
-    </section>
-
-    <section id="outils">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">05 · Autres outils</span><h2>Deux outils pour préparer les camps</h2><p>Le service informatique ne se limite pas à la boutique. Deux outils publics servent directement à l'activité des patrouilles : l'un pour les itinéraires, l'autre pour le mobilier de camp.</p></div>
-
-        <article class="tool" id="igr-scoutmap">
-          <a class="tool-shot" href="assets/img/tool-scoutmap-1600.webp"><img src="assets/img/tool-scoutmap-800.webp" srcset="assets/img/tool-scoutmap-800.webp 800w, assets/img/tool-scoutmap-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 100vw" width="800" height="380" alt="ScoutMap : itinéraire à pied tracé sur une carte IGN au 1:20 000, avec le panneau des points de passage." loading="lazy"></a>
-          <div class="tool-text">
-            <img class="tool-logo" src="assets/img/logo-igr-scoutmap.webp" width="305" height="96" alt="IGR ScoutMap : itinéraires, grands jeux et raids" loading="lazy">
-            <p>Un outil en ligne pour préparer un itinéraire, un grand jeu ou un raid. On pose le départ et les étapes sur une carte IGN au 1:20 000, en aller simple ou en boucle, et l'outil propose le parcours le plus rapide. Un mode sans carte existe pour les épreuves à la boussole. Le tout s'imprime ou s'enregistre en PDF.</p>
-            <p><span class="todo">À compléter : ma part dans le développement.</span></p>
-            <p class="links"><a href="https://fsggb.github.io/ScoutMap/">Ouvrir ScoutMap</a> · <a href="competences.html#row-igr-scoutmap">Dans la matrice</a></p>
-          </div>
-        </article>
-
-        <article class="tool tool-rev" id="soleadworks">
-          <a class="tool-shot" href="assets/img/tool-soleadworks-1600.webp"><img src="assets/img/tool-soleadworks-800.webp" srcset="assets/img/tool-soleadworks-800.webp 800w, assets/img/tool-soleadworks-1600.webp 1600w" sizes="(min-width: 900px) 58vw, 100vw" width="800" height="380" alt="SoLeadWorks : accueil avec le modèle 3D d'un établi de camp." loading="lazy"></a>
-          <div class="tool-text">
-            <img class="tool-logo" src="assets/img/logo-soleadworks.webp" width="305" height="79" alt="SoLeadWorks" loading="lazy">
-            <p>Un outil pour concevoir du mobilier de camp, établis, bancs, tables ou étagères. On dessine les traverses, on les assemble en tenons et mi-bois, puis on sort le plan coté et la liste du bois à couper. C'est la même démarche que pour la tente, mise à la portée de toutes les patrouilles.</p>
-            <p><span class="todo">À compléter : ma part dans le développement.</span></p>
-            <p class="links"><a href="https://fsggb.github.io/SoLeadWorks/">Ouvrir SoLeadWorks</a> · <a href="projet-tente.html">La tente</a> · <a href="competences.html#row-soleadworks">Dans la matrice</a></p>
-          </div>
-        </article>
-
-        
-        
-      </div>
-    </section>
-    <section id="embarque" class="prose-band">
-      <div class="wrap prose">
-        <h2>Cartes ESP32 et électronique programmée</h2>
-        <p>Je programme aussi des cartes ESP32. Le plus abouti remplace la commande d'un volet roulant Somfy par une carte ESP32-S3, un récepteur radio et des relais, en gardant les télécommandes d'origine. En cours de BUT, j'ai aussi câblé un émetteur 433 MHz et monté une caméra sur une carte ESP32-S3.</p>
-        <ul class="plain-links">
-          <li><a href="volet-roulant-esp32.html">Volet roulant : une carte ESP32 à la place de la commande Somfy</a></li>
-          <li><a href="but-electronique-embarquee.html">Électronique embarquée : émetteur 433 MHz et caméra ESP32-S3</a></li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="preuves">
-      <div class="wrap">
-        <div class="section-head"><span class="kicker">Preuves associées</span><h2>Réalisations du service informatique</h2></div>
-        <div data-proofs-domain="informatique"></div>
-      </div>
-    </section>
-</main>
+    <section class="group" id="boutique-hub"><div class="wrap"><div class="group-head"><h2>La boutique en ligne</h2><p>Mon projet le plus abouti pour le service informatique de la fédération.</p></div><article class="feature" id="boutique-fiche"><a class="feature-shot" href="boutique-gdb.html"><img src="assets/img/tool-boutique-800.webp" srcset="assets/img/tool-boutique-800.webp 800w, assets/img/tool-boutique-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw" alt="Boutique en ligne, interface client : catalogue et panier." loading="lazy"></a><div class="feature-text"><h3><a href="boutique-gdb.html">Une boutique en ligne pour la fédération</a></h3><p>Une application web sur Google Apps Script : un classeur Google Sheets sert de base de données, Drive range les documents, HelloAsso encaisse les paiements et Mondial Relay propose la livraison en point relais.</p><ul class="plain-links"><li><a href="boutique-gdb.html#boutique">Comment elle est construite</a></li><li><a href="boutique-gdb.html#utilisateurs">Trois profils, trois interfaces</a></li><li><a href="boutique-gdb.html#cycle">Comment on la modifie sans la casser</a></li><li><a href="boutique-gdb.html#lien-gmp">Le lien avec les quatre compétences du GMP</a></li></ul><p class="links"><span><a class="chip" href="competences.html?c=C1#matrice">C1</a> <a class="chip" href="competences.html?c=C2#matrice">C2</a> <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip" href="competences.html?c=C4#matrice">C4</a> <a class="chip situation" href="competences.html?s=BE#matrice">BE</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span></p><a class="card-link" href="boutique-gdb.html">Lire la présentation</a></div></article></div></section><section class="group" id="outils"><div class="wrap"><div class="group-head"><h2>Des outils pour préparer les camps</h2><p>Deux outils publics qui servent à l'activité des patrouilles : l'un pour les itinéraires, l'autre pour le mobilier de camp.</p></div><div class="cards cards-photo"><article class="card" id="igr-scoutmap"><a href="https://fsggb.github.io/ScoutMap/" class="thumb-link"><img src="assets/img/tool-scoutmap-800.webp" alt="ScoutMap : itinéraire à pied tracé sur une carte IGN au 1:20 000." loading="lazy"></a><span class="tag">Outil en ligne</span><h3><a href="https://fsggb.github.io/ScoutMap/">IGR ScoutMap</a></h3><p>Préparer un itinéraire, un grand jeu ou un raid : on pose les étapes sur une carte IGN au 1:20 000 et l'outil propose le parcours le plus rapide. Un mode sans carte existe pour la boussole. <span class="todo">À compléter : ma part dans le développement.</span></p><p class="links"><span><a class="chip" href="competences.html?c=C2#matrice">C2</a> <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span></p><a class="card-link" href="https://fsggb.github.io/ScoutMap/">Ouvrir ScoutMap</a></article><article class="card" id="soleadworks"><a href="https://fsggb.github.io/SoLeadWorks/" class="thumb-link"><img src="assets/img/tool-soleadworks-800.webp" alt="SoLeadWorks : accueil avec le modèle 3D d'un établi de camp." loading="lazy"></a><span class="tag">Outil en ligne</span><h3><a href="https://fsggb.github.io/SoLeadWorks/">SoLeadWorks</a></h3><p>Concevoir du mobilier de camp, établis, bancs, tables ou étagères : on assemble les traverses en tenons et mi-bois, puis on sort le plan coté et la liste du bois à couper. <span class="todo">À compléter : ma part dans le développement.</span></p><p class="links"><span><a class="chip" href="competences.html?c=C2#matrice">C2</a> <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip situation" href="competences.html?s=OPI#matrice">OPI</a></span></p><a class="card-link" href="https://fsggb.github.io/SoLeadWorks/">Ouvrir SoLeadWorks</a></article></div></div></section><section class="group" id="embarque"><div class="wrap"><div class="group-head"><h2>Cartes ESP32 et électronique programmée</h2><p>Des projets personnels et de formation où je câble, je programme et je teste.</p></div><div class="cards cards-photo"><article class="card"><a href="volet-roulant-esp32.html" class="thumb-link"><img src="assets/img/volet-caisson-800.webp" alt="Volet roulant dans son caisson, avant la réparation." loading="lazy"></a><span class="tag">2026</span><h3><a href="volet-roulant-esp32.html">Volet roulant piloté par une carte ESP32</a></h3><p>Remplacer la commande Somfy d'origine par une carte ESP32-S3, un récepteur radio et des relais, en gardant les télécommandes.</p><p class="links"><span><a class="chip" href="competences.html?c=C1#matrice">C1</a> <a class="chip" href="competences.html?c=C2#matrice">C2</a> <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip" href="competences.html?c=C4#matrice">C4</a> <a class="chip situation" href="competences.html?s=BE#matrice">BE</a></span></p><a class="card-link" href="volet-roulant-esp32.html">Lire la fiche</a></article><article class="card"><a href="camera-esp32-s3.html" class="thumb-link"><img src="assets/img/camera-interieur-800.webp" alt="Boîtier ouvert d'une caméra motorisée." loading="lazy"></a><span class="tag">2026</span><h3><a href="camera-esp32-s3.html">Caméra motorisée avec une carte ESP32-S3</a></h3><p>Une carte ESP32-S3 et une mini-caméra OV3660 logées dans un boîtier de caméra orientable.</p><p class="links"><span><a class="chip" href="competences.html?c=C2#matrice">C2</a> <a class="chip" href="competences.html?c=C3#matrice">C3</a> <a class="chip situation" href="competences.html?s=BE#matrice">BE</a></span></p><a class="card-link" href="camera-esp32-s3.html">Lire la fiche</a></article><article class="card"><a href="but-electronique-embarquee.html" class="thumb-link"><img src="assets/img/but-boitier-433-800.webp" alt="Boîtier de l'émetteur radio 433 MHz." loading="lazy"></a><span class="tag">BUT</span><h3><a href="but-electronique-embarquee.html">Émetteur 433 MHz et caméra ESP32-S3</a></h3><p>Un travail de BUT : câbler un émetteur radio et monter une caméra sur une carte ESP32-S3.</p><p class="links"><span><a class="chip" href="competences.html?c=C2#matrice">C2</a> <a class="chip situation" href="competences.html?s=BE#matrice">BE</a></span></p><a class="card-link" href="but-electronique-embarquee.html">Lire la fiche</a></article></div></div></section><section class="group group-end"><div class="wrap"><p class="group-more"><a href="realisations.html?d=informatique">Toutes les réalisations informatiques</a> · <a href="competences.html?d=informatique#matrice">dans la matrice</a></p></div></section></main>
   <footer class="site-footer">
     <div class="wrap">
       <div class="foot-top">
@@ -192,6 +66,6 @@
       </div>
     </div>
   </footer>
-    <script type="module" src="assets/js/domain-proofs.js"></script>
+    
 </body>
 </html>

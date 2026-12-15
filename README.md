@@ -36,3 +36,5 @@ GitHub Pages sert la branche `main` ; `CNAME` conserve le domaine personnalisé.
 - Une page par preuve du BUT / projets personnels : `but-*.html`, générées depuis `data/preuves.json` par `python3 tools/build_proof_pages.py`.
 - Domaines : scoutisme (dont froissartage), informatique, BUT GMP, projets personnels (`?d=perso`).
 - Ne jamais publier : noms de tiers, lien Apps Script, PDF non nettoyés (`tools/strip_pdf_metadata.py`).
+
+- `boutique-gdb.html` : présentation détaillée de la boutique en ligne (page d'entrée : `service-informatique.html`).
