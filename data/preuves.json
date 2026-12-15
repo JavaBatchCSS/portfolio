@@ -1043,10 +1043,10 @@
       "La mission m'a été demandée par le directeur de l'établissement, par l'intermédiaire d'un de ses adjoints. C'était possible parce que l'établissement est petit : 340 élèves, tout le monde se connaît, et les professeurs connaissent presque tous les élèves.",
       "J'ai travaillé avec cet adjoint, qui s'occupait de tous les aspects pratiques, même si ce n'était pas sa fonction officielle. Je lui rendais une version, il me disait ce qu'il fallait mettre à jour ou modifier, et je repartais sur une nouvelle version, jusqu'à en avoir une satisfaisante sous tous les points de vue.",
       "Il n'y aura pas d'architecte : la chapelle sera reconstruite directement sur ces modèles, qui sont donc le document de travail du chantier. Il n'a pas encore commencé, mais il est inscrit au budget et doit se faire dans le courant de l'année.",
-      "La version 1 est l'état actuel. Les versions 2 et 3 sont les projets qui en partent. Les modèles sont faits sous FreeCAD, et on peut tourner dans chacun d'eux ci-dessous."
+      "La version 1 est l'état actuel. Contrairement à mes autres projets, je me basais ici sur quelque chose de réel : il fallait donc relever les vraies dimensions et reproduire les formes complexes de la voûte, sans les approximer. Les versions 2 et 3 sont les projets qui en partent. Les modèles sont faits sous FreeCAD, et on peut tourner dans chacun d'eux ci-dessous."
     ],
     "role": "J'ai dessiné les trois versions du modèle, en suivant les retours de l'adjoint du directeur à chaque étape.",
-    "reflection": "À compléter : ce que ce travail m'a appris, et comment le chantier suivra les modèles.",
+    "reflection": "Modéliser un existant demande plus de rigueur que de dessiner une idée : une cote fausse se retrouverait sur le chantier. À compléter : comment j'ai relevé les dimensions de la voûte, et ce que le chantier suivra des modèles.",
     "competencies": [
       "C1",
       "C2"
