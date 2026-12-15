@@ -2,6 +2,24 @@ import { $, $$ } from "./lib.js";
 
 // Points de vue repris des exports FreeCAD (unités : mm). Un modèle = un fichier X3D + son centre + ses vues.
 const MODELS = {
+  "2021": {
+    label: "Plateforme de 7 lits (2021)", file: "assets/3d/tente-2021.x3d", center: "-4035 1188.5 -711.328",
+    views: {
+      iso:   { label: "Isométrique", position: "2036.8 -4883.3 5360.47", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face",        position: "-4035 -9328.17 -711.328", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite",      position: "6481.67 1188.5 -711.328", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top:   { label: "Dessus",      position: "-4035 1188.5 9805.34", orientation: "0 0 1 0" },
+    },
+  },
+  "2022": {
+    label: "Tente en U (2022)", file: "assets/3d/tente-2022.x3d", center: "-1405 2250 537.245",
+    views: {
+      iso:   { label: "Isométrique", position: "2712.47 -1867.47 4654.71", orientation: "0.742906 0.307722 0.594473 1.21712" },
+      front: { label: "Face",        position: "-1405 -4881.67 537.245", orientation: "1 0 0 1.5708" },
+      right: { label: "Droite",      position: "5726.67 2250 537.245", orientation: "0.57735 0.57735 0.57735 2.0944" },
+      top:   { label: "Dessus",      position: "-1405 2250 7668.91", orientation: "0 0 1 0" },
+    },
+  },
   "2023": {
     label: "Tente en arc du Cerf (2023)", file: "assets/3d/tente-2023.x3d", center: "-1577.5 -2079 1000",
     views: {
