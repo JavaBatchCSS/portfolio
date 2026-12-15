@@ -796,8 +796,8 @@
     "domain": "perso",
     "context": "Projet personnel · Conception et réalisation d'un véhicule modifié",
     "title": "Une trottinette modifiée : siège en bois, clignotants et toit",
-    "summary": "Du primaire à la 5e, j'ai conçu et réalisé une trottinette modifiée pour recevoir un siège en bois. Elle a aussi eu des clignotants, et même un toit pendant un temps.",
-    "role": "À compléter : comment je l'ai conçue (croquis ? mesures ?), avec quels outils et quels matériaux, et avec ou sans aide. Aussi : quelles modifications sont venues en premier, et laquelle a été la plus difficile.",
+    "summary": "Du primaire à la 5e, j'ai transformé une trottinette en fer : j'y ai ajouté un siège en bois avec de la mousse, et un carter souple pour la contenir. Elle a aussi eu des clignotants, et même un toit pendant un temps.",
+    "role": "Je suis parti d'une trottinette en fer. J'y ai fixé un siège en bois, garni de mousse, et j'ai fabriqué un carter souple pour que la mousse reste en place. J'ai ensuite ajouté des clignotants, et pendant un temps un toit. À compléter : où j'ai trouvé la trottinette (déchetterie ?), comment j'ai conçu et fixé chaque ajout, avec quels outils, et si j'ai eu de l'aide. Photo à ajouter.",
     "reflection": "À compléter : ce que j'en retiens, et ce que je ferais autrement aujourd'hui.",
     "competencies": [
       "C2",
@@ -811,5 +811,32 @@
     "docs": [],
     "theme": "concevoir",
     "link": "trottinette-modifiee.html"
+  },
+  {
+    "id": "taille-tenons",
+    "year": 2023,
+    "period": "2023",
+    "ue": "Scoutisme",
+    "domain": "froissartage",
+    "context": "Projet personnel pour les camps · Machine à tailler les tenons",
+    "title": "Un taille-tenons manuel, comme un gros taille-crayon",
+    "summary": "En 2023, j'ai conçu et fabriqué une machine pour tailler les tenons sans hachette ni ciseau à bois. Elle fonctionnait comme un gros taille-crayon. Elle n'a pas marché, mais j'ai compris pourquoi.",
+    "role": "J'ai dessiné les plans et fabriqué le modèle réel. À compléter : les dimensions, la forme de la lame, la façon de la tourner, et avec ou sans aide.",
+    "reflection": "Le modèle n'a pas fonctionné, pour trois raisons. La lame coupait mal, et ses angles n'avaient pas été réglés assez précisément. Les efforts en jeu étaient sans commune mesure avec ceux d'un taille-crayon, qu'on tient et qu'on serre d'une main : ici, il aurait fallu que quelqu'un maintienne le bois pendant qu'on tournait la machine. Et c'est peu pratique sur des perches de 4 mètres ou plus. Même si elle avait marché, je me demande aujourd'hui si elle aurait fait gagner du temps. C'est un échec instructif : un dimensionnement mal estimé, et une solution qui n'était pas adaptée au besoin.",
+    "competencies": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "situations": [
+      "BE",
+      "BM"
+    ],
+    "images": [],
+    "alt": {},
+    "docs": [],
+    "theme": "concevoir",
+    "link": "projet-tente.html"
   }
 ]

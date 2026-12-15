@@ -57,6 +57,13 @@ try {
   try {
     const site = await loadJSON("site");
     $$("[data-site-github]").forEach((el) => { if (site.github) { el.href = site.github; el.rel = "me"; } });
+    $$("[data-site-whatsapp]").forEach((el) => {
+      const digits = String(site.whatsapp || "").replace(/\D/g, "");
+      if (!digits) return;
+      el.href = `https://wa.me/${digits}`; el.rel = "noopener"; el.textContent = site.whatsapp; el.hidden = false;
+      if (!el.closest("[data-whatsapp-row]")) el.textContent = `WhatsApp : ${site.whatsapp}`;
+      el.closest("[data-whatsapp-row]")?.removeAttribute("hidden");
+    });
     $$("[data-site-cv]").forEach((el) => {
       if (site.cv) el.innerHTML = `<a class="btn" href="${esc(site.cv)}" download>Télécharger mon CV (PDF)</a>`;
       else el.innerHTML = '<span class="btn btn-off" aria-disabled="true">CV en PDF : bientôt disponible</span>';
