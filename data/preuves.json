@@ -764,8 +764,22 @@
     "situations": [
       "BE"
     ],
-    "images": [],
-    "alt": {},
+    "images": [
+      "volet-caisson",
+      "volet-depose",
+      "volet-moteur",
+      "volet-test-1",
+      "volet-test-2",
+      "volet-cartes"
+    ],
+    "alt": {
+      "volet-caisson": "Le volet roulant dans son caisson, au-dessus de la fenêtre, avant la réparation.",
+      "volet-depose": "Le volet déposé et enroulé, avec le moteur Somfy et son câble d'alimentation.",
+      "volet-moteur": "Le moteur Somfy dans son tube, avec la télécommande d'origine, un multimètre et du matériel de test.",
+      "volet-test-1": "Montage de test : moteur démonté, carte ESP32 avec antenne, module de relais et télécommande d'origine.",
+      "volet-test-2": "Autre vue du montage de test, avec les cartes protégées par du film plastique.",
+      "volet-cartes": "La carte ESP32 sur plaque d'essai avec son antenne radio 433 MHz et son module de deux relais."
+    },
     "docs": [],
     "link": "volet-roulant-esp32.html",
     "theme": "numerique"
