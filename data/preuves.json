@@ -475,17 +475,23 @@
     ],
     "images": [
       "but-fonderie-moule",
-      "but-fonderie-piece"
+      "but-fonderie-piece",
+      "fonderie-grappe-porte-cles"
     ],
     "alt": {
       "but-fonderie-moule": "Châssis de moulage ouvert : empreinte dans le sable et pièces de noyautage.",
-      "but-fonderie-piece": "Pièce coulée en alliage léger : médaillon à croix occitane et queue percée."
+      "but-fonderie-piece": "Pièce coulée en alliage léger : médaillon à croix occitane et queue percée.",
+      "fonderie-grappe-porte-cles": "Modèle imprimé en 3D utilisé en TP de fonderie pour couler des porte-clés : cinq disques autour d'un centre, avec un hélicoptère, un écusson, un trait, « GMP » et une chope."
     },
     "docs": [],
     "link": "but-fonderie.html",
     "reflection": "La difficulté de la fonderie, c'est la précision : un moulage au sable n'a pas la précision d'un moulage en coquille sous pression. C'est le défaut du procédé, mais c'était déjà extrêmement intéressant d'avoir une fonderie à l'IUT : je crois qu'il n'y a que deux écoles en France qui en ont une, une vraie chance.",
     "domain": "but",
-    "theme": "fabriquer"
+    "theme": "fabriquer",
+    "summary_long": [
+      "La pièce coulée est un porte-clés. Pour la mouler, on utilise des modèles imprimés en 3D et montés en grappe, comme sur la dernière photo : la grappe s'enfonce dans le sable pour faire l'empreinte. Le modèle photographié n'est pas forcément le mien."
+    ],
+    "extra_html": "<p>Je reprends cette méthode pour un projet personnel : <a href=\"monnaie-grand-jeu.html\">une monnaie pour le grand jeu</a>, coulée en moule de sable.</p>"
   },
   {
     "id": "but-moteur-demontage",
@@ -1227,9 +1233,10 @@
       "J'ai comparé deux solutions. Les pièces du commerce sont frappées : on pourrait donc faire une matrice et frapper des pièces dans un métal assez mou (plomb, étain, laiton), peut-être à partir de jetons vierges prêts à frapper, qu'on trouve à bas prix. L'autre idée est de les couler chez moi, dans un moule de sable très précis, en étain ou en plomb. Le plomb est le plus facile à récupérer, dans de vieilles batteries de voiture, mais il demande de nombreuses précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques. Le zinc demande une température trop élevée pour être intéressant. Le métal n'est pas encore choisi. L'objectif est de produire entre 50 et 100 pièces.",
       "J'ai retenu la méthode vue en fonderie à l'IUT : imprimer le modèle en 3D sur une grappe, l'enfoncer dans le sable pour faire l'empreinte, puis couler. Le modèle 3D de la grappe a été généré par Claude, une IA connectée à mon ordinateur, qui a piloté SolidWorks. Je suis parti d'une image générée par une autre IA, Gemini, que Claude a analysée pour repérer les textes et voir comment les réaliser.",
       "C'était un choix : je ne voulais pas perdre de temps à dessiner une forme complexe, car cette fois je voulais travailler la fonderie, pas la CAO. J'aurais sans doute pu le faire moi-même, mais je me serais peut-être découragé avant. Il aurait été plus satisfaisant de tout faire de A à Z ; un aspect après l'autre.",
+      "Ces pièces ressemblent beaucoup aux porte-clés du TP de fonderie : les compétences demandées sont à peu près les mêmes. La différence est que les pièces sont moins larges et beaucoup plus fines : 3 mm d'épaisseur seulement. La version actuelle est déjà simplifiée, il y en a eu de plus complexes auparavant.",
       "Je remercie l'IUT et le professeur de fonderie de m'avoir laissé utiliser l'imprimante 3D pour ce premier modèle. Si je fais toutes les pièces en 3D, je ne le ferai pas forcément à l'IUT, car cela consomme de la matière : je passerai plutôt par un Fab Lab ouvert aux étudiants."
     ],
-    "role": "J'ai eu l'idée, défini le besoin, comparé les solutions et choisi la méthode. Le dessin 3D a été fait par l'IA, sous ma direction, pour que je consacre mon temps à la fonderie. À compléter : captures d'écran de la session de modélisation.",
+    "role": "J'ai eu l'idée, défini le besoin, comparé les solutions et choisi la méthode. Le dessin 3D a été fait par l'IA, sous ma direction, pour que je consacre mon temps à la fonderie. À compléter : captures de la session de modélisation avec SolidWorks.",
     "reflection": "Premier retour, avant d'avoir coulé quoi que ce soit : ce qui rend très bien sur un dessin 3D rend beaucoup moins bien une fois imprimé. Les textes, très petits, sont à moitié effacés et on comprend mal ce qu'ils disent. On peut donc s'attendre à ce qu'ils soient presque illisibles après la coulée. Il faut tester en fonderie pour voir ce que ça donne. À compléter : le résultat de la coulée.",
     "competencies": [
       "C1",
@@ -1241,16 +1248,24 @@
       "BM"
     ],
     "images": [
-      "monnaie-grappe"
+      "monnaie-grappe",
+      "monnaie-modele-ia",
+      "monnaie-5sols",
+      "monnaie-tranchage",
+      "fonderie-grappe-porte-cles"
     ],
     "alt": {
-      "monnaie-grappe": "Grappe imprimée en 3D, en plastique bleu : sept disques reliés à un centre par des tiges, chacun portant en relief un décor de pièce (« 5 sols », « Armée catholique », « Pour Dieu et le roi »)."
+      "monnaie-grappe": "Grappe imprimée en 3D, en plastique bleu : sept disques reliés à un centre par des tiges, chacun portant en relief un décor de pièce (« 5 sols », « Armée catholique », « Pour Dieu et le roi »).",
+      "monnaie-modele-ia": "Image de départ, générée par une IA : une grappe de sept pièces autour d'un centre, avec « 5 sols », « Pour Dieu et le roi » et « Armée catholique et royale ».",
+      "monnaie-5sols": "Détail d'une pièce « 5 sols » : fleur de lys, chiffre 5 et couronne de feuilles de laurier.",
+      "monnaie-tranchage": "Aperçu de la découpe en couches dans le logiciel d'impression 3D : les textes et les motifs en relief de la grappe, vus de très près.",
+      "fonderie-grappe-porte-cles": "Modèle imprimé en 3D utilisé en TP de fonderie pour couler des porte-clés : cinq disques autour d'un centre, avec un hélicoptère, un écusson, un trait, « GMP » et une chope."
     },
     "docs": [],
     "theme": "fabriquer",
     "link": "monnaie-grand-jeu.html",
     "page": true,
     "hub": "scout",
-    "extra_html": "<p>Voir aussi la fiche du TP de <a href=\"but-fonderie.html\">fonderie</a>, dont ce projet reprend la méthode.</p>"
+    "extra_html": "<p>Le modèle de la dernière image est celui qui a servi au TP de <a href=\"but-fonderie.html\">fonderie</a> pour couler les porte-clés (il n'est pas forcément de moi) : ce projet en reprend la méthode.</p>"
   }
 ]
