@@ -774,7 +774,7 @@
     "title": "Réparation d'une centrale vapeur Bosch Sensixx",
     "summary": "Ma centrale vapeur Bosch Sensixx B22L ne marchait plus. Je l'ai ouverte et j'ai trouvé la panne : la valve qui redirige l'eau entre la cuve et le trop-plein vers la réserve, placée après la pompe, était défaillante. Il y avait aussi de la boue dans un filtre.",
     "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. J'ai testé les composants séparément : la pompe démontée, qui fonctionnait, puis les tuyaux, que j'ai vérifiés en soufflant dedans. Puis j'ai testé par groupes de pièces : la pompe seule marchait, mais avec le clapet placé à sa sortie, elle était défaillante. Ce clapet dirige l'eau soit vers la cuve qui chauffe, soit, quand la pression est trop forte, vers la réserve d'eau, au lieu de continuer à pousser de l'eau dans la cuve. Un filtre était aussi encrassé par de la boue. J'ai nettoyé le clapet. L'appareil est depuis plus ou moins réparé : on peut s'en servir, mais le clapet n'envoie parfois pas assez d'eau dans la cuve. Il faut alors amorcer la pompe avec de l'eau, sinon elle pompe pendant une demi-heure sans rien envoyer.",
-    "reflection": "Quand on ouvre un appareil, il faut d'abord comprendre comment fonctionne l'ensemble pour repérer où est le problème, puis tester les composants séparément, puis par groupes de pièces. C'est ainsi que j'ai vu que la pompe seule marchait et que le clapet posait problème. Cette réparation m'a aussi servi de TP un jour où l'IUT était bloqué et où mon TP de l'après-midi a été annulé : je l'ai fait chez moi. Comme la fois où j'avais réparé la machine à coudre.",
+    "reflection": "Quand on ouvre un appareil, il faut d'abord comprendre comment fonctionne l'ensemble pour repérer où est le problème, puis tester les composants séparément, puis par groupes de pièces. C'est ainsi que j'ai vu que la pompe seule marchait et que le clapet posait problème. Cette réparation m'a aussi servi de TP un jour où l'IUT était bloqué et où mon TP de l'après-midi a été annulé : je l'ai fait chez moi.",
     "competencies": [
       "C1",
       "C4"
@@ -1212,5 +1212,45 @@
     "docs": [],
     "theme": "numerique",
     "link": "portfolio-site.html"
+  },
+  {
+    "id": "monnaie-grand-jeu",
+    "year": 2026,
+    "period": "Décembre 2026 (en cours)",
+    "ue": "Scoutisme",
+    "domain": "froissartage",
+    "context": "Projet personnel · Fonderie et scoutisme (en cours)",
+    "title": "Une monnaie pour le grand jeu : couler nos propres pièces",
+    "summary": "Pour compter les gains d'un grand jeu, la troupe utilise des rondelles de bois découpées à la va-vite. Je veux faire de vraies pièces en métal : j'ai comparé le frappage et la coulée en moule de sable, et fait imprimer en 3D la grappe de pièces qui servira de modèle.",
+    "summary_long": [
+      "À la fin d'un grand jeu, le nombre de pièces gagnées compte, avec d'autres critères, pour désigner l'équipe gagnante. Aujourd'hui, ces pièces sont de petites rondelles de bois, découpées à la cisaille à la va-vite. Je me suis dit qu'on pourrait se fabriquer notre propre monnaie, avec de vraies pièces.",
+      "J'ai comparé deux solutions. Les pièces du commerce sont frappées : on pourrait donc faire une matrice et frapper des pièces dans un métal assez mou (plomb, étain, laiton), peut-être à partir de jetons vierges prêts à frapper, qu'on trouve à bas prix. L'autre idée est de les couler chez moi, dans un moule de sable très précis, en étain ou en plomb. Le plomb est le plus facile à récupérer, dans de vieilles batteries de voiture, mais il demande de nombreuses précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques. Le zinc demande une température trop élevée pour être intéressant. Le métal n'est pas encore choisi. L'objectif est de produire entre 50 et 100 pièces.",
+      "J'ai retenu la méthode vue en fonderie à l'IUT : imprimer le modèle en 3D sur une grappe, l'enfoncer dans le sable pour faire l'empreinte, puis couler. Le modèle 3D de la grappe a été généré par Claude, une IA connectée à mon ordinateur, qui a piloté SolidWorks. Je suis parti d'une image générée par une autre IA, Gemini, que Claude a analysée pour repérer les textes et voir comment les réaliser.",
+      "C'était un choix : je ne voulais pas perdre de temps à dessiner une forme complexe, car cette fois je voulais travailler la fonderie, pas la CAO. J'aurais sans doute pu le faire moi-même, mais je me serais peut-être découragé avant. Il aurait été plus satisfaisant de tout faire de A à Z ; un aspect après l'autre.",
+      "Je remercie l'IUT et le professeur de fonderie de m'avoir laissé utiliser l'imprimante 3D pour ce premier modèle. Si je fais toutes les pièces en 3D, je ne le ferai pas forcément à l'IUT, car cela consomme de la matière : je passerai plutôt par un Fab Lab ouvert aux étudiants."
+    ],
+    "role": "J'ai eu l'idée, défini le besoin, comparé les solutions et choisi la méthode. Le dessin 3D a été fait par l'IA, sous ma direction, pour que je consacre mon temps à la fonderie. À compléter : captures d'écran de la session de modélisation.",
+    "reflection": "Premier retour, avant d'avoir coulé quoi que ce soit : ce qui rend très bien sur un dessin 3D rend beaucoup moins bien une fois imprimé. Les textes, très petits, sont à moitié effacés et on comprend mal ce qu'ils disent. On peut donc s'attendre à ce qu'ils soient presque illisibles après la coulée. Il faut tester en fonderie pour voir ce que ça donne. À compléter : le résultat de la coulée.",
+    "competencies": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "situations": [
+      "BE",
+      "BM"
+    ],
+    "images": [
+      "monnaie-grappe"
+    ],
+    "alt": {
+      "monnaie-grappe": "Grappe imprimée en 3D, en plastique bleu : sept disques reliés à un centre par des tiges, chacun portant en relief un décor de pièce (« 5 sols », « Armée catholique », « Pour Dieu et le roi »)."
+    },
+    "docs": [],
+    "theme": "fabriquer",
+    "link": "monnaie-grand-jeu.html",
+    "page": true,
+    "hub": "scout",
+    "extra_html": "<p>Voir aussi la fiche du TP de <a href=\"but-fonderie.html\">fonderie</a>, dont ce projet reprend la méthode.</p>"
   }
 ]
