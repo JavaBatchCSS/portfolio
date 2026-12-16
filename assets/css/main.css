@@ -785,3 +785,6 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 }
 .profile-fig { margin: 1.5rem 0 0; }
 .profile-fig img { width: 100%; height: auto; border-radius: 3px; }
+
+.foot-id a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.foot-id a:hover { color: #fff; }

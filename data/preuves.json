@@ -481,7 +481,7 @@
     "alt": {
       "but-fonderie-moule": "Châssis de moulage ouvert : empreinte dans le sable et pièces de noyautage.",
       "but-fonderie-piece": "Pièce coulée en alliage léger : médaillon à croix occitane et queue percée.",
-      "fonderie-grappe-porte-cles": "Modèle imprimé en 3D utilisé en TP de fonderie pour couler des porte-clés : cinq disques autour d'un centre, avec un hélicoptère, un écusson, un trait, « GMP » et une chope."
+      "fonderie-grappe-porte-cles": "Grappe du TP de fonderie (porte-clés)."
     },
     "docs": [],
     "link": "but-fonderie.html",
@@ -489,7 +489,7 @@
     "domain": "but",
     "theme": "fabriquer",
     "summary_long": [
-      "La pièce coulée est un porte-clés. Pour la mouler, on utilise des modèles imprimés en 3D et montés en grappe, comme sur la dernière photo : la grappe s'enfonce dans le sable pour faire l'empreinte. Le modèle photographié n'est pas forcément le mien."
+      "La pièce coulée est un porte-clés. Pour la mouler, on utilise des modèles imprimés en 3D et montés en grappe : la grappe s'enfonce dans le sable pour faire l'empreinte. Le porte-clés que j'ai fait n'avait pas son modèle dans la grappe photographiée."
     ],
     "extra_html": "<p>Je reprends cette méthode pour un projet personnel : <a href=\"monnaie-grand-jeu.html\">une monnaie pour le grand jeu</a>, coulée en moule de sable.</p>"
   },
@@ -1255,17 +1255,17 @@
       "fonderie-grappe-porte-cles"
     ],
     "alt": {
-      "monnaie-grappe": "Grappe imprimée en 3D, en plastique bleu : sept disques reliés à un centre par des tiges, chacun portant en relief un décor de pièce (« 5 sols », « Armée catholique », « Pour Dieu et le roi »).",
-      "monnaie-modele-ia": "Image de départ, générée par une IA : une grappe de sept pièces autour d'un centre, avec « 5 sols », « Pour Dieu et le roi » et « Armée catholique et royale ».",
-      "monnaie-5sols": "Détail d'une pièce « 5 sols » : fleur de lys, chiffre 5 et couronne de feuilles de laurier.",
-      "monnaie-tranchage": "Aperçu de la découpe en couches dans le logiciel d'impression 3D : les textes et les motifs en relief de la grappe, vus de très près.",
-      "fonderie-grappe-porte-cles": "Modèle imprimé en 3D utilisé en TP de fonderie pour couler des porte-clés : cinq disques autour d'un centre, avec un hélicoptère, un écusson, un trait, « GMP » et une chope."
+      "monnaie-grappe": "Grappe de sept pièces imprimée en 3D.",
+      "monnaie-modele-ia": "L'image de départ, générée par une IA.",
+      "monnaie-5sols": "Détail d'une pièce.",
+      "monnaie-tranchage": "Aperçu de la découpe pour l'impression.",
+      "fonderie-grappe-porte-cles": "Grappe du TP de fonderie (porte-clés)."
     },
     "docs": [],
     "theme": "fabriquer",
     "link": "monnaie-grand-jeu.html",
     "page": true,
     "hub": "scout",
-    "extra_html": "<p>Le modèle de la dernière image est celui qui a servi au TP de <a href=\"but-fonderie.html\">fonderie</a> pour couler les porte-clés (il n'est pas forcément de moi) : ce projet en reprend la méthode.</p>"
+    "extra_html": "<p>Le porte-clés que j'ai fait n'avait pas son modèle dans cette grappe : voir le TP de <a href=\"but-fonderie.html\">fonderie</a>.</p>"
   }
 ]
