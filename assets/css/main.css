@@ -788,3 +788,9 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 
 .foot-id a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .foot-id a:hover { color: #fff; }
+
+.title-fig { margin: 1.25rem 0 0; } .title-fig img { width: 100%; height: auto; border-radius: 3px; }
+@media (min-width: 900px) {
+  .title-split { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 3rem; align-items: end; }
+  .title-split .title-fig { margin: 0; }
+}
