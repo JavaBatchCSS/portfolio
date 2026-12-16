@@ -8,13 +8,13 @@
     "hub": "scout",
     "page": true,
     "context": "Camp scout · Tente de 2021 (modèle 3D refait après coup)",
-    "title": "Tente de 2021 : une plateforme de sept lits",
+    "title": "Tente de 2021",
     "summary": "En 2021, l'installation était une plateforme : six lits côte à côte sur un plateau, et un septième en dessous. Je n'avais pas encore commencé les plans 3D : je l'ai modélisée après coup.",
     "summary_long": [
       "Quand j'ai décidé de commencer à dessiner mes installations en 3D, j'ai d'abord essayé de refaire celles des années passées. C'est pourquoi la tente de 2021 existe en 3D alors qu'elle a été construite avant que je modélise quoi que ce soit.",
       "Ce modèle sert de point de départ : on voit d'où l'on part, avant les tentes de 2022, 2023, 2024, 2025 et 2026."
     ],
-    "role": "J'ai construit cette installation avec la patrouille et je l'ai modélisée plus tard. À compléter : mon rôle exact cette année-là, et des photos du camp.",
+    "role": "J'ai aidé à la réalisation de cette installation en coupant du bois, mais ce n'est pas moi qui l'ai imaginée : je l'ai modélisée plus tard.",
     "reflection": "À compléter : ce que cette installation a bien et mal fait, et ce qu'elle a appris à la patrouille pour les années suivantes.",
     "competencies": [
       "C1",
@@ -43,12 +43,12 @@
     "hub": "scout",
     "page": true,
     "context": "Camp scout · Tente de 2022 (modèle 3D refait après coup)",
-    "title": "Tente de 2022 : la tente en U",
+    "title": "Tente de 2022",
     "summary": "En 2022, la patrouille a construit une tente en U. Comme celle de 2021, je l'ai modélisée en 3D après coup, quand j'ai commencé à dessiner mes installations.",
     "summary_long": [
       "Le modèle montre la forme en U de l'installation. Il fait partie de la série que j'ai refaite en remontant le temps, pour pouvoir comparer toutes les tentes sur le même plan."
     ],
-    "role": "J'ai participé à la construction avec la patrouille. À compléter : mon rôle exact et des photos du camp.",
+    "role": "J'ai aidé à la réalisation de cette tente en coupant du bois, mais ce n'est pas moi qui l'ai imaginée : je l'ai modélisée plus tard.",
     "reflection": "À compléter : les avantages et les défauts de la forme en U, comparés aux autres années.",
     "competencies": [
       "C1",
@@ -304,7 +304,7 @@
     "context": "Camp scout : mobilier",
     "title": "Mobilier de camp",
     "summary": "Une table à plateau en lattes et des lits surélevés, faits de la même façon que la tente : des pièces choisies dans le bois disponible, assemblées par ligatures et entailles, sans quincaillerie.",
-    "role": "À compléter : ce que j'ai dessiné et construit moi-même parmi ces installations, et avec qui. Davantage de photos viendront.",
+    "role": "Pour le mobilier, tout le monde participe à tout. La tente, elle, est en général faite par le chef de patrouille et le second, avec l'aide des autres.",
     "competencies": [
       "C2",
       "C3"
@@ -391,7 +391,7 @@
     "context": "TP de fabrication : tôlerie",
     "title": "Maquette d'avion en tôle : découpe, gravure et pliage",
     "summary": "Un avion en tôle : les pièces sont découpées et gravées (« IUT », « GMP », « Toulouse »), pliées à la plieuse puis montées sur un socle, en tôle aussi.",
-    "role": "À compléter : mon rôle exact (seul ou en binôme). J'ai en tout cas réalisé le pliage de l'empennage, repéré l'erreur de butée et expliqué la correction à mes camarades.",
+    "role": "TP par groupes de quatre. La partie théorique s'est faite ensemble, mais chacun a fabriqué son propre avion. J'ai réalisé le pliage de l'empennage, repéré l'erreur de butée et expliqué la correction à mes camarades.",
     "competencies": [
       "C2",
       "C3"
@@ -413,7 +413,7 @@
     },
     "docs": [],
     "link": "but-avion-tole.html",
-    "reflection": "Je me suis fié à une butée sans vérifier que c'était la bonne : un décalage de 2 mm a suffi à plier au mauvais endroit. Je vérifie désormais l'appui avant de plier. À compléter : ce que j'ai retenu d'autre sur le pliage.",
+    "reflection": "Je me suis fié à une butée sans vérifier que c'était la bonne : un décalage de 2 mm a suffi à plier au mauvais endroit. Je vérifie désormais l'appui avant de plier.",
     "domain": "but",
     "theme": "fabriquer",
     "summary_long": [
@@ -431,7 +431,7 @@
     "context": "TP de fabrication : usinage",
     "title": "Cadran solaire : programmation et usinage CNC",
     "summary": "Pour ce cadran solaire, j'ai calculé les coordonnées des rainures et des gravures, écrit le programme, puis usiné la pièce en aluminium sur un centre d'usinage à commande numérique. Elle porte la gravure « BUT GMP Toulouse ».",
-    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "role": "TP en binôme, mais chaque membre du binôme réalisait sa propre partie : c'était presque un travail individuel. Seule la réflexion théorique se faisait à deux.",
     "competencies": [
       "C2",
       "C3"
@@ -465,7 +465,7 @@
     "context": "TP de fabrication : fonderie",
     "title": "Fonderie : moulage au sable et pièce coulée",
     "summary": "Un moule en sable (châssis ouvert, empreinte, noyaux) et la pièce coulée dedans, en alliage léger : une croix occitane, avec sa queue d'attache.",
-    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "role": "TP en binôme, avec cette fois un vrai travail en commun du début à la fin.",
     "competencies": [
       "C2",
       "C3"
@@ -495,7 +495,7 @@
     "context": "TP d'analyse de systèmes",
     "title": "Démontage d'un moteur thermique et analyse fonctionnelle",
     "summary": "Démonter un moteur monocylindre sur un poste de travail, en suivant une fiche, puis comprendre à quoi sert chaque pièce et comment l'énergie circule dans le moteur.",
-    "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
+    "role": "Le démontage était facile : les vis n'étaient pas serrées, il suffisait de les dévisser à la main. Le but du TP était de comprendre comment fonctionne le moteur, pas de réussir un démontage difficile.",
     "competencies": [
       "C1",
       "C4"
@@ -511,7 +511,7 @@
     },
     "docs": [],
     "link": "but-moteur-demontage.html",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "reflection": "Ce TP m'a appris à lire un mécanisme pièce par pièce : à quoi sert chaque élément, et comment l'énergie circule dans le moteur.",
     "domain": "but",
     "theme": "analyser"
   },
@@ -621,7 +621,7 @@
     "title": "SAÉ 1.1 : analyse du mécanisme de déplacement du laser d'un lecteur CD",
     "summary": "On a démonté un lecteur CD pour comprendre comment il déplace son laser : nomenclature, classes d'équivalence, graphe des liaisons, schéma cinématique. J'ai fini par calculer la vitesse du chariot, 3,6 mm/s, à partir d'un rapport de réduction de 1/35.",
     "summary_long": "Moteur à 500 tr/min, deux trains d'engrenages (10/60 puis 12/70) : le pignon qui entraîne la crémaillère (pas 1,25 mm) tourne à 14,3 tr/min, d'où une vitesse de chariot de 3,57·10⁻³ m/s.",
-    "role": "À compléter : ma part du travail dans le binôme (démontage, schéma cinématique, calculs).",
+    "role": "Nous avons travaillé ensemble sur tout le sujet. C'est moi qui ai trouvé le mécanisme de déplacement du laser.",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "competencies": [
       "C1",
@@ -684,7 +684,7 @@
     "context": "Dessin technique assisté par ordinateur",
     "title": "Mise en plan d'un support anti-vibratile",
     "summary": "Une mise en plan d'un support anti-vibratile (pièce métallique avec ressort et vis) : vue de face, coupe A-A et vue isométrique, avec traits d'axe, hachures et filetages normalisés.",
-    "role": "À compléter : contexte du dessin (TP ou SAÉ) et ce que j'ai modélisé.",
+    "role": "Ce dessin a été fait pendant un TP-TD de construction mécanique. Le but était d'apprendre à utiliser CATIA, que je découvrais.",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "competencies": [
       "C2"
@@ -760,8 +760,7 @@
     },
     "link": "soleadworks.html",
     "page": true,
-    "hub": "info",
-    "extra_html": "<p><span class=\"todo\">À compléter : le lien public de SoLeadWorks, si je le publie.</span></p>"
+    "hub": "info"
   },
   {
     "id": "but-centrale-vapeur",
@@ -772,7 +771,7 @@
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'une centrale vapeur Bosch Sensixx",
     "summary": "Ma centrale vapeur Bosch Sensixx B22L ne marchait plus. Je l'ai ouverte et j'ai trouvé la panne : la valve qui redirige l'eau entre la cuve et le trop-plein vers la réserve, placée après la pompe, était défaillante. Il y avait aussi de la boue dans un filtre.",
-    "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. Le diagnostic : la valve de redirection, après la pompe, ne fonctionnait plus correctement, et un filtre était encrassé par de la boue. À compléter : la pièce remplacée ou nettoyée, et le résultat final.",
+    "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. La pièce en panne était le clapet placé à la sortie de la pompe. Il dirige l'eau soit vers la cuve qui chauffe, soit, quand la pression est trop forte, vers la réserve d'eau, au lieu de continuer à pousser de l'eau dans la cuve. Un filtre était aussi encrassé par de la boue. À compléter : si la pièce a été remplacée ou nettoyée, et si l'appareil marche à nouveau.",
     "reflection": "À compléter : ce que cette réparation m'a appris, difficultés rencontrées.",
     "competencies": [
       "C1",
@@ -803,7 +802,7 @@
     "title": "Stage de 3e chez FLDI : bureau d'études et essais en champ",
     "summary": "Mon stage de 3e chez FLDI, une entreprise qui conçoit et fabrique des machines spéciales pour l'agriculture et l'industrie, a orienté mon parcours vers le GMP. J'y ai modélisé un bureau pour supporter la nouvelle imprimante 3D du bureau d'études, puis une réserve d'azote pour un circuit hydraulique. J'ai aussi parcouru tout l'atelier et participé à des essais en champ de machines inventées par l'entreprise : prototypage, correctifs, innovations.",
     "role": "J'ai modélisé en 3D un bureau pour le bureau d'études, destiné à supporter leur nouvelle imprimante 3D, et une réserve d'azote pour un circuit hydraulique. Le stage m'a fait traverser tout l'atelier et toute l'entreprise, et j'ai participé à des essais en champ des machines que l'entreprise invente.",
-    "reflection": "À compléter : ce que ce stage m'a appris, et pourquoi il m'a donné envie de faire du GMP.",
+    "reflection": "Un des ingénieurs du bureau d'études m'a dit qu'il avait lui-même fait un BUT Génie mécanique et productique. C'est ce qui m'a donné envie de suivre cette voie, en plus de ce que j'ai vu à l'atelier et sur le terrain.",
     "competencies": [
       "C2",
       "C3",
@@ -835,8 +834,8 @@
       "Troisième étape, la puissance. Avec deux relais indépendants, un bug au démarrage aurait pu alimenter la montée et la descente en même temps et détruire le moteur. Dans un moteur de volet, un condensateur relie les deux enroulements : quand l'un est alimenté, une tension élevée apparaît sur l'autre fil. J'ai donc changé de schéma : un premier relais marche-arrêt, puis un second qui choisit le sens. Il est ainsi physiquement impossible d'alimenter les deux sens, et le premier relais coupe tout à l'arrêt.",
       "Le vrai problème est venu ensuite. À vide, tout marchait. Avec le moteur branché, l'ESP32 se figeait, le bus SPI se bloquait et la carte redémarrait, toujours au moment où le moteur s'arrêtait. Le moteur est une charge inductive : quand le relais s'ouvre, la coupure brutale du courant crée une surtension et un arc entre les contacts, et le bruit gagne la radio et l'ESP32. J'ai posé des filtres RC (snubbers) sur les contacts, séparé l'alimentation des bobines de relais de celle de la logique, réparti les tâches sur les deux cœurs de l'ESP32, filtré les interruptions de la radio et ajouté un court temps d'attente juste après chaque commutation. Si le SPI se désynchronise malgré tout, le CC1101 est réinitialisé."
     ],
-    "role": "Je l'ai fait seul, avec l'aide d'une IA pour la recherche de solutions et l'écriture du code. Le volet fonctionne aujourd'hui. Il reste un défaut : il faut parfois appuyer deux fois sur le bouton de la télécommande avant qu'il réagisse. À compléter : la cause probable (radio, temporisation après la commutation des relais ?), et les valeurs exactes des composants des filtres.",
-    "reflection": "À compléter : ce que ce projet m'a appris, notamment sur les parasites électromagnétiques, sur la sécurité du 230 V, et sur ce que l'IA m'a apporté ou n'a pas su résoudre.",
+    "role": "Je l'ai fait seul, avec l'aide d'une IA pour la recherche de solutions et l'écriture du code. Le volet fonctionne aujourd'hui. Il reste un défaut : il faut parfois appuyer deux fois sur le bouton de la télécommande avant qu'il réagisse. À compléter : la cause probable (radio, temporisation après la commutation des relais ?).",
+    "reflection": "Concevoir un système télécommandé à côté d'un moteur qui émet des parasites s'est révélé moins simple que prévu. L'IA m'a été bien utile, mais elle s'est pas mal trompée au début : il a fallu garder assez d'esprit critique pour détecter ses erreurs.",
     "competencies": [
       "C1",
       "C2",
@@ -929,7 +928,7 @@
     "context": "Projet personnel pour les camps · Machine à tailler les tenons",
     "title": "Un taille-tenons manuel, comme un gros taille-crayon",
     "summary": "En 2023, j'ai conçu et fabriqué une machine pour tailler les tenons sans hachette ni ciseau à bois. Elle fonctionnait comme un gros taille-crayon. Elle n'a pas marché, mais j'ai compris pourquoi.",
-    "role": "J'ai dessiné les plans et fabriqué le modèle réel. À compléter : la forme exacte de la lame, la façon de la tourner, et avec ou sans aide.",
+    "role": "J'ai dessiné les plans et fabriqué le modèle réel. La lame était un simple fer plat en acier, taillé et affûté.",
     "reflection": "Le modèle n'a pas fonctionné, pour trois raisons. La lame coupait mal, et ses angles n'avaient pas été réglés assez précisément. Les efforts en jeu étaient sans commune mesure avec ceux d'un taille-crayon, qu'on tient et qu'on serre d'une main : ici, il aurait fallu que quelqu'un maintienne le bois pendant qu'on tournait la machine. Et c'est peu pratique sur des perches de 4 mètres ou plus. Même si elle avait marché, je me demande aujourd'hui si elle aurait fait gagner du temps. C'est un échec instructif : un dimensionnement mal estimé, et une solution qui n'était pas adaptée au besoin.",
     "competencies": [
       "C1",
