@@ -783,3 +783,5 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
   .text-cols { column-count: 2; column-gap: 3.5rem; column-rule: 1px solid var(--line-strong); column-fill: balance; }
   .text-cols > p { margin-top: 0; orphans: 3; widows: 3; }
 }
+.profile-fig { margin: 1.5rem 0 0; }
+.profile-fig img { width: 100%; height: auto; border-radius: 3px; }
