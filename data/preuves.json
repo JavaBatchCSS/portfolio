@@ -1085,8 +1085,8 @@
       "Les quatre versions montrent le projet qui évolue. La version 4 a été mise en plan sous FreeCAD (vue globale et plan intérieur, à l'échelle, avec cotes), en janvier 2025.",
       "Un architecte a repris le projet, mais les travaux sont repoussés : une ligne électrique passe juste au-dessus du terrain, et la société qui gère le réseau doit d'abord la déplacer."
     ],
-    "role": "Le projet m'a été confié par le directeur, par l'intermédiaire de son adjoint. J'ai dessiné les quatre versions. Le premier jet servait à voir ce qui était faisable et ce que ça donnait. Les premiers plans ont ensuite permis de réfléchir et d'étudier les possibilités. À un moment, pour des raisons financières, nous avons essayé de réduire le bâtiment : rien que la surface de toiture et de dalle béton pèse lourd dans le coût.",
-    "reflection": "À compléter : ce que ce travail m'a appris, et ce que l'architecte a retenu.",
+    "role": "Le projet m'a été confié par le directeur, par l'intermédiaire de son adjoint. L'idée et les dimensions étaient déjà arrêtées : on me donnait des croquis papier, et je les refaisais au propre en plan et en 3D, en quatre versions. Le premier jet servait à voir ce qui était faisable et ce que ça donnait. Les premiers plans ont ensuite permis de réfléchir et d'étudier les possibilités. À un moment, pour des raisons financières, nous avons essayé de réduire le bâtiment : rien que la surface de toiture et de dalle béton pèse lourd dans le coût.",
+    "reflection": "Ce travail m'a surtout appris à chercher des économies : réduire la surface de toiture et de dalle béton, optimiser les surfaces. Mon rôle était de mettre au propre une idée déjà définie, pas de la concevoir : j'ai donc surtout appris à rendre des croquis exploitables, avec des plans cotés lisibles.",
     "competencies": [
       "C1",
       "C2"
@@ -1125,8 +1125,8 @@
     "context": "Atelier du lycée · Plan d'aménagement",
     "title": "Plan des WC primaires : cloisons, cabines et cotes",
     "summary": "J'ai dessiné et coté l'aménagement d'un bloc de WC pour les élèves de primaire : cabines, cloisons et passages, en vue globale et en vues 3D.",
-    "role": "La demande est venue de la direction, par l'intermédiaire de l'adjoint. J'ai dessiné le plan sous FreeCAD, en avril 2025 (version 5), après de nombreuses évolutions. À compléter : ce qui a été réalisé.",
-    "reflection": "Dessiner à partir de dimensions réelles oblige à tenir compte de ce qui existe déjà. À compléter : la suite donnée au plan.",
+    "role": "La demande est venue de la direction, par l'intermédiaire de l'adjoint. J'ai dessiné le plan sous FreeCAD, avec quatre ou cinq versions successives ; la dernière, la version 5, date d'avril 2025, et c'est la seule que je publie ici. Le plan a bien été réalisé, mais je ne sais pas si le résultat est exactement conforme au dessin.",
+    "reflection": "Dessiner à partir de dimensions réelles oblige à tenir compte de ce qui existe déjà, et à accepter que le plan évolue plusieurs fois avant d'être juste.",
     "competencies": [
       "C1",
       "C2"
@@ -1159,10 +1159,11 @@
     "summary": "Plutôt que d'acheter des tabourets, ce qui coûtait cher, le lycée a acheté des barres de métal déjà découpées au laser, à souder soi-même. Sur 320 tabourets, j'en ai soudé 297.",
     "summary_long": [
       "Acheter les tabourets neufs coûtait cher. Il revenait moins cher d'acheter la matière première prédécoupée au laser, c'est-à-dire des barres de métal prêtes à assembler, et de les souder nous-mêmes.",
-      "Dans le cadre de l'équipe atelier, j'ai participé à de nombreux chantiers pour le lycée, et celui-ci en fait partie : il a fallu souder environ 300 tabourets, au magasin. Sur les 320, j'en ai soudé 297."
+      "Dans le cadre de l'équipe atelier, j'ai participé à de nombreux chantiers pour le lycée, et celui-ci en fait partie : il a fallu souder environ 300 tabourets. Sur les 320, j'en ai soudé 297.",
+      "Je travaillais en deux étapes. D'abord le pointage : les pièces étaient posées sur un gabarit en bois, qui les maintenait déjà bien positionnées, puis je les pointais pour figer la forme. Une fois pointé, le tabouret pouvait être soudé. Le procédé était le MIG-MAG."
     ],
-    "role": "Ce travail m'a été confié par la direction, par l'intermédiaire de l'adjoint. J'ai assuré l'essentiel de la soudure. Nous étions plusieurs élèves à travailler ensemble. À compléter : le procédé de soudage, le temps par tabouret, les contrôles faits, et les photos.",
-    "reflection": "À compléter : ce que la série m'a appris (régularité, gabarit, cadence) et l'économie réalisée.",
+    "role": "Ce travail m'a été confié par la direction, par l'intermédiaire de l'adjoint. J'ai assuré l'essentiel de la soudure, avec d'autres élèves. Mon record est un tabouret en 6 minutes.",
+    "reflection": "Le gabarit en bois a rendu la série régulière : chaque pièce était déjà à sa place avant le pointage. Mais à courir après la cadence, j'ai parfois sacrifié la finition : j'aurais dû prendre plus de temps pour bien fignoler chaque tabouret. À compléter : l'économie réalisée sur la série.",
     "competencies": [
       "C3",
       "C4"
