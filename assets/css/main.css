@@ -759,12 +759,11 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .viewer-tabs + .viewer { border-radius: 0 3px 3px 3px; margin-top: 0; }
 .feature-solo { grid-template-columns: 1fr; }
 
-/* Fiches : texte en deux colonnes « journal », lues par lignes (gauche puis droite),
-   sans avoir à redescendre en bas d'une colonne. Une seule colonne sur téléphone. */
+/* Fiches : texte en deux colonnes de journal. Les colonnes sont équilibrées : on lit la première
+   de haut en bas, puis la seconde, sans avoir à faire défiler. Les éléments larges (titres,
+   visualiseur 3D) coupent le texte en blocs distincts. Une seule colonne sur téléphone. */
 @media (min-width: 900px) {
-  .proof-notes { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3.5rem; row-gap: 0;
-    background: linear-gradient(var(--line-strong), var(--line-strong)) center top / 1px 100% no-repeat; }
-  .proof-notes > p { margin: 0; padding: 1rem 0 1.2rem; border-top: 1px solid var(--line); }
-  .proof-notes > p:nth-child(-n+2) { border-top-color: transparent; }
-  .proof-notes > :not(p) { grid-column: 1 / -1; background: var(--paper); }
+  .proof-notes { max-width: none; column-count: 2; column-gap: 3.5rem; column-rule: 1px solid var(--line-strong); column-fill: balance; }
+  .proof-notes > p { margin: 0 0 1rem; orphans: 3; widows: 3; }
+  .proof-notes > :not(p) { column-span: all; }
 }
