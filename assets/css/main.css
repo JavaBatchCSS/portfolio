@@ -777,3 +777,9 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
   .wrap.prose > p, .wrap.prose > ul, .wrap.prose > ol { orphans: 3; widows: 3; }
   .wrap.prose > figure, .wrap.prose > table, .wrap.prose > .cards { column-span: all; }
 }
+
+/* Blocs de texte courts, placés dans une page à contenus mixtes : deux colonnes quand il y a la place. */
+@media (min-width: 900px) {
+  .text-cols { column-count: 2; column-gap: 3.5rem; column-rule: 1px solid var(--line-strong); column-fill: balance; }
+  .text-cols > p { margin-top: 0; orphans: 3; widows: 3; }
+}
