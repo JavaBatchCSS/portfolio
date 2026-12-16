@@ -758,3 +758,13 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .viewer-tabs button:focus-visible { outline: 3px solid #1f6fd1; outline-offset: -3px; }
 .viewer-tabs + .viewer { border-radius: 0 3px 3px 3px; margin-top: 0; }
 .feature-solo { grid-template-columns: 1fr; }
+
+/* Fiches : texte en deux colonnes « journal », lues par lignes (gauche puis droite),
+   sans avoir à redescendre en bas d'une colonne. Une seule colonne sur téléphone. */
+@media (min-width: 900px) {
+  .proof-notes { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3.5rem; row-gap: 0;
+    background: linear-gradient(var(--line-strong), var(--line-strong)) center top / 1px 100% no-repeat; }
+  .proof-notes > p { margin: 0; padding: 1rem 0 1.2rem; border-top: 1px solid var(--line); }
+  .proof-notes > p:nth-child(-n+2) { border-top-color: transparent; }
+  .proof-notes > :not(p) { grid-column: 1 / -1; background: var(--paper); }
+}
