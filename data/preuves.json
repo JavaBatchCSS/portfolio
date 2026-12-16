@@ -483,7 +483,7 @@
     },
     "docs": [],
     "link": "but-fonderie.html",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "reflection": "La difficulté de la fonderie, c'est la précision : un moulage au sable n'a pas la précision d'un moulage en coquille sous pression. C'est le défaut du procédé, mais c'était déjà extrêmement intéressant d'avoir une fonderie à l'IUT : je crois qu'il n'y a que deux écoles en France qui en ont une, une vraie chance.",
     "domain": "but",
     "theme": "fabriquer"
   },
@@ -591,7 +591,7 @@
     "context": "Projet personnel",
     "title": "Électronique embarquée : émetteur 433 MHz et caméra ESP32-S3",
     "summary": "Deux montages d'électronique : un boîtier avec une carte radio 433 MHz, son antenne et un bornier, câblé sur plaque à trous, et une carte ESP32-S3 avec caméra, placée dans un boîtier de caméra de surveillance récupéré.",
-    "role": "Projet personnel. Le boîtier 433 MHz devait servir de passerelle : depuis l'extérieur, en passant par le réseau local de la maison, il aurait permis de commander tous les protocoles radio de la maison, comme les volets et les lampes. Pas les portails, par prudence : en cas de piratage, quelqu'un pourrait entrer chez moi. À compléter : le câblage et la programmation.",
+    "role": "Projet personnel. J'ai commencé l'électronique embarquée sur une voiture de course télécommandée dont la carte de commande ne fonctionnait plus. Le boîtier 433 MHz devait servir de passerelle : depuis l'extérieur, en passant par le réseau local de la maison, il aurait permis de commander tous les protocoles radio de la maison, comme les volets et les lampes. Pas les portails, par prudence : en cas de piratage, quelqu'un pourrait entrer chez moi.",
     "competencies": [
       "C2"
     ],
@@ -608,7 +608,7 @@
     },
     "docs": [],
     "link": "but-electronique-embarquee.html",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "reflection": "Ce projet date, et il faudrait que je le reprenne. Mais je passe beaucoup de temps sur le service informatique, qui est presque devenu une passion, et je n'ai plus trop le temps.",
     "domain": "perso",
     "theme": "numerique",
     "nav": "service-informatique.html"
@@ -625,7 +625,7 @@
     "summary": "On a démonté un lecteur CD pour comprendre comment il déplace son laser : nomenclature, classes d'équivalence, graphe des liaisons, schéma cinématique. J'ai fini par calculer la vitesse du chariot, 3,6 mm/s, à partir d'un rapport de réduction de 1/35.",
     "summary_long": "Moteur à 500 tr/min, deux trains d'engrenages (10/60 puis 12/70) : le pignon qui entraîne la crémaillère (pas 1,25 mm) tourne à 14,3 tr/min, d'où une vitesse de chariot de 3,57·10⁻³ m/s.",
     "role": "Nous avons travaillé ensemble sur tout le sujet. C'est moi qui ai trouvé le mécanisme de déplacement du laser, et j'ai rédigé moi-même le compte rendu.",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "reflection": "Cette SAÉ a été vite faite, parce que notre mécanisme était tout petit, assez riche, mais presque sans besoin de le démonter : je l'avais déjà démonté et retrouvé dans mes boîtes de pièces récupérées. Il tenait dans la poche. Nous avons gagné du temps sur les autres groupes, qui avaient des mécanismes complexes et encombrants à démonter : un perforateur, une agrafeuse électrique, des scies sauteuses, des taille-haies.",
     "competencies": [
       "C1",
       "C4"
@@ -688,7 +688,7 @@
     "title": "Mise en plan d'un support anti-vibratile",
     "summary": "Une mise en plan d'un support anti-vibratile (pièce métallique avec ressort et vis) : vue de face, coupe A-A et vue isométrique, avec traits d'axe, hachures et filetages normalisés.",
     "role": "Ce dessin a été fait pendant un TP-TD de construction mécanique. Le but était d'apprendre à utiliser CATIA, que je découvrais.",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "reflection": "La difficulté n'a pas été très grande, parce que j'avais déjà de l'expérience avec des logiciels 3D. Il m'a quand même fallu me remettre complètement à l'interface de CATIA.",
     "competencies": [
       "C2"
     ],
@@ -836,7 +836,7 @@
       "Troisième étape, la puissance. Avec deux relais indépendants, un bug au démarrage aurait pu alimenter la montée et la descente en même temps et détruire le moteur. Dans un moteur de volet, un condensateur relie les deux enroulements : quand l'un est alimenté, une tension élevée apparaît sur l'autre fil. J'ai donc changé de schéma : un premier relais marche-arrêt, puis un second qui choisit le sens. Il est ainsi physiquement impossible d'alimenter les deux sens, et le premier relais coupe tout à l'arrêt.",
       "Le vrai problème est venu ensuite. À vide, tout marchait. Avec le moteur branché, l'ESP32 se figeait, le bus SPI se bloquait et la carte redémarrait, toujours au moment où le moteur s'arrêtait. Le moteur est une charge inductive : quand le relais s'ouvre, la coupure brutale du courant crée une surtension et un arc entre les contacts, et le bruit gagne la radio et l'ESP32. J'ai posé des filtres RC (snubbers) sur les contacts, séparé l'alimentation des bobines de relais de celle de la logique, réparti les tâches sur les deux cœurs de l'ESP32, filtré les interruptions de la radio et ajouté un court temps d'attente juste après chaque commutation. Si le SPI se désynchronise malgré tout, le CC1101 est réinitialisé."
     ],
-    "role": "Je l'ai fait seul, avec l'aide d'une IA pour la recherche de solutions et l'écriture du code. Le volet fonctionne aujourd'hui. Il reste un défaut : il faut parfois appuyer deux fois sur le bouton de la télécommande avant qu'il réagisse. À compléter : la cause probable (radio, temporisation après la commutation des relais ?).",
+    "role": "Je l'ai fait seul, avec l'aide d'une IA pour la recherche de solutions et l'écriture du code. Le volet fonctionne aujourd'hui. Il reste un défaut : il faut parfois appuyer deux fois sur le bouton de la télécommande avant qu'il réagisse. Je n'ai pas réussi à identifier la cause. Je pense que les ESP32-S3 Mini sont des cartes grand public très bon marché, sans protection ni isolation électromagnétique : les moindres parasites peuvent les gêner. D'autant que tout le système est logé dans le tube du moteur, avec le moteur lui-même, comme sur la carte d'origine.",
     "reflection": "Concevoir un système télécommandé à côté d'un moteur qui émet des parasites s'est révélé moins simple que prévu. L'IA m'a été bien utile, mais elle s'est pas mal trompée au début : il a fallu garder assez d'esprit critique pour détecter ses erreurs.",
     "competencies": [
       "C1",
@@ -882,7 +882,7 @@
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'un lave-vaisselle",
     "summary": "Depuis 2018, je répare les appareils de la maison. Le premier a été un lave-vaisselle.",
-    "role": "Je ne me souviens plus du détail. Je l'ai démonté et j'ai cherché ce qui n'allait pas ; je crois que j'ai peut-être seulement rebranché un tuyau. Ensuite, il a eu l'air de repartir correctement.",
+    "role": "Je ne me souviens plus exactement de la panne. Je l'ai démonté et j'ai cherché ce qui n'allait pas ; je crois que j'ai peut-être seulement rebranché un tuyau. Le lave-vaisselle a ensuite refonctionné pendant plusieurs années.",
     "reflection": "C'était une réparation simple, mais la première. À compléter : ce qui m'a donné envie d'en faire d'autres.",
     "competencies": [
       "C1",
@@ -906,8 +906,8 @@
     "context": "Projet personnel · Conception et réalisation d'un véhicule modifié",
     "title": "Une trottinette modifiée : siège en bois, clignotants et toit",
     "summary": "Du primaire à la 5e, j'ai transformé une trottinette en fer : j'y ai ajouté un siège en bois avec de la mousse, et un carter souple pour la contenir. Elle a aussi eu des clignotants, et même un toit pendant un temps.",
-    "role": "Je suis parti d'une grande trottinette en fer, non électrique. Ses roues étaient comme des roues de vélo en plus petit (20 à 30 cm de diamètre, pneus gonflés). La tige filetée de l'axe arrière était un peu plus longue que nécessaire : j'ai pu y fixer, de chaque côté de la roue, un montant vertical en bois, les deux principaux supports du siège. Je les avais percés d'un trou lamé pour loger la tête de vis, sinon la place manquait. Les montants étaient en liaison pivot autour de l'axe. Pour bloquer ce dernier mouvement, j'ai ajouté un appui ponctuel : une petite plaque métallique pré-percée, juste devant la roue et inclinée à environ 45°, qui sert aussi à fixer le plancher en plastique. J'y ai vissé un troisième morceau de bois. Le siège reposait donc sur trois pieds : un de chaque côté de la roue, et un incliné. Il y a eu ensuite une mousse et un carter souple pour la tenir, des clignotants, et pendant un temps un toit. Photo à ajouter.",
-    "reflection": "À compléter : ce que j'en retiens, et ce que je ferais autrement aujourd'hui.",
+    "role": "Je suis parti d'une grande trottinette en fer, non électrique. Ses roues étaient comme des roues de vélo en plus petit (20 à 30 cm de diamètre, pneus gonflés). La tige filetée de l'axe arrière était un peu plus longue que nécessaire : j'ai pu y fixer, de chaque côté de la roue, un montant vertical en bois, les deux principaux supports du siège. Je les avais percés d'un trou lamé pour loger la tête de vis, sinon la place manquait. Les montants étaient en liaison pivot autour de l'axe. Pour bloquer ce dernier mouvement, j'ai ajouté un appui ponctuel : une petite plaque métallique pré-percée, juste devant la roue et inclinée à environ 45°, qui sert aussi à fixer le plancher en plastique. J'y ai vissé un troisième morceau de bois. Le siège reposait donc sur trois pieds : un de chaque côté de la roue, et un incliné. Il y a eu ensuite une mousse et un carter souple pour la tenir, des clignotants, et pendant un temps un toit. Je l'utilisais beaucoup à l'école, sur les grandes pistes goudronnées. C'était alors la mode d'avoir un engin roulant : la plupart des élèves avaient des trottinettes, des waves ou des rollers du commerce, et la mienne faisait rigolo au milieu. Photo à ajouter.",
+    "reflection": "J'ai passé moins de temps à la concevoir qu'à la réaliser.",
     "competencies": [
       "C2",
       "C3"
@@ -973,7 +973,7 @@
     "context": "Préparation des camps · Entretien du matériel",
     "title": "Préparer et affûter le matériel de camp",
     "summary": "Toute l'année, il faut préparer le matériel : réparer, racheter des scies et des lames de scie, réaiguiser, affûter. En 2025, j'ai passé environ quatre heures à aiguiser les haches avec précision.",
-    "role": "J'ai affûté les haches avec les méthodes les plus efficaces que j'ai trouvées, sans abîmer l'outil. À compléter : la méthode (pierres, angles, contrôle du tranchant), et ce que j'ai racheté ou réparé d'autre.",
+    "role": "J'ai affûté les haches avec les méthodes les plus efficaces que j'ai trouvées, sans abîmer l'outil. Pour les hachettes, j'ai suivi la méthode d'un site trouvé en ligne. À compléter : le nom du site, les pierres et les angles utilisés, et ce que j'ai racheté ou réparé d'autre.",
     "reflection": "À compléter : ce que j'ai appris sur l'affûtage, et le temps que ça fait gagner ensuite au chantier.",
     "competencies": [
       "C3",
