@@ -767,3 +767,13 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
   .proof-notes > p { margin: 0 0 1rem; orphans: 3; widows: 3; }
   .proof-notes > :not(p) { column-span: all; }
 }
+
+/* Pages rédigées à la main : même principe de colonnes de journal quand le texte occupe toute la largeur. */
+@media (min-width: 900px) {
+  .wrap.prose, .prose-band > .wrap.prose { max-width: none; column-count: 2; column-gap: 3.5rem; column-rule: 1px solid var(--line-strong); column-fill: balance; }
+  .wrap.prose > *, .prose-band > .wrap.prose > * { max-width: none; }
+  .wrap.prose > h2 { column-span: all; }
+  .wrap.prose > h3 { break-after: avoid; }
+  .wrap.prose > p, .wrap.prose > ul, .wrap.prose > ol { orphans: 3; widows: 3; }
+  .wrap.prose > figure, .wrap.prose > table, .wrap.prose > .cards { column-span: all; }
+}
