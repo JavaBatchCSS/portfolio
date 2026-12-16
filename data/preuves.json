@@ -718,8 +718,8 @@
     ],
     "docs": [],
     "theme": "numerique",
-    "role": "Je l'ai développé intégralement moi-même, avec l'aide de Claude, une IA.",
-    "reflection": "À compléter.",
+    "role": "Je l'ai développé intégralement moi-même, de A à Z, avec l'aide de Claude, une IA. Je lui indique l'apparence que je veux et les fonctions que je veux, et elle génère l'interface. Mais je dirige moi-même tout ce qui est visuel.",
+    "reflection": "L'outil est déjà déployé et le lien est partagé avec tous ceux qui en ont besoin ; il reste à l'utiliser. Il est destiné aux chefs, car chez les grands scouts, seuls les chefs ont un téléphone. Les chefs de patrouille peuvent aussi s'en servir en amont, à la maison, sur ordinateur. Il permet de télécharger des cartes hors connexion pour continuer à fonctionner sans réseau.",
     "id": "igr-scoutmap",
     "context": "Outil en ligne de la fédération",
     "title": "IGR ScoutMap : préparer itinéraires, grands jeux et raids",
@@ -748,8 +748,8 @@
     ],
     "docs": [],
     "theme": "numerique",
-    "role": "Je l'ai développé intégralement moi-même, avec l'aide de Claude, une IA.",
-    "reflection": "À compléter.",
+    "role": "Je l'ai développé intégralement moi-même, de A à Z, avec l'aide de Claude, une IA. Je lui indique l'apparence que je veux et les fonctions que je veux, et elle génère l'interface. Mais je dirige moi-même tout ce qui est visuel.",
+    "reflection": "Cette idée me trottait dans la tête depuis un certain temps. J'avais réussi à me mettre à FreeCAD et je le maîtrisais assez bien, mais ceux à qui j'avais conseillé de faire des plans ont essayé de l'installer et l'ont trouvé trop compliqué, trop confus. À l'époque, il n'existait pas encore de site de conception 3D en ligne. Je me suis dit que j'allais innover dans les deux domaines : faire un site de CAO en ligne, et qu'il soit accessible à tout le monde. Je pense avoir assez bien réussi. C'est un outil performant, mais en version bêta : il n'a pas encore fait ses preuves. Je vais commencer à le déployer, uniquement dans le cadre des scouts, pour la fédération.",
     "id": "soleadworks",
     "context": "Outil en ligne de la fédération",
     "title": "SoLeadWorks : concevoir du mobilier de camp",
@@ -773,8 +773,8 @@
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'une centrale vapeur Bosch Sensixx",
     "summary": "Ma centrale vapeur Bosch Sensixx B22L ne marchait plus. Je l'ai ouverte et j'ai trouvé la panne : la valve qui redirige l'eau entre la cuve et le trop-plein vers la réserve, placée après la pompe, était défaillante. Il y avait aussi de la boue dans un filtre.",
-    "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. La pièce en panne était le clapet placé à la sortie de la pompe. Il dirige l'eau soit vers la cuve qui chauffe, soit, quand la pression est trop forte, vers la réserve d'eau, au lieu de continuer à pousser de l'eau dans la cuve. Un filtre était aussi encrassé par de la boue. J'ai nettoyé le clapet, et l'appareil fonctionne depuis, mais par intermittence : la réparation n'est qu'à moitié réussie.",
-    "reflection": "Une réparation à moitié réussie : une fois nettoyé, le clapet fonctionnait plus ou moins. À compléter : ce que cette réparation m'a appris.",
+    "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. J'ai testé les composants séparément : la pompe démontée, qui fonctionnait, puis les tuyaux, que j'ai vérifiés en soufflant dedans. Puis j'ai testé par groupes de pièces : la pompe seule marchait, mais avec le clapet placé à sa sortie, elle était défaillante. Ce clapet dirige l'eau soit vers la cuve qui chauffe, soit, quand la pression est trop forte, vers la réserve d'eau, au lieu de continuer à pousser de l'eau dans la cuve. Un filtre était aussi encrassé par de la boue. J'ai nettoyé le clapet. L'appareil est depuis plus ou moins réparé : on peut s'en servir, mais le clapet n'envoie parfois pas assez d'eau dans la cuve. Il faut alors amorcer la pompe avec de l'eau, sinon elle pompe pendant une demi-heure sans rien envoyer.",
+    "reflection": "Quand on ouvre un appareil, il faut d'abord comprendre comment fonctionne l'ensemble pour repérer où est le problème, puis tester les composants séparément, puis par groupes de pièces. C'est ainsi que j'ai vu que la pompe seule marchait et que le clapet posait problème. Cette réparation m'a aussi servi de TP un jour où l'IUT était bloqué et où mon TP de l'après-midi a été annulé : je l'ai fait chez moi. Comme la fois où j'avais réparé la machine à coudre.",
     "competencies": [
       "C1",
       "C4"
@@ -883,7 +883,7 @@
     "title": "Réparation d'un lave-vaisselle",
     "summary": "Depuis 2018, je répare les appareils de la maison. Le premier a été un lave-vaisselle.",
     "role": "Je ne me souviens plus exactement de la panne. Je l'ai démonté et j'ai cherché ce qui n'allait pas ; je crois que j'ai peut-être seulement rebranché un tuyau. Le lave-vaisselle a ensuite refonctionné pendant plusieurs années.",
-    "reflection": "C'était une réparation simple, mais la première. À compléter : ce qui m'a donné envie d'en faire d'autres.",
+    "reflection": "Ce n'est pas vraiment ce lave-vaisselle qui m'a donné envie de réparer d'autres appareils, même s'il a un peu aidé. Depuis tout petit, je démonte les appareils qui ne marchent plus pour voir ce qui pourrait fonctionner. Au début, une fois démonté, l'appareil avait en général plus de chances d'être cassé pour de bon que de remarcher. C'est en faisant qu'on apprend : avec le temps, j'ai fini par ne plus rendre la casse définitive, par réparer parfois, ou au moins par remettre l'appareil dans l'état où il était.",
     "competencies": [
       "C1",
       "C4"
@@ -1087,7 +1087,7 @@
       "Un architecte a repris le projet, mais les travaux sont repoussés : une ligne électrique passe juste au-dessus du terrain, et la société qui gère le réseau doit d'abord la déplacer."
     ],
     "role": "Le projet m'a été confié par le directeur, par l'intermédiaire de son adjoint. L'idée et les dimensions étaient déjà arrêtées : on me donnait des croquis papier, et je les refaisais au propre en plan et en 3D, en quatre versions. Le premier jet servait à voir ce qui était faisable et ce que ça donnait. Les premiers plans ont ensuite permis de réfléchir et d'étudier les possibilités. À un moment, pour des raisons financières, nous avons essayé de réduire le bâtiment : rien que la surface de toiture et de dalle béton pèse lourd dans le coût.",
-    "reflection": "Ce travail m'a surtout appris à chercher des économies : réduire la surface de toiture et de dalle béton, optimiser les surfaces. Mon rôle était de mettre au propre une idée déjà définie, pas de la concevoir : j'ai donc surtout appris à rendre des croquis exploitables, avec des plans cotés lisibles.",
+    "reflection": "Ce travail m'a surtout appris à chercher des économies : réduire la surface de toiture et de dalle béton, optimiser les surfaces. Mon rôle était de mettre au propre une idée déjà définie, pas de la concevoir : j'ai donc surtout appris à rendre des croquis exploitables, avec des plans cotés lisibles. Je ne sais pas trop ce que l'architecte a retenu de mon travail : sans doute l'idée générale. Il a dû modifier quelques points pour respecter des règles de génie civil, qui ne sont pas mon domaine.",
     "competencies": [
       "C1",
       "C2"
