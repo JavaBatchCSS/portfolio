@@ -15,7 +15,7 @@
       "Ce modèle sert de point de départ : on voit d'où l'on part, avant les tentes de 2022, 2023, 2024, 2025 et 2026."
     ],
     "role": "J'ai aidé à la réalisation de cette installation en coupant du bois, mais ce n'est pas moi qui l'ai imaginée : je l'ai modélisée plus tard.",
-    "reflection": "À compléter : ce que cette installation a bien et mal fait, et ce qu'elle a appris à la patrouille pour les années suivantes.",
+    "reflection": "Il n'y a pas de bilan à faire ici : ce ne sont que des plans dessinés après coup, pour une tente déjà construite.",
     "competencies": [
       "C1",
       "C2"
@@ -49,7 +49,7 @@
       "Le modèle montre la forme en U de l'installation. Il fait partie de la série que j'ai refaite en remontant le temps, pour pouvoir comparer toutes les tentes sur le même plan."
     ],
     "role": "J'ai aidé à la réalisation de cette tente en coupant du bois, mais ce n'est pas moi qui l'ai imaginée : je l'ai modélisée plus tard.",
-    "reflection": "À compléter : les avantages et les défauts de la forme en U, comparés aux autres années.",
+    "reflection": "Il n'y a pas de bilan à faire ici : ce ne sont que des plans dessinés après coup, pour une tente déjà construite.",
     "competencies": [
       "C1",
       "C2"
@@ -304,7 +304,7 @@
     "context": "Camp scout : mobilier",
     "title": "Mobilier de camp",
     "summary": "Une table à plateau en lattes et des lits surélevés, faits de la même façon que la tente : des pièces choisies dans le bois disponible, assemblées par ligatures et entailles, sans quincaillerie.",
-    "role": "Pour le mobilier, tout le monde participe à tout. La tente, elle, est en général faite par le chef de patrouille et le second, avec l'aide des autres.",
+    "role": "Pour le mobilier, tout le monde participe à tout. La tente, elle, est en général faite par le chef de patrouille et le second, avec l'aide des autres, même si ce n'a pas forcément été mon cas.",
     "competencies": [
       "C2",
       "C3"
@@ -431,7 +431,7 @@
     "context": "TP de fabrication : usinage",
     "title": "Cadran solaire : programmation et usinage CNC",
     "summary": "Pour ce cadran solaire, j'ai calculé les coordonnées des rainures et des gravures, écrit le programme, puis usiné la pièce en aluminium sur un centre d'usinage à commande numérique. Elle porte la gravure « BUT GMP Toulouse ».",
-    "role": "TP en binôme, mais chaque membre du binôme réalisait sa propre partie : c'était presque un travail individuel. Seule la réflexion théorique se faisait à deux.",
+    "role": "TP en binôme : la partie théorique s'est faite à deux, mais chacun a ensuite réalisé son propre cadran solaire, donc sa propre partie pratique.",
     "competencies": [
       "C2",
       "C3"
@@ -453,7 +453,7 @@
     },
     "docs": [],
     "link": "but-cadran-solaire.html",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "reflection": "Le texte que j'ai gravé à l'arrière est trop large : il manque 1 mm de chaque côté, et certaines lettres sont un tout petit peu coupées. Je le referais en réduisant encore la taille avec la police d'écriture.",
     "domain": "but",
     "theme": "fabriquer"
   },
@@ -577,7 +577,10 @@
     "link": "but-aile-bois.html",
     "reflection": "J'aurais dû laisser plus de place aux autres pour qu'ils s'approprient la SAÉ. La chaîne numérique (Excel, Catia, Inkscape, logiciel de soufflerie) n'a pas été continue : un seul logiciel aurait pu suffire, mais nous découvrions Catia.",
     "domain": "but",
-    "summary_long": "Résultats mesurés : décrochage à 14°, comme la théorie ; portance maximale mesurée 0,80 contre 1,21 en théorie 2D, un écart que l'équipe explique par les tourbillons marginaux d'une aile courte, et par la vitesse à corriger en cours d'essai. Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %.",
+    "summary_long": [
+      "C'était ma première SAÉ, et elle m'a fait découvrir beaucoup de choses : la modélisation sous Catia des longerons et des ailes, la découpe laser des longerons en balsa, puis le collage d'une enveloppe de balsa autour pour former le profil de l'aile. Il a fallu poncer le bord d'attaque, d'abord un petit ressaut en bois, en respectant le profil NACA 23015. Les caractéristiques du profil ont ensuite été testées en soufflerie, pour mesurer l'écart avec la réalité.",
+      "Résultats mesurés : décrochage à 14°, comme la théorie ; portance maximale mesurée 0,80 contre 1,21 en théorie 2D, un écart que l'équipe explique par les tourbillons marginaux d'une aile courte, et par la vitesse à corriger en cours d'essai. Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %."
+    ],
     "theme": "analyser"
   },
   {
@@ -588,7 +591,7 @@
     "context": "Projet personnel",
     "title": "Électronique embarquée : émetteur 433 MHz et caméra ESP32-S3",
     "summary": "Deux montages d'électronique : un boîtier avec une carte radio 433 MHz, son antenne et un bornier, câblé sur plaque à trous, et une carte ESP32-S3 avec caméra, placée dans un boîtier de caméra de surveillance récupéré.",
-    "role": "À compléter : conception, câblage et programmation (projet personnel).",
+    "role": "Projet personnel. Le boîtier 433 MHz devait servir de passerelle : depuis l'extérieur, en passant par le réseau local de la maison, il aurait permis de commander tous les protocoles radio de la maison, comme les volets et les lampes. Pas les portails, par prudence : en cas de piratage, quelqu'un pourrait entrer chez moi. À compléter : le câblage et la programmation.",
     "competencies": [
       "C2"
     ],
@@ -621,7 +624,7 @@
     "title": "SAÉ 1.1 : analyse du mécanisme de déplacement du laser d'un lecteur CD",
     "summary": "On a démonté un lecteur CD pour comprendre comment il déplace son laser : nomenclature, classes d'équivalence, graphe des liaisons, schéma cinématique. J'ai fini par calculer la vitesse du chariot, 3,6 mm/s, à partir d'un rapport de réduction de 1/35.",
     "summary_long": "Moteur à 500 tr/min, deux trains d'engrenages (10/60 puis 12/70) : le pignon qui entraîne la crémaillère (pas 1,25 mm) tourne à 14,3 tr/min, d'où une vitesse de chariot de 3,57·10⁻³ m/s.",
-    "role": "Nous avons travaillé ensemble sur tout le sujet. C'est moi qui ai trouvé le mécanisme de déplacement du laser.",
+    "role": "Nous avons travaillé ensemble sur tout le sujet. C'est moi qui ai trouvé le mécanisme de déplacement du laser, et j'ai rédigé moi-même le compte rendu.",
     "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
     "competencies": [
       "C1",
@@ -655,7 +658,7 @@
     "summary": "Le sujet : modifier un lève-sac de tracteur. J'ai fait la statique graphique pour cinq hauteurs du bras (de 1,5 à 4,5 m), cherché la course minimale du vérin et l'effort critique, puis dessiné une liaison pivot en coupe A-A.",
     "summary_long": "Le tracé donne un vérin de 660 à 960 mm (course minimale 300 mm) et un effort qui monte de 24 400 N à 35 200 N en haut de course : c'est l'effort critique qui dimensionne le vérin. Le dessin d'ensemble représente le pivot : axe épaulé, entretoises, rondelle et circlips.",
     "role": "Travail individuel, rendu en jalons : tracés à l'échelle, relevés au papier millimétré, dessin à la main.",
-    "reflection": "À compléter : difficultés rencontrées, ce que je referais autrement.",
+    "reflection": "Ce que j'ai aimé ici, c'est qu'on pouvait choisir la méthode, contrairement à un sujet d'examen. Je n'aime pas les raisonnements imposés : quand les questions s'enchaînent, je ne vois pas à quoi sert la démarche. Je préfère qu'on me donne un besoin (choisir un vérin), puis construire moi-même un raisonnement cohérent. J'ai en revanche du mal à suivre le raisonnement d'un autre, surtout à l'oral : il me faut me concentrer longuement. Autre atout de cette SAÉ : on avait tout le temps voulu. J'ai passé au moins une demi-journée, un samedi, sur les épures, et j'ai pu les faire propres et lisibles.",
     "competencies": [
       "C2",
       "C4"
@@ -715,7 +718,7 @@
     ],
     "docs": [],
     "theme": "numerique",
-    "role": "À compléter : ma part dans le développement.",
+    "role": "Je l'ai développé intégralement moi-même, avec l'aide de Claude, une IA.",
     "reflection": "À compléter.",
     "id": "igr-scoutmap",
     "context": "Outil en ligne de la fédération",
@@ -729,8 +732,7 @@
     },
     "link": "igr-scoutmap.html",
     "page": true,
-    "hub": "info",
-    "extra_html": "<p><a class=\"btn\" href=\"https://fsggb.github.io/ScoutMap/\">Ouvrir ScoutMap</a></p>"
+    "hub": "info"
   },
   {
     "year": 2026,
@@ -746,7 +748,7 @@
     ],
     "docs": [],
     "theme": "numerique",
-    "role": "À compléter : ma part dans le développement.",
+    "role": "Je l'ai développé intégralement moi-même, avec l'aide de Claude, une IA.",
     "reflection": "À compléter.",
     "id": "soleadworks",
     "context": "Outil en ligne de la fédération",
@@ -880,8 +882,8 @@
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'un lave-vaisselle",
     "summary": "Depuis 2018, je répare les appareils de la maison. Le premier a été un lave-vaisselle.",
-    "role": "À compléter : la panne, le diagnostic, la pièce changée et le résultat.",
-    "reflection": "À compléter : ce que cette réparation m'a appris, et ce qui m'a ensuite donné envie de réparer d'autres appareils.",
+    "role": "Je ne me souviens plus du détail. Je l'ai démonté et j'ai cherché ce qui n'allait pas ; je crois que j'ai peut-être seulement rebranché un tuyau. Ensuite, il a eu l'air de repartir correctement.",
+    "reflection": "C'était une réparation simple, mais la première. À compléter : ce qui m'a donné envie d'en faire d'autres.",
     "competencies": [
       "C1",
       "C4"
@@ -904,7 +906,7 @@
     "context": "Projet personnel · Conception et réalisation d'un véhicule modifié",
     "title": "Une trottinette modifiée : siège en bois, clignotants et toit",
     "summary": "Du primaire à la 5e, j'ai transformé une trottinette en fer : j'y ai ajouté un siège en bois avec de la mousse, et un carter souple pour la contenir. Elle a aussi eu des clignotants, et même un toit pendant un temps.",
-    "role": "Je suis parti d'une trottinette en fer. J'y ai fixé un siège en bois, garni de mousse, et j'ai fabriqué un carter souple pour que la mousse reste en place. J'ai ensuite ajouté des clignotants, et pendant un temps un toit. À compléter : où j'ai trouvé la trottinette (déchetterie ?), comment j'ai conçu et fixé chaque ajout, avec quels outils, et si j'ai eu de l'aide. Photo à ajouter.",
+    "role": "Je suis parti d'une grande trottinette en fer, non électrique. Ses roues étaient comme des roues de vélo en plus petit (20 à 30 cm de diamètre, pneus gonflés). La tige filetée de l'axe arrière était un peu plus longue que nécessaire : j'ai pu y fixer, de chaque côté de la roue, un montant vertical en bois, les deux principaux supports du siège. Je les avais percés d'un trou lamé pour loger la tête de vis, sinon la place manquait. Les montants étaient en liaison pivot autour de l'axe. Pour bloquer ce dernier mouvement, j'ai ajouté un appui ponctuel : une petite plaque métallique pré-percée, juste devant la roue et inclinée à environ 45°, qui sert aussi à fixer le plancher en plastique. J'y ai vissé un troisième morceau de bois. Le siège reposait donc sur trois pieds : un de chaque côté de la roue, et un incliné. Il y a eu ensuite une mousse et un carter souple pour la tenir, des clignotants, et pendant un temps un toit. Photo à ajouter.",
     "reflection": "À compléter : ce que j'en retiens, et ce que je ferais autrement aujourd'hui.",
     "competencies": [
       "C2",
@@ -1005,8 +1007,8 @@
       "Je l'ai fait évoluer vers deux microcontrôleurs : une ESP32-S3 s'occupe du flux vidéo, une ESP32-S3 Mini commande les moteurs. Cette séparation évite que le pilotage des moteurs perturbe la vidéo. Il a fallu choisir des broches compatibles avec la carte SD et surveiller l'alimentation, car les moteurs provoquaient des chutes de tension.",
       "Côté logiciel, les tâches sont réparties sur les deux cœurs de l'ESP32 et synchronisées par un verrou (mutex). J'ai aussi corrigé des erreurs d'allocation mémoire (malloc failed) qui apparaissaient avec le flux vidéo. Une interface web légère permet de piloter la caméra (panoramique, inclinaison, zoom) et de régler le capteur."
     ],
-    "role": "J'ai conçu l'ensemble : le montage matériel dans le boîtier, la séparation en deux cartes, le programme et l'interface web. À compléter : ce qui est encore perfectible, avec ou sans aide.",
-    "reflection": "Les problèmes les plus instructifs étaient des problèmes de ressources : mémoire, alimentation, temps partagé entre vidéo et moteurs. Cela m'a appris à séparer les rôles plutôt qu'à tout empiler sur une seule carte. À compléter : ce que je referais autrement.",
+    "role": "J'ai conçu l'ensemble : le montage matériel dans le boîtier, la séparation en deux cartes, le programme et l'interface web. Elle est déjà bien avancée et peut sembler finie, mais en réalité il faudrait la reprendre complètement.",
+    "reflection": "Les problèmes les plus instructifs étaient des problèmes de ressources : mémoire, alimentation, temps partagé entre vidéo et moteurs. Cela m'a appris à séparer les rôles plutôt qu'à tout empiler sur une seule carte. Si c'était à refaire, je la reprendrais entièrement.",
     "competencies": [
       "C2",
       "C3"
