@@ -773,8 +773,8 @@
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'une centrale vapeur Bosch Sensixx",
     "summary": "Ma centrale vapeur Bosch Sensixx B22L ne marchait plus. Je l'ai ouverte et j'ai trouvé la panne : la valve qui redirige l'eau entre la cuve et le trop-plein vers la réserve, placée après la pompe, était défaillante. Il y avait aussi de la boue dans un filtre.",
-    "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. La pièce en panne était le clapet placé à la sortie de la pompe. Il dirige l'eau soit vers la cuve qui chauffe, soit, quand la pression est trop forte, vers la réserve d'eau, au lieu de continuer à pousser de l'eau dans la cuve. Un filtre était aussi encrassé par de la boue. À compléter : si la pièce a été remplacée ou nettoyée, et si l'appareil marche à nouveau.",
-    "reflection": "À compléter : ce que cette réparation m'a appris, difficultés rencontrées.",
+    "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. La pièce en panne était le clapet placé à la sortie de la pompe. Il dirige l'eau soit vers la cuve qui chauffe, soit, quand la pression est trop forte, vers la réserve d'eau, au lieu de continuer à pousser de l'eau dans la cuve. Un filtre était aussi encrassé par de la boue. J'ai nettoyé le clapet, et l'appareil fonctionne depuis, mais par intermittence : la réparation n'est qu'à moitié réussie.",
+    "reflection": "Une réparation à moitié réussie : une fois nettoyé, le clapet fonctionnait plus ou moins. À compléter : ce que cette réparation m'a appris.",
     "competencies": [
       "C1",
       "C4"
