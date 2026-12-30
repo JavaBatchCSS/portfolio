@@ -390,8 +390,8 @@
     "ue": "BUT 1 GMP",
     "context": "TP de fabrication : tôlerie",
     "title": "Maquette d'avion en tôle : découpe, gravure et pliage",
-    "summary": "Un avion en tôle : les pièces sont découpées et gravées (« IUT », « GMP », « Toulouse »), pliées à la plieuse puis montées sur un socle, en tôle aussi.",
-    "role": "TP par groupes de quatre. La partie théorique s'est faite ensemble, mais chacun a fabriqué son propre avion. J'ai réalisé le pliage de l'empennage, repéré l'erreur de butée et expliqué la correction à mes camarades.",
+    "summary": "Un avion en tôle découpée, gravée et pliée, monté sur son socle.",
+    "role": "TP par groupes de quatre, chacun fabriquant son avion. J'ai plié mon empennage, repéré l'erreur et expliqué la correction.",
     "competencies": [
       "C2",
       "C3"
@@ -413,14 +413,31 @@
     },
     "docs": [],
     "link": "but-avion-tole.html",
-    "reflection": "Je me suis fié à une butée sans vérifier que c'était la bonne : un décalage de 2 mm a suffi à plier au mauvais endroit. Je vérifie désormais l'appui avant de plier.",
+    "reflection": "Je vérifie désormais l'appui avant de plier.",
     "domain": "but",
     "theme": "fabriquer",
-    "summary_long": [
-      "Un avion en tôle : les pièces sont découpées et gravées (« IUT », « GMP », « Toulouse »), pliées à la plieuse puis montées sur un socle, en tôle aussi.",
-      "Pour plier l'empennage, je me suis calé contre les butées de la machine, qui se règlent automatiquement, comme prévu. Mais j'ai pris appui sur une butée qui n'en était pas une. J'étais donc très légèrement décalé, et le pli s'est fait à l'extrémité de la plieuse, à un endroit où il n'aurait pas dû y en avoir un. La tôle s'est gondolée.",
-      "Heureusement, le défaut ne touchait que 2 mm. J'ai pu redresser à la main puis à la pince, et ça se voit à peine : il reste une toute petite encoche arrondie sur l'empennage. Comme elle est symétrique, le résultat est plutôt joli.",
-      "Pour les autres pièces de la série, j'ai prévenu mes camarades du problème et je leur ai montré comment se décaler de 2 mm au calage pour l'éviter."
+    "parties": [
+      {
+        "titre": "La pièce",
+        "texte": [
+          "Des pièces découpées et gravées, pliées à la plieuse, puis montées sur un socle."
+        ],
+        "images": [
+          "but-avion-1",
+          "but-avion-2",
+          "but-avion-3"
+        ]
+      },
+      {
+        "titre": "L'erreur de pliage",
+        "texte": [
+          "Pour l'empennage, j'ai pris appui sur une butée qui n'en était pas une : le pli s'est fait 2 mm à côté et la tôle s'est gondolée.",
+          "J'ai redressé à la main puis à la pince ; il reste une petite encoche symétrique. J'ai montré à mes camarades comment l'éviter."
+        ],
+        "images": [
+          "but-plieuse"
+        ]
+      }
     ]
   },
   {
@@ -556,8 +573,8 @@
     "ue": "BUT 1 GMP",
     "context": "SAÉ 1.3 · Équipe de quatre",
     "title": "SAÉ 1.3 : profil d'aile NACA 23015, de la conception à la soufflerie",
-    "summary": "Un profil d'aile NACA 23015 en balsa, de bout en bout : points du profil sous Excel, nervures et gabarit de ponçage modélisés sous Catia, découpe et gravure au laser, puis mesures de portance en soufflerie, comparées à la théorie.",
-    "role": "J'ai participé à toutes les étapes, en compensant des absences dans l'équipe (d'après mon compte rendu personnel).",
+    "summary": "Un profil d'aile NACA 23015 en balsa, du calcul des points jusqu'aux mesures en soufflerie.",
+    "role": "Première SAÉ. J'ai participé à toutes les étapes, en compensant des absences dans l'équipe (d'après mon compte rendu personnel).",
     "competencies": [
       "C2",
       "C3",
@@ -581,13 +598,32 @@
     },
     "docs": [],
     "link": "but-aile-bois.html",
-    "reflection": "J'aurais dû laisser plus de place aux autres pour qu'ils s'approprient la SAÉ. La chaîne numérique (Excel, Catia, Inkscape, logiciel de soufflerie) n'a pas été continue : un seul logiciel aurait pu suffire, mais nous découvrions Catia.",
+    "reflection": "J'aurais dû laisser plus de place aux autres. La chaîne numérique n'était pas continue : nous découvrions Catia.",
     "domain": "but",
-    "summary_long": [
-      "C'était ma première SAÉ, et elle m'a fait découvrir beaucoup de choses : la modélisation sous Catia des longerons et des ailes, la découpe laser des longerons en balsa, puis le collage d'une enveloppe de balsa autour pour former le profil de l'aile. Il a fallu poncer le bord d'attaque, d'abord un petit ressaut en bois, en respectant le profil NACA 23015. Les caractéristiques du profil ont ensuite été testées en soufflerie, pour mesurer l'écart avec la réalité.",
-      "Résultats mesurés : décrochage à 14°, comme la théorie ; portance maximale mesurée 0,80 contre 1,21 en théorie 2D, un écart que l'équipe explique par les tourbillons marginaux d'une aile courte, et par la vitesse à corriger en cours d'essai. Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %."
-    ],
-    "theme": "analyser"
+    "theme": "analyser",
+    "parties": [
+      {
+        "titre": "Fabriquer le profil",
+        "texte": [
+          "Points du profil sous Excel, nervures et gabarit sous Catia, découpe laser dans le balsa, enveloppe collée puis ponçage du bord d'attaque."
+        ],
+        "images": [
+          "but-aile-1",
+          "but-aile-2",
+          "but-aile-3"
+        ]
+      },
+      {
+        "titre": "En soufflerie",
+        "texte": [
+          "Décrochage à 14°, comme la théorie. Portance maximale 0,80 contre 1,21 en théorie 2D : l'équipe l'explique par les tourbillons d'une aile courte et la vitesse à corriger.",
+          "Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %."
+        ],
+        "images": [
+          "but-labo-soufflerie"
+        ]
+      }
+    ]
   },
   {
     "id": "but-electronique-embarquee",
@@ -779,8 +815,8 @@
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'une centrale vapeur Bosch Sensixx",
     "summary": "Ma centrale vapeur Bosch Sensixx B22L ne marchait plus. Je l'ai ouverte et j'ai trouvé la panne : la valve qui redirige l'eau entre la cuve et le trop-plein vers la réserve, placée après la pompe, était défaillante. Il y avait aussi de la boue dans un filtre.",
-    "role": "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles. J'ai testé les composants séparément : la pompe démontée, qui fonctionnait, puis les tuyaux, que j'ai vérifiés en soufflant dedans. Puis j'ai testé par groupes de pièces : la pompe seule marchait, mais avec le clapet placé à sa sortie, elle était défaillante. Ce clapet dirige l'eau soit vers la cuve qui chauffe, soit, quand la pression est trop forte, vers la réserve d'eau, au lieu de continuer à pousser de l'eau dans la cuve. Un filtre était aussi encrassé par de la boue. J'ai nettoyé le clapet. L'appareil est depuis plus ou moins réparé : on peut s'en servir, mais le clapet n'envoie parfois pas assez d'eau dans la cuve. Il faut alors amorcer la pompe avec de l'eau, sinon elle pompe pendant une demi-heure sans rien envoyer.",
-    "reflection": "Quand on ouvre un appareil, il faut d'abord comprendre comment fonctionne l'ensemble pour repérer où est le problème, puis tester les composants séparément, puis par groupes de pièces. C'est ainsi que j'ai vu que la pompe seule marchait et que le clapet posait problème. Cette réparation m'a aussi servi de TP un jour où l'IUT était bloqué et où mon TP de l'après-midi a été annulé : je l'ai fait chez moi.",
+    "role": "Réparation faite seul, chez moi, un jour où mon TP était annulé.",
+    "reflection": "Comprendre l'ensemble, puis tester les composants séparément, puis ensemble : c'est ce qui m'a fait trouver le clapet.",
     "competencies": [
       "C1",
       "C4"
@@ -798,7 +834,33 @@
     },
     "docs": [],
     "theme": "analyser",
-    "link": "but-centrale-vapeur.html"
+    "link": "but-centrale-vapeur.html",
+    "parties": [
+      {
+        "titre": "Ouvrir et tester",
+        "texte": [
+          "J'ai démonté jusqu'à la chaudière et monté un circuit de test avec des pinces crocodiles. J'ai testé les composants un par un, puis par groupes."
+        ],
+        "images": [
+          "but-vapeur-dessus",
+          "but-vapeur-evier"
+        ]
+      },
+      {
+        "titre": "La panne",
+        "texte": [
+          "La pompe seule marchait, pas avec le clapet placé à sa sortie, qui dirige l'eau vers la chaudière ou vers la réserve. Un filtre était aussi encrassé de boue."
+        ],
+        "images": []
+      },
+      {
+        "titre": "Le résultat",
+        "texte": [
+          "Clapet nettoyé, l'appareil ressert, mais il faut parfois amorcer la pompe."
+        ],
+        "images": []
+      }
+    ]
   },
   {
     "id": "stage-fldi",
@@ -808,9 +870,9 @@
     "domain": "perso",
     "context": "Stage d'observation de 3e chez FLDI, La Force (Aude)",
     "title": "Stage de 3e chez FLDI : bureau d'études et essais en champ",
-    "summary": "Mon stage de 3e chez FLDI, une entreprise qui conçoit et fabrique des machines spéciales pour l'agriculture et l'industrie, a orienté mon parcours vers le GMP. J'y ai modélisé un bureau pour supporter la nouvelle imprimante 3D du bureau d'études, puis une réserve d'azote pour un circuit hydraulique. J'ai aussi parcouru tout l'atelier et participé à des essais en champ de machines inventées par l'entreprise : prototypage, correctifs, innovations.",
-    "role": "J'ai modélisé en 3D un bureau pour le bureau d'études, destiné à supporter leur nouvelle imprimante 3D, et une réserve d'azote pour un circuit hydraulique. Le stage m'a fait traverser tout l'atelier et toute l'entreprise, et j'ai participé à des essais en champ des machines que l'entreprise invente.",
-    "reflection": "Un des ingénieurs du bureau d'études m'a dit qu'il avait lui-même fait un BUT Génie mécanique et productique. C'est ce qui m'a donné envie de suivre cette voie, en plus de ce que j'ai vu à l'atelier et sur le terrain.",
+    "summary": "Mon stage de 3e chez FLDI, qui conçoit et fabrique des machines spéciales pour l'agriculture et l'industrie, a orienté mon parcours vers le GMP.",
+    "role": "Modélisation 3D au bureau d'études et participation aux essais.",
+    "reflection": "Un ingénieur du bureau d'études m'a dit avoir fait un BUT GMP. C'est ce qui m'a donné envie de suivre cette voie.",
     "competencies": [
       "C2",
       "C3",
@@ -824,7 +886,21 @@
     "docs": [],
     "link": "stage-fldi.html",
     "theme": "concevoir",
-    "extra_html": "<h2>L'entreprise</h2>\n<div class=\"company\"><img src=\"assets/img/logo-fldi.webp\" width=\"254\" height=\"90\" alt=\"FLDI Groupe\"><p>FLDI conçoit, fabrique et vend des machines spéciales, réalisées sur mesure à partir d'un plan ou d'un cahier des charges : prototypes, petites séries, installation sur place, formation des utilisateurs et maintenance. Elle travaille pour l'industrie, l'agriculture et la viticulture, l'agroalimentaire et les collectivités. Elle est installée à La Force, dans l'Aude, et son site officiel est <a href=\"https://www.groupe-fldi.com/\">groupe-fldi.com</a>.</p></div>\n<p>Parmi ses machines, on trouve une récolteuse d'ombelles d'oignon (de 1 à 6 rangs, jusqu'à 8 hectares par jour), une ligne de séchage, de cassage et de calibrage de fruits à coque, et une tailleuse de vigne.</p>\n<h3>Photos sur le site de l'entreprise</h3>\n<ul class=\"plain-links\">\n<li><a href=\"https://www.groupe-fldi.com/img/recolteuse-a-oignon-lapeyre-fldi3.jpg\">La récolteuse d'ombelles d'oignon</a></li>\n<li><a href=\"https://www.groupe-fldi.com/images/produits/16-0300v-ligne-cassage-amande-sl3.jpg\">La ligne de séchage et de cassage de fruits à coque</a></li>\n<li><a href=\"https://www.groupe-fldi.com/images/produits/13-3300v-tailleuse-de-vigne-fldi.jpg\">La tailleuse de vigne</a></li>\n<li><a href=\"https://www.groupe-fldi.com/img/slider/661-1400v-416-6-decoupe-laser-plasma-fldi.jpg\">L'atelier : découpe laser et plasma</a></li>\n<li><a href=\"https://www.groupe-fldi.com/nos-machines/\">Toutes leurs machines</a></li>\n</ul>\n<p class=\"note\">Logo et photos © Groupe FLDI, tous droits réservés. Je reproduis le logo seulement pour identifier l'entreprise ; les photos restent sur son site, je ne fais que renvoyer vers elles.</p>"
+    "parties": [
+      {
+        "titre": "Ce que j'y ai fait",
+        "texte": [
+          "J'ai modélisé un bureau pour leur nouvelle imprimante 3D, puis une réserve d'azote pour un circuit hydraulique. J'ai parcouru tout l'atelier et participé à des essais en champ."
+        ],
+        "images": []
+      },
+      {
+        "titre": "",
+        "texte": [],
+        "images": [],
+        "html": "<h2>L'entreprise</h2>\n<div class=\"company\"><img src=\"assets/img/logo-fldi.webp\" width=\"254\" height=\"90\" alt=\"FLDI Groupe\"><p>FLDI conçoit, fabrique et vend des machines spéciales, réalisées sur mesure à partir d'un plan ou d'un cahier des charges : prototypes, petites séries, installation sur place, formation des utilisateurs et maintenance. Elle travaille pour l'industrie, l'agriculture et la viticulture, l'agroalimentaire et les collectivités. Elle est installée à La Force, dans l'Aude, et son site officiel est <a href=\"https://www.groupe-fldi.com/\">groupe-fldi.com</a>.</p></div>\n<p>Parmi ses machines, on trouve une récolteuse d'ombelles d'oignon (de 1 à 6 rangs, jusqu'à 8 hectares par jour), une ligne de séchage, de cassage et de calibrage de fruits à coque, et une tailleuse de vigne.</p>\n<h3>Photos sur le site de l'entreprise</h3>\n<ul class=\"plain-links\">\n<li><a href=\"https://www.groupe-fldi.com/img/recolteuse-a-oignon-lapeyre-fldi3.jpg\">La récolteuse d'ombelles d'oignon</a></li>\n<li><a href=\"https://www.groupe-fldi.com/images/produits/16-0300v-ligne-cassage-amande-sl3.jpg\">La ligne de séchage et de cassage de fruits à coque</a></li>\n<li><a href=\"https://www.groupe-fldi.com/images/produits/13-3300v-tailleuse-de-vigne-fldi.jpg\">La tailleuse de vigne</a></li>\n<li><a href=\"https://www.groupe-fldi.com/img/slider/661-1400v-416-6-decoupe-laser-plasma-fldi.jpg\">L'atelier : découpe laser et plasma</a></li>\n<li><a href=\"https://www.groupe-fldi.com/nos-machines/\">Toutes leurs machines</a></li>\n</ul>\n<p class=\"note\">Logo et photos © Groupe FLDI, tous droits réservés. Je reproduis le logo seulement pour identifier l'entreprise ; les photos restent sur son site, je ne fais que renvoyer vers elles.</p>"
+      }
+    ]
   },
   {
     "id": "volet-roulant-esp32",
@@ -835,15 +911,8 @@
     "context": "Projet personnel · Dépannage et refonte de la commande d'un volet roulant Somfy",
     "title": "Volet roulant : une carte ESP32 à la place de la commande Somfy",
     "summary": "L'électronique d'un volet roulant Somfy était en panne. Je l'ai remplacée par une carte ESP32-S3 avec un récepteur radio et des relais, en gardant le moteur d'origine et en écrivant un nouveau logiciel pour que les télécommandes d'origine marchent toujours.",
-    "summary_long": [
-      "Je voulais garder le moteur tubulaire 230 V et ses fins de course mécaniques, et ne changer que la commande. Le module est construit autour d'un ESP32-S3 Mini, d'un récepteur radio CC1101 (433,42 MHz) et d'une carte relais. Il doit rester compatible avec la télécommande Somfy Telis 1 RTS qu'on utilisait déjà, et il ajoute un contrôle par le réseau pour la domotique.",
-      "Première étape, la radio. J'ai capté et analysé les signaux de la télécommande pour décoder le protocole Somfy RTS : l'adresse de la télécommande, la commande (monter, descendre, stop, programmation) et le code tournant, qui change à chaque appui. Ce code est gardé en mémoire non volatile, pour que le module le retrouve après une coupure de courant. L'appairage se fait avec un bouton virtuel.",
-      "Deuxième étape, le câblage. Ma carte réunissait en un seul bloc le lecteur microSD et le CC1101, et plusieurs broches de l'ESP32-S3 n'étaient pas utilisables. J'ai donc adapté tout le brochage à ce matériel figé, et alimenté le CC1101 depuis une broche de l'ESP32. Cela permet aussi de le redémarrer par logiciel s'il se bloque.",
-      "Troisième étape, la puissance. Avec deux relais indépendants, un bug au démarrage aurait pu alimenter la montée et la descente en même temps et détruire le moteur. Dans un moteur de volet, un condensateur relie les deux enroulements : quand l'un est alimenté, une tension élevée apparaît sur l'autre fil. J'ai donc changé de schéma : un premier relais marche-arrêt, puis un second qui choisit le sens. Il est ainsi physiquement impossible d'alimenter les deux sens, et le premier relais coupe tout à l'arrêt.",
-      "Le vrai problème est venu ensuite. À vide, tout marchait. Avec le moteur branché, l'ESP32 se figeait, le bus SPI se bloquait et la carte redémarrait, toujours au moment où le moteur s'arrêtait. Le moteur est une charge inductive : quand le relais s'ouvre, la coupure brutale du courant crée une surtension et un arc entre les contacts, et le bruit gagne la radio et l'ESP32. J'ai posé des filtres RC (snubbers) sur les contacts, séparé l'alimentation des bobines de relais de celle de la logique, réparti les tâches sur les deux cœurs de l'ESP32, filtré les interruptions de la radio et ajouté un court temps d'attente juste après chaque commutation. Si le SPI se désynchronise malgré tout, le CC1101 est réinitialisé."
-    ],
-    "role": "Je l'ai fait seul, avec l'aide d'une IA pour la recherche de solutions et l'écriture du code. Le volet fonctionne aujourd'hui. Il reste un défaut : il faut parfois appuyer deux fois sur le bouton de la télécommande avant qu'il réagisse. Je n'ai pas réussi à identifier la cause. Je pense que les ESP32-S3 Mini sont des cartes grand public très bon marché, sans protection ni isolation électromagnétique : les moindres parasites peuvent les gêner. D'autant que tout le système est logé dans le tube du moteur, avec le moteur lui-même, comme sur la carte d'origine.",
-    "reflection": "Concevoir un système télécommandé à côté d'un moteur qui émet des parasites s'est révélé moins simple que prévu. L'IA m'a été bien utile, mais elle s'est pas mal trompée au début : il a fallu garder assez d'esprit critique pour détecter ses erreurs.",
+    "role": "Je l'ai fait seul, avec une IA pour chercher des solutions et écrire le code. Le volet fonctionne, mais il faut parfois appuyer deux fois sur la télécommande, et je n'ai pas trouvé pourquoi.",
+    "reflection": "Commander un système à côté d'un moteur qui émet des parasites est moins simple que prévu. L'IA s'est pas mal trompée au début : il fallait repérer ses erreurs.",
     "competencies": [
       "C1",
       "C2",
@@ -876,8 +945,56 @@
     "docs": [],
     "link": "volet-roulant-esp32.html",
     "theme": "numerique",
-    "extra_html": "<h3>Le logiciel</h3><p>Le programme (version 6.4) tourne sur l'ESP32-S3. Le décodage de la radio se fait sur un cœur, à partir des impulsions captées par le CC1101, pour que l'autre cœur reste libre de piloter les relais. Chaque trame reçue est vérifiée (somme de contrôle), puis comparée au code tournant déjà vu pour cette télécommande : un doublon ou un code trop en avance est refusé, ce qui empêche de rejouer une trame enregistrée.</p><p>Côté sécurité, le moteur ne peut jamais être alimenté dans les deux sens à la fois, les fins de course matériels coupent le mouvement, et un délai maximal de 60 secondes arrête le moteur s'il ne s'arrête pas de lui-même. Après chaque arrêt, la radio est ignorée pendant 200 ms pour ne pas capter le bruit du relais. L'appairage d'une nouvelle télécommande se fait avec un bouton sur la carte ; un appui de plus de 8 secondes efface tout.</p><p class=\"links\"><a href=\"assets/docs/somfy-rts-volet-v6-4.ino\" download>Télécharger le programme (.ino)</a></p>",
-    "nav": "service-informatique.html"
+    "nav": "service-informatique.html",
+    "parties": [
+      {
+        "titre": "Le besoin",
+        "texte": [
+          "Garder le moteur 230 V et ses fins de course, ne changer que la commande : un ESP32-S3 Mini, un récepteur radio CC1101 (433,42 MHz) et des relais. La télécommande Somfy d'origine doit toujours marcher, avec en plus un contrôle par le réseau."
+        ],
+        "images": [
+          "volet-caisson",
+          "volet-depose",
+          "volet-moteur"
+        ]
+      },
+      {
+        "titre": "La radio",
+        "texte": [
+          "J'ai capté et décodé le protocole Somfy RTS : adresse, commande et code tournant, gardé en mémoire pour survivre à une coupure de courant."
+        ],
+        "images": []
+      },
+      {
+        "titre": "Le câblage et les relais",
+        "texte": [
+          "J'ai adapté le brochage à ma carte, où plusieurs broches étaient inutilisables.",
+          "Un premier relais fait marche-arrêt, un second choisit le sens : il est physiquement impossible d'alimenter montée et descente en même temps."
+        ],
+        "images": [
+          "volet-cartes",
+          "volet-cartes-2",
+          "volet-cartes-3"
+        ]
+      },
+      {
+        "titre": "Les parasites",
+        "texte": [
+          "Moteur branché, l'ESP32 se figeait à chaque arrêt : la coupure du courant créait une surtension et un arc entre les contacts.",
+          "J'ai posé des filtres RC sur les contacts, séparé l'alimentation des bobines, réparti les tâches sur les deux cœurs et ajouté une courte attente après chaque commutation."
+        ],
+        "images": [
+          "volet-test-1",
+          "volet-test-2"
+        ]
+      },
+      {
+        "titre": "",
+        "texte": [],
+        "images": [],
+        "html": "<h3>Le logiciel</h3><p>Le programme (version 6.4) tourne sur l'ESP32-S3. Le décodage de la radio se fait sur un cœur, à partir des impulsions captées par le CC1101, pour que l'autre cœur reste libre de piloter les relais. Chaque trame reçue est vérifiée (somme de contrôle), puis comparée au code tournant déjà vu pour cette télécommande : un doublon ou un code trop en avance est refusé, ce qui empêche de rejouer une trame enregistrée.</p><p>Côté sécurité, le moteur ne peut jamais être alimenté dans les deux sens à la fois, les fins de course matériels coupent le mouvement, et un délai maximal de 60 secondes arrête le moteur s'il ne s'arrête pas de lui-même. Après chaque arrêt, la radio est ignorée pendant 200 ms pour ne pas capter le bruit du relais. L'appairage d'une nouvelle télécommande se fait avec un bouton sur la carte ; un appui de plus de 8 secondes efface tout.</p><p class=\"links\"><a href=\"assets/docs/somfy-rts-volet-v6-4.ino\" download>Télécharger le programme (.ino)</a></p>"
+      }
+    ]
   },
   {
     "id": "lave-vaisselle-2018",
@@ -911,8 +1028,8 @@
     "domain": "perso",
     "context": "Projet personnel · Conception et réalisation d'un véhicule modifié",
     "title": "Une trottinette modifiée : siège en bois, clignotants et toit",
-    "summary": "Du primaire à la 5e, j'ai transformé une trottinette en fer : j'y ai ajouté un siège en bois avec de la mousse, et un carter souple pour la contenir. Elle a aussi eu des clignotants, et même un toit pendant un temps.",
-    "role": "Je suis parti d'une grande trottinette en fer, non électrique. Ses roues étaient comme des roues de vélo en plus petit (20 à 30 cm de diamètre, pneus gonflés). La tige filetée de l'axe arrière était un peu plus longue que nécessaire : j'ai pu y fixer, de chaque côté de la roue, un montant vertical en bois, les deux principaux supports du siège. Je les avais percés d'un trou lamé pour loger la tête de vis, sinon la place manquait. Les montants étaient en liaison pivot autour de l'axe. Pour bloquer ce dernier mouvement, j'ai ajouté un appui ponctuel : une petite plaque métallique pré-percée, juste devant la roue et inclinée à environ 45°, qui sert aussi à fixer le plancher en plastique. J'y ai vissé un troisième morceau de bois. Le siège reposait donc sur trois pieds : un de chaque côté de la roue, et un incliné. Il y a eu ensuite une mousse et un carter souple pour la tenir, des clignotants, et pendant un temps un toit. Je l'utilisais beaucoup à l'école, sur les grandes pistes goudronnées. C'était alors la mode d'avoir un engin roulant : la plupart des élèves avaient des trottinettes, des waves ou des rollers du commerce, et la mienne faisait rigolo au milieu. Photo à ajouter.",
+    "summary": "Du primaire à la 5e, j'ai ajouté à une trottinette en fer un siège en bois, des clignotants et même un toit.",
+    "role": "Conception et réalisation seul, du primaire à la 5e.",
     "reflection": "J'ai passé moins de temps à la concevoir qu'à la réaliser.",
     "competencies": [
       "C2",
@@ -925,7 +1042,31 @@
     "alt": {},
     "docs": [],
     "theme": "concevoir",
-    "link": "trottinette-modifiee.html"
+    "link": "trottinette-modifiee.html",
+    "parties": [
+      {
+        "titre": "La base",
+        "texte": [
+          "Une grande trottinette en fer, non électrique, à roues gonflables de 20 à 30 cm."
+        ],
+        "images": []
+      },
+      {
+        "titre": "Le siège",
+        "texte": [
+          "Deux montants en bois percés d'un trou lamé sont fixés sur l'axe arrière, de chaque côté de la roue, en liaison pivot.",
+          "Pour bloquer ce mouvement, une plaque métallique inclinée à 45° porte un troisième appui et le plancher."
+        ],
+        "images": []
+      },
+      {
+        "titre": "À l'usage",
+        "texte": [
+          "Mousse, carter souple, clignotants, et un toit pendant un temps. À l'école, parmi les trottinettes du commerce, la mienne faisait rigolo. Photo à ajouter."
+        ],
+        "images": []
+      }
+    ]
   },
   {
     "id": "taille-tenons",
@@ -936,8 +1077,8 @@
     "context": "Projet personnel pour les camps · Machine à tailler les tenons",
     "title": "Un taille-tenons manuel, comme un gros taille-crayon",
     "summary": "En 2023, j'ai conçu et fabriqué une machine pour tailler les tenons sans hachette ni ciseau à bois. Elle fonctionnait comme un gros taille-crayon. Elle n'a pas marché, mais j'ai compris pourquoi.",
-    "role": "J'ai dessiné les plans et fabriqué le modèle réel. La lame était un simple fer plat en acier, taillé et affûté.",
-    "reflection": "Le modèle n'a pas fonctionné, pour trois raisons. La lame coupait mal, et ses angles n'avaient pas été réglés assez précisément. Les efforts en jeu étaient sans commune mesure avec ceux d'un taille-crayon, qu'on tient et qu'on serre d'une main : ici, il aurait fallu que quelqu'un maintienne le bois pendant qu'on tournait la machine. Et c'est peu pratique sur des perches de 4 mètres ou plus. Même si elle avait marché, je me demande aujourd'hui si elle aurait fait gagner du temps. C'est un échec instructif : un dimensionnement mal estimé, et une solution qui n'était pas adaptée au besoin.",
+    "role": "J'ai dessiné les plans et fabriqué le modèle réel.",
+    "reflection": "Un échec instructif : un dimensionnement mal estimé, et une solution mal adaptée au besoin.",
     "competencies": [
       "C1",
       "C2",
@@ -963,12 +1104,41 @@
     "link": "taille-tenons.html",
     "page": true,
     "hub": "scout",
-    "summary_long": [
-      "L'idée : tailler un tenon sans hachette ni ciseau à bois, avec une machine qui marche comme un gros taille-crayon. Un cône reçoit la perche, une lame tourne autour, et des rouleaux la maintiennent. Les manches servent à faire tourner la machine ; une vis de serrage règle la prise.",
-      "J'en ai dessiné trois versions. La troisième, datée de janvier 2024, pèse environ 4 kg d'après mon estimation. Elle a demandé de la découpe, de l'usinage, du perçage, du formage, de la reprise d'usinage, de la soudure et un montage : un vrai petit projet de fabrication.",
-      "Le modèle 3D présenté ici n'est pas celui d'origine : je l'ai refait l'an dernier, dans une version plus propre et plus professionnelle. L'original n'existe plus. Les plans cotés et de présentation sont ceux de la version 3."
-    ],
-    "extra_html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"taille-tenon\">Taille-tenon n°3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "parties": [
+      {
+        "titre": "L'idée",
+        "texte": [
+          "Tailler un tenon sans hachette ni ciseau : un cône reçoit la perche, une lame tourne autour, des rouleaux la maintiennent."
+        ],
+        "images": [
+          "taille-tenon-3d"
+        ]
+      },
+      {
+        "titre": "La version 3",
+        "texte": [
+          "Environ 4 kg, datée de janvier 2024 : découpe, usinage, perçage, formage et soudure.",
+          "Le modèle 3D est refait après coup, l'original n'existe plus."
+        ],
+        "images": [
+          "taille-tenon-presentation",
+          "taille-tenon-dimensions"
+        ]
+      },
+      {
+        "titre": "Pourquoi ça n'a pas marché",
+        "texte": [
+          "La lame, un fer plat affûté, coupait mal : ses angles n'étaient pas assez réglés. Les efforts n'avaient rien à voir avec ceux d'un taille-crayon, il aurait fallu quelqu'un pour tenir le bois. Et c'est peu pratique sur des perches de 4 m."
+        ],
+        "images": []
+      },
+      {
+        "titre": "",
+        "texte": [],
+        "images": [],
+        "html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"taille-tenon\">Taille-tenon n°3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+      }
+    ]
   },
   {
     "id": "entretien-materiel",
@@ -1006,15 +1176,8 @@
     "context": "Projet personnel · Électronique embarquée",
     "title": "Caméra motorisée : une carte ESP32-S3 dans un boîtier de caméra orientable",
     "summary": "J'ai ouvert une caméra de surveillance motorisée et j'y ai logé une carte ESP32-S3 avec une mini-caméra OV3660, fixée sur une plaquette de bois. Les moteurs pas à pas du boîtier servent à orienter l'ensemble.",
-    "summary_long": [
-      "À l'intérieur du boîtier, on trouve deux petites cartes de commande vertes, reliées à la main par un faisceau de fils soudés, et un moteur pas à pas de 5 V.",
-      "Dans la tête, la carte ESP32-S3 est fixée sur une plaquette de contreplaqué, calée par de la mousse et serrée par deux colliers. La mini-caméra OV3660 est reliée par une nappe, et la carte reste accessible par ses ports USB-C.",
-      "Le projet est une caméra orientable sur deux axes, panoramique et inclinaison, avec des moteurs pas à pas du type 28BYJ-48 et leurs cartes de commande. Des capteurs de fin de course servent à recaler les positions à chaque démarrage.",
-      "Je l'ai fait évoluer vers deux microcontrôleurs : une ESP32-S3 s'occupe du flux vidéo, une ESP32-S3 Mini commande les moteurs. Cette séparation évite que le pilotage des moteurs perturbe la vidéo. Il a fallu choisir des broches compatibles avec la carte SD et surveiller l'alimentation, car les moteurs provoquaient des chutes de tension.",
-      "Côté logiciel, les tâches sont réparties sur les deux cœurs de l'ESP32 et synchronisées par un verrou (mutex). J'ai aussi corrigé des erreurs d'allocation mémoire (malloc failed) qui apparaissaient avec le flux vidéo. Une interface web légère permet de piloter la caméra (panoramique, inclinaison, zoom) et de régler le capteur."
-    ],
-    "role": "J'ai conçu l'ensemble : le montage matériel dans le boîtier, la séparation en deux cartes, le programme et l'interface web. Elle est déjà bien avancée et peut sembler finie, mais en réalité il faudrait la reprendre complètement.",
-    "reflection": "Les problèmes les plus instructifs étaient des problèmes de ressources : mémoire, alimentation, temps partagé entre vidéo et moteurs. Cela m'a appris à séparer les rôles plutôt qu'à tout empiler sur une seule carte. Si c'était à refaire, je la reprendrais entièrement.",
+    "role": "J'ai conçu le montage, la séparation en deux cartes, le programme et l'interface. Elle peut sembler finie, mais il faudrait la reprendre entièrement.",
+    "reflection": "Les problèmes les plus instructifs étaient des problèmes de ressources : mémoire, alimentation, temps partagé. J'ai appris à séparer les rôles.",
     "competencies": [
       "C2",
       "C3"
@@ -1033,7 +1196,34 @@
     "docs": [],
     "link": "camera-esp32-s3.html",
     "theme": "numerique",
-    "nav": "service-informatique.html"
+    "nav": "service-informatique.html",
+    "parties": [
+      {
+        "titre": "Le boîtier",
+        "texte": [
+          "Une caméra de surveillance motorisée, orientable sur deux axes : deux cartes de commande, des moteurs pas à pas 28BYJ-48 et des fins de course qui recalent la position au démarrage."
+        ],
+        "images": [
+          "camera-interieur"
+        ]
+      },
+      {
+        "titre": "Deux cartes",
+        "texte": [
+          "Une ESP32-S3 avec une mini-caméra OV3660 s'occupe de la vidéo, une ESP32-S3 Mini commande les moteurs, pour qu'ils ne perturbent pas l'image."
+        ],
+        "images": [
+          "camera-esp32s3"
+        ]
+      },
+      {
+        "titre": "Le logiciel",
+        "texte": [
+          "Tâches réparties sur les deux cœurs, erreurs de mémoire corrigées, et une page web pour piloter la caméra."
+        ],
+        "images": []
+      }
+    ]
   },
   {
     "id": "ecole-chapelle-3d",
@@ -1045,16 +1235,8 @@
     "context": "Chapelle Saint-Michel · Modélisation 3D",
     "title": "Chapelle Saint-Michel : trois versions d'un projet en 3D",
     "summary": "La chapelle Saint-Michel n'a jamais été terminée : seule la voûte existe. J'ai modélisé en 3D son état actuel, puis les versions du projet qui doit la finir, prévu cette année scolaire.",
-    "summary_long": [
-      "Le chantier avait été entrepris par un retraité, et il s'est arrêté à sa mort : seule la voûte avait été construite. Cela fait peut-être quarante ans. On a décidé de reprendre le projet pour avoir quelque chose de plus joli, au lieu d'un bâtiment qui ressemble à un bunker.",
-      "La mission m'a été demandée par le directeur de l'établissement, par l'intermédiaire d'un de ses adjoints. C'était possible parce que l'établissement est petit : quelques centaines d'élèves, tout le monde se connaît, et les professeurs connaissent presque tous les élèves.",
-      "J'ai travaillé avec cet adjoint, qui s'occupait de tous les aspects pratiques, même si ce n'était pas sa fonction officielle. Je lui rendais une version, il me disait ce qu'il fallait mettre à jour ou modifier, et je repartais sur une nouvelle version, jusqu'à en avoir une satisfaisante sous tous les points de vue.",
-      "Il n'y aura pas d'architecte : la chapelle sera reconstruite directement sur ces modèles, qui sont donc le document de travail du chantier. Il n'a pas encore commencé, mais il est inscrit au budget et doit se faire dans le courant de l'année.",
-      "J'ai relevé les dimensions avec un mètre, en mesurant tout ce qui pouvait l'être. Certaines cotes ont été déduites : la voûte a la forme d'un cercle, donc quelques valeurs se calculent à partir des autres. La précision est de l'ordre du centimètre.",
-      "La version 1 est l'état actuel. Contrairement à mes autres projets, je me basais ici sur quelque chose de réel : il fallait donc relever les vraies dimensions et reproduire les formes complexes de la voûte, sans les approximer. Les versions 2 et 3 sont les projets qui en partent. Les modèles sont faits sous FreeCAD, et on peut tourner dans chacun d'eux ci-dessous."
-    ],
-    "role": "J'ai dessiné les trois versions du modèle, en suivant les retours de l'adjoint du directeur à chaque étape.",
-    "reflection": "Modéliser un existant demande plus de rigueur que de dessiner une idée : une cote fausse se retrouverait sur le chantier. Mais il ne faut pas non plus viser une précision qu'on ne peut pas tenir : le projet de reconstruction est pensé pour ne pas dépendre d'une telle précision, et laisse donc de la flexibilité.",
+    "role": "Le directeur m'a confié la mission par l'intermédiaire de son adjoint. J'ai dessiné les trois versions sous FreeCAD.",
+    "reflection": "Modéliser un existant demande plus de rigueur que dessiner une idée. Mais le projet est pensé pour ne pas dépendre d'une précision qu'on ne peut pas tenir.",
     "competencies": [
       "C1",
       "C2"
@@ -1075,7 +1257,41 @@
     "docs": [],
     "link": "ecole-chapelle-3d.html",
     "theme": "concevoir",
-    "extra_html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-chapelle-1\">Version 1, état actuel</option><option value=\"ecole-chapelle-2\">Version 2</option><option value=\"ecole-chapelle-3\">Version 3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "parties": [
+      {
+        "titre": "Le projet",
+        "texte": [
+          "Commencée par un retraité, la chapelle s'est arrêtée à sa mort, il y a peut-être quarante ans : seule la voûte existe. L'établissement veut la finir, au lieu d'un bâtiment qui ressemble à un bunker.",
+          "Il n'y aura pas d'architecte : mes modèles sont le document de travail du chantier, inscrit au budget de l'année."
+        ],
+        "images": [
+          "ecole-chapelle-1"
+        ]
+      },
+      {
+        "titre": "Relever l'existant",
+        "texte": [
+          "J'ai mesuré au mètre tout ce qui pouvait l'être et calculé le reste à partir du cercle de la voûte. Précision : de l'ordre du centimètre."
+        ],
+        "images": []
+      },
+      {
+        "titre": "Les versions",
+        "texte": [
+          "La version 1 est l'état actuel, les versions 2 et 3 sont les projets. L'adjoint du directeur me disait quoi changer, et je repartais sur une nouvelle version."
+        ],
+        "images": [
+          "ecole-chapelle-2",
+          "ecole-chapelle-3"
+        ]
+      },
+      {
+        "titre": "",
+        "texte": [],
+        "images": [],
+        "html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-chapelle-1\">Version 1, état actuel</option><option value=\"ecole-chapelle-2\">Version 2</option><option value=\"ecole-chapelle-3\">Version 3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+      }
+    ]
   },
   {
     "id": "ecole-atelier-3d",
@@ -1087,13 +1303,8 @@
     "context": "Atelier du lycée · Modélisation 3D et plans",
     "title": "Un atelier pour le lycée : quatre versions en 3D et les plans cotés",
     "summary": "J'ai dessiné un bâtiment d'atelier en quatre versions successives, puis je l'ai mis en plan à l'échelle avec cotes pour le présenter.",
-    "summary_long": [
-      "Pour l'atelier, la modélisation sert de pré-travail avant de passer par l'architecte : on arrive avec un projet clair, ce qui évite des modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m de haut.",
-      "Les quatre versions montrent le projet qui évolue. La version 4 a été mise en plan sous FreeCAD (vue globale et plan intérieur, à l'échelle, avec cotes), en janvier 2025.",
-      "Un architecte a repris le projet, mais les travaux sont repoussés : une ligne électrique passe juste au-dessus du terrain, et la société qui gère le réseau doit d'abord la déplacer."
-    ],
-    "role": "Le projet m'a été confié par le directeur, par l'intermédiaire de son adjoint. L'idée et les dimensions étaient déjà arrêtées : on me donnait des croquis papier, et je les refaisais au propre en plan et en 3D, en quatre versions. Le premier jet servait à voir ce qui était faisable et ce que ça donnait. Les premiers plans ont ensuite permis de réfléchir et d'étudier les possibilités. À un moment, pour des raisons financières, nous avons essayé de réduire le bâtiment : rien que la surface de toiture et de dalle béton pèse lourd dans le coût.",
-    "reflection": "Ce travail m'a surtout appris à chercher des économies : réduire la surface de toiture et de dalle béton, optimiser les surfaces. Mon rôle était de mettre au propre une idée déjà définie, pas de la concevoir : j'ai donc surtout appris à rendre des croquis exploitables, avec des plans cotés lisibles. Je ne sais pas trop ce que l'architecte a retenu de mon travail : sans doute l'idée générale. Il a dû modifier quelques points pour respecter des règles de génie civil, qui ne sont pas mon domaine.",
+    "role": "Le directeur m'a confié le projet par son adjoint. L'idée et les dimensions étaient arrêtées : je les ai mises au propre.",
+    "reflection": "J'ai appris à rendre des croquis exploitables et à chercher des économies. L'architecte a sans doute modifié des points de génie civil, qui ne sont pas mon domaine.",
     "competencies": [
       "C1",
       "C2"
@@ -1120,7 +1331,44 @@
     "docs": [],
     "link": "ecole-atelier-3d.html",
     "theme": "concevoir",
-    "extra_html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-atelier-1\">Version 1</option><option value=\"ecole-atelier-2\">Version 2</option><option value=\"ecole-atelier-3\">Version 3</option><option value=\"ecole-atelier-4\">Version 4</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+    "parties": [
+      {
+        "titre": "Préparer avant l'architecte",
+        "texte": [
+          "Arriver avec un projet clair évite des modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m."
+        ],
+        "images": []
+      },
+      {
+        "titre": "Quatre versions",
+        "texte": [
+          "On me donnait des croquis papier, je les refaisais en 3D. Pour des raisons financières, nous avons essayé de réduire le bâtiment : toiture et dalle béton pèsent lourd."
+        ],
+        "images": [
+          "ecole-atelier-1",
+          "ecole-atelier-2",
+          "ecole-atelier-3",
+          "ecole-atelier-4"
+        ]
+      },
+      {
+        "titre": "La mise en plan",
+        "texte": [
+          "En janvier 2025, j'ai mis la version 4 en plan sous FreeCAD, à l'échelle et avec cotes.",
+          "Un architecte a repris le projet. Les travaux attendent le déplacement d'une ligne électrique."
+        ],
+        "images": [
+          "ecole-atelier-plan-vue",
+          "ecole-atelier-plan-interieur"
+        ]
+      },
+      {
+        "titre": "",
+        "texte": [],
+        "images": [],
+        "html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"ecole-atelier-1\">Version 1</option><option value=\"ecole-atelier-2\">Version 2</option><option value=\"ecole-atelier-3\">Version 3</option><option value=\"ecole-atelier-4\">Version 4</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
+      }
+    ]
   },
   {
     "id": "ecole-wc-plan",
@@ -1163,15 +1411,9 @@
     "domain": "perso",
     "context": "Atelier du lycée · Équipe atelier",
     "title": "Souder des tabourets pour le lycée : 297 sur 320",
-    "summary": "Plutôt que d'acheter des tabourets, ce qui coûtait cher, le lycée a acheté des barres de métal déjà découpées au laser, à souder soi-même. Sur 320 tabourets, j'en ai soudé 297.",
-    "summary_long": [
-      "Acheter les tabourets neufs coûtait cher : les fournisseurs de matériel pour collectivités pratiquent des prix élevés. Il revenait moins cher d'acheter la matière première prédécoupée au laser, c'est-à-dire des barres de métal prêtes à assembler, et de les souder nous-mêmes.",
-      "Dans le cadre de l'équipe atelier, j'ai participé à de nombreux chantiers pour le lycée, et celui-ci en fait partie : il a fallu souder environ 300 tabourets. Sur les 320, j'en ai soudé 297.",
-      "Je travaillais en deux étapes. D'abord le pointage : les pièces étaient posées sur un gabarit en bois, qui les maintenait déjà bien positionnées, puis je les pointais pour figer la forme. Une fois pointé, le tabouret pouvait être soudé. Le procédé était le MIG-MAG.",
-      "Je ne connais pas le chiffre exact de l'économie, et elle n'était peut-être pas énorme. Mais le résultat est solide : les pieds sont des tubes ronds de 2 mm d'épaisseur, reliés par des traverses de section carrée."
-    ],
-    "role": "Ce travail m'a été confié par la direction, par l'intermédiaire de l'adjoint. J'ai assuré l'essentiel de la soudure, avec d'autres élèves. Mon record est un tabouret en 6 minutes.",
-    "reflection": "Le gabarit en bois a rendu la série régulière : chaque pièce était déjà à sa place avant le pointage. Mais à courir après la cadence, j'ai parfois sacrifié la finition : j'aurais dû prendre plus de temps pour bien fignoler chaque tabouret.",
+    "summary": "Plutôt que d'acheter des tabourets, le lycée a fait souder des barres découpées au laser. Sur 320, j'en ai soudé 297.",
+    "role": "La direction m'a confié ce travail par l'adjoint. Avec d'autres élèves, j'ai assuré l'essentiel de la soudure. Mon record : un tabouret en 6 minutes.",
+    "reflection": "Le gabarit a rendu la série régulière, mais en courant après la cadence j'ai parfois sacrifié la finition.",
     "competencies": [
       "C3",
       "C4"
@@ -1192,7 +1434,28 @@
     },
     "docs": [],
     "link": "ecole-soudure-tabourets.html",
-    "theme": "fabriquer"
+    "theme": "fabriquer",
+    "parties": [
+      {
+        "titre": "Le choix",
+        "texte": [
+          "Les tabourets du commerce pour collectivités sont chers. Acheter des barres prédécoupées au laser et les souder revenait moins cher ; je ne connais pas le chiffre de l'économie."
+        ],
+        "images": [
+          "tabourets-serie"
+        ]
+      },
+      {
+        "titre": "Pointer puis souder",
+        "texte": [
+          "Les pièces posées sur un gabarit en bois sont pointées, puis soudées au MIG-MAG."
+        ],
+        "images": [
+          "tabourets-traverses",
+          "tabourets-cordon"
+        ]
+      }
+    ]
   },
   {
     "id": "portfolio-site",
@@ -1205,14 +1468,8 @@
     "context": "Ce portfolio · Réalisation avec une IA",
     "title": "Ce portfolio : un site fait avec une IA, à partir de mon contenu",
     "summary": "Les projets, les photos, les réussites et les échecs sont les miens. Les textes sont en bonne partie rédigés par Claude, une IA, en attendant que je les réécrive. La mise en page et le code ont aussi été réalisés avec elle.",
-    "summary_long": [
-      "Les projets sont réels et les photos le prouvent. L'IA a fait le contenant : le HTML, le CSS, un peu de JavaScript, le classement par compétence et par situation. Elle a aussi rédigé une bonne partie des textes, à partir de ce que je lui ai raconté.",
-      "C'est un site statique : des pages, des fichiers de données et des tests automatiques qui vérifient que chaque lien et chaque image existent. Il est mis en ligne avec GitHub Pages, et les tests passent avant chaque publication.",
-      "Une grande partie du travail a consisté à cadrer : ne rien publier de confidentiel, flouter les visages, ne pas citer les autres par leur nom. Je demandais des corrections au fil des pages.",
-      "En chiffres : 46 pages, plus de 100 images, environ 21 000 mots de texte et 38 réalisations détaillées. Le code tient en quelques centaines de lignes de CSS et de JavaScript, sans framework ni étape de compilation, et 27 tests automatiques vérifient chaque publication."
-    ],
     "role": "J'ai décidé du contenu, de l'organisation et de ce qui devait rester caché, puis j'ai relu et fait corriger chaque page.",
-    "reflection": "Avec une IA, le plus dur n'est pas d'obtenir une page, c'est de savoir ce qu'on veut et de vérifier que c'est vrai : je dois pouvoir expliquer chaque phrase du site.",
+    "reflection": "Avec une IA, le plus dur est de savoir ce qu'on veut et de vérifier que c'est vrai.",
     "competencies": [
       "C1",
       "C2",
@@ -1226,7 +1483,37 @@
     "alt": {},
     "docs": [],
     "theme": "numerique",
-    "link": "portfolio-site.html"
+    "link": "portfolio-site.html",
+    "parties": [
+      {
+        "titre": "Ce que j'ai fait",
+        "texte": [
+          "J'ai choisi le contenu et l'organisation, fixé ce qui devait rester privé, puis relu et fait corriger les pages."
+        ],
+        "images": []
+      },
+      {
+        "titre": "Ce que l'IA a fait",
+        "texte": [
+          "Le HTML, le CSS, le JavaScript, le classement par compétence, et une bonne partie des textes, à partir de ce que je lui ai raconté."
+        ],
+        "images": []
+      },
+      {
+        "titre": "Comment ça tient",
+        "texte": [
+          "Un site statique sur GitHub Pages, sans framework. 27 tests automatiques vérifient les liens et les images avant chaque publication."
+        ],
+        "images": []
+      },
+      {
+        "titre": "En chiffres",
+        "texte": [
+          "46 pages, plus de 100 images et 38 réalisations détaillées."
+        ],
+        "images": []
+      }
+    ]
   },
   {
     "id": "monnaie-grand-jeu",
@@ -1274,7 +1561,7 @@
       "monnaie-pieces-essai": "Deux pièces d'essai.",
       "monnaie-bavures": "Des pièces brutes, avec leurs bavures.",
       "monnaie-batteries": "Les vieilles batteries de voiture.",
-      "monnaie-chargeur": "Le chargeur appuie sur un bloc posé au sol.",
+      "monnaie-chargeur": "Le télescopique appuie sur la batterie pour la casser.",
       "monnaie-batterie-ouverte": "Une batterie ouverte.",
       "monnaie-rincage": "Le rinçage à l'eau.",
       "monnaie-plaques": "Les morceaux récupérés.",
@@ -1320,7 +1607,7 @@
         "titre": "Récupérer le plomb",
         "prive": true,
         "texte": [
-          "De vieilles batteries de voiture. Il faut beaucoup de précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques."
+          "De vieilles batteries de voiture, cassées en appuyant dessus avec un télescopique. Il faut beaucoup de précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques."
         ],
         "images": [
           "monnaie-batteries",

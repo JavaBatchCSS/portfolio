@@ -828,3 +828,6 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .partie-photos img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); display: block; }
 .partie-photos figcaption { font-size: .82rem; line-height: 1.35; padding-top: .3rem; }
 @media (min-width: 900px) { .partie-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2.5rem; align-items: start; } }
+.partie-photos:has(figure:only-child) { grid-template-columns: minmax(0, 28rem); }
+.partie-photos img[src*="plan"], .partie-photos img[src*="presentation"], .partie-photos img[src*="dimensions"] { object-fit: contain; background: #fff; }
+.partie-texte-large p { max-width: 62ch; }
