@@ -127,7 +127,7 @@ wr("but-gmp.html", page("BUT GMP : travaux de formation", "Travaux de première 
 PARTIES = {"scout": ("Scoutisme", "scoutisme.html"), "info": ("Informatique", "service-informatique.html"),
            "but": ("BUT GMP", "but-gmp.html"), "lycee": ("Au lycée", "lycee.html"), "perso": ("Projets perso", "profil.html")}
 # Échelle : chaque année reçoit une largeur (en %) selon son activité ; les graduations marquent les trimestres.
-ANNEES = [(2024, 22), (2025, 38), (2026, 40)]
+ANNEES = [(2024, 18), (2025, 34), (2026, 48)]
 # (année, moment dans l'année de 0 à 1, partie, titre, lien, image, texte alternatif), dans l'ordre du temps ;
 # les cartes alternent au-dessus et au-dessous de l'axe.
 FRISE = [
@@ -141,13 +141,35 @@ FRISE = [
     (2026, .65, "info", "IGR ScoutMap", "igr-scoutmap.html", "tool-scoutmap", "Carte de l'outil IGR ScoutMap"),
     (2026, .80, "but", "Profil d'aile", "but-aile-bois.html", "but-aile-1", "Profil d'aile en balsa"),
 ]
+# Les autres : assets/js/frise.js en tire une de 2025 et deux de 2026 à chaque chargement.
+AUTRES = [
+    (2025, .65, "lycee", "Plan des WC", "ecole-wc-plan.html", "ecole-wc-plan", "Plan des WC en 3D"),
+    (2025, .70, "scout", "Mobilier de camp", "mobilier-camp.html", "chantier-table", "Construction de la table de camp"),
+    (2026, .12, "but", "Fonderie", "but-fonderie.html", "but-fonderie-moule", "Moule de fonderie"),
+    (2026, .20, "but", "Avion en tôle", "but-avion-tole.html", "but-avion-1", "Avion en tôle"),
+    (2026, .25, "but", "Démontage moteur", "but-moteur-demontage.html", "but-moteur-demontage", "Moteur démonté"),
+    (2026, .30, "but", "Cadran solaire", "but-cadran-solaire.html", "but-cadran-documents", "Documents du cadran solaire"),
+    (2026, .45, "perso", "Centrale vapeur", "but-centrale-vapeur.html", "but-vapeur-evier", "Centrale vapeur ouverte"),
+    (2026, .58, "perso", "Caméra ESP32", "camera-esp32-s3.html", "camera-interieur", "Intérieur de la caméra"),
+    (2026, .72, "info", "SoLeadWorks", "soleadworks.html", "tool-soleadworks", "Accueil de SoLeadWorks"),
+    (2026, .95, "scout", "Monnaie du jeu", "monnaie-grand-jeu.html", "monnaie-grappe", "Grappe de pièces imprimée en 3D"),
+]
+CARTES = sorted([(f, False) for f in FRISE] + [(f, True) for f in AUTRES], key=lambda c: c[0][:2])
 debut, x = {}, 0
 for an, w in ANNEES:
     debut[an] = (x, w)
     x += w
 axe = "".join(f'<span class="an" style="left:{g0}%;width:{w}%">{an}<i></i><i></i><i></i></span>' for an, (g0, w) in debut.items())
-items = "".join(f'''
-        <li class="f-{c} {"haut" if i % 2 == 0 else "bas"}{" debut-an" if i == 0 or FRISE[i - 1][0] != an else ""}" data-an="{an}" style="--x:{min(94.5, debut[an][0] + m * debut[an][1]):.1f}%"><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><b>{t}</b></a></li>''' for i, (an, m, c, t, l, im, alt) in enumerate(FRISE))
+items = ""
+rang, annee = 0, None
+for (an, m, c, t, l, im, alt), autre in CARTES:
+    classe, masque = f"f-{c}", " hidden"
+    if not autre:  # sans JavaScript, seules les principales s'affichent
+        classe += (" haut" if rang % 2 == 0 else " bas") + (" debut-an" if an != annee else "")
+        masque, rang, annee = "", rang + 1, an
+    x_ = min(94.5, debut[an][0] + m * debut[an][1])
+    items += f'''
+        <li class="{classe}" data-an="{an}" data-x="{x_:.1f}"{" data-autre" if autre else ""} style="--x:{x_:.1f}%"{masque}><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><b>{t}</b></a></li>'''
 legende = "".join(f'<li class="f-{c}"><a href="{l}">{nom}</a></li>' for c, (nom, l) in PARTIES.items())
 bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes principales réalisations</h2>
       <div class="frise-scroll" tabindex="0" role="region" aria-label="Frise des réalisations principales"><div class="frise-temps"><div class="frise-axe" aria-hidden="true">{axe}</div>

@@ -842,7 +842,7 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .frise-axe i { position: absolute; bottom: 0; width: 1px; height: .55rem; background: #9fb4c8; }
 .frise-axe i:nth-of-type(1) { left: 25%; } .frise-axe i:nth-of-type(2) { left: 50%; height: .8rem; } .frise-axe i:nth-of-type(3) { left: 75%; }
 .frise-temps ol { list-style: none; margin: 0; padding: 0; }
-.frise-temps li { position: absolute; left: var(--x); width: 10.5%; min-width: 6.5rem; transform: translateX(-50%); }
+.frise-temps li { position: absolute; left: var(--x); width: 10.5%; transform: translateX(-50%); }
 .frise-temps li.haut { bottom: calc(50% + 2rem); }
 .frise-temps li.bas { top: calc(50% + 2rem); }
 .frise-temps li::after { content: ""; position: absolute; left: calc(50% - 1px); width: 2px; height: .9rem; background: var(--c); }
