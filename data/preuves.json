@@ -1204,11 +1204,11 @@
     "page": true,
     "context": "Ce portfolio · Réalisation avec une IA",
     "title": "Ce portfolio : un site fait avec une IA, à partir de mon contenu",
-    "summary": "Le fond de ce site est le mien : projets, photos, dates, réussites et échecs. La mise en page et le code ont été réalisés avec Claude, une IA, que j'ai dirigée et dont j'ai relu le travail.",
+    "summary": "Les projets, les photos, les réussites et les échecs sont les miens. Les textes sont en bonne partie rédigés par Claude, une IA, en attendant que je les réécrive. La mise en page et le code ont aussi été réalisés avec elle.",
     "summary_long": [
-      "Les projets sont réels et les photos le prouvent. Rien n'a été inventé pour remplir une page. Ce que l'IA a fait, c'est le contenant : le HTML, le CSS, un peu de JavaScript, et les pages qui rangent mes travaux par compétence et par situation.",
+      "Les projets sont réels et les photos le prouvent. L'IA a fait le contenant : le HTML, le CSS, un peu de JavaScript, le classement par compétence et par situation. Elle a aussi rédigé une bonne partie des textes, à partir de ce que je lui ai raconté.",
       "C'est un site statique : des pages, des fichiers de données et des tests automatiques qui vérifient que chaque lien et chaque image existent. Il est mis en ligne avec GitHub Pages, et les tests passent avant chaque publication.",
-      "Une grande partie du travail a consisté à cadrer : ne rien publier de confidentiel, flouter les visages, ne pas citer les autres par leur nom, garder une écriture à la première personne. Je relisais chaque page et je demandais des corrections.",
+      "Une grande partie du travail a consisté à cadrer : ne rien publier de confidentiel, flouter les visages, ne pas citer les autres par leur nom. Je demandais des corrections au fil des pages.",
       "En chiffres : 46 pages, plus de 100 images, environ 21 000 mots de texte et 38 réalisations détaillées. Le code tient en quelques centaines de lignes de CSS et de JavaScript, sans framework ni étape de compilation, et 27 tests automatiques vérifient chaque publication."
     ],
     "role": "J'ai décidé du contenu, de l'organisation et de ce qui devait rester caché, puis j'ai relu et fait corriger chaque page.",
@@ -1237,17 +1237,8 @@
     "context": "Projet personnel · Fonderie et scoutisme (en cours)",
     "title": "Une monnaie pour le grand jeu : couler nos propres pièces",
     "summary": "Pour compter les gains d'un grand jeu, la troupe utilise des rondelles de bois découpées à la va-vite. Je veux faire de vraies pièces en métal : j'ai comparé le frappage et la coulée en moule de sable, et fait imprimer en 3D la grappe de pièces qui sert de modèle. Les premiers essais sont coulés.",
-    "summary_long": [
-      "À la fin d'un grand jeu, le nombre de pièces gagnées compte, avec d'autres critères, pour désigner l'équipe gagnante. Aujourd'hui, ces pièces sont de petites rondelles de bois, découpées à la cisaille à la va-vite. Je me suis dit qu'on pourrait se fabriquer notre propre monnaie, avec de vraies pièces.",
-      "J'ai comparé deux solutions. Les pièces du commerce sont frappées : on pourrait donc faire une matrice et frapper des pièces dans un métal assez mou (plomb, étain, laiton), peut-être à partir de jetons vierges prêts à frapper, qu'on trouve à bas prix. L'autre idée est de les couler chez moi, dans un moule de sable très précis, en étain ou en plomb. Le zinc demande une température trop élevée pour être intéressant. Le métal n'est pas encore choisi. L'objectif est de produire entre 50 et 100 pièces.",
-      "J'ai retenu la méthode vue en fonderie à l'IUT : imprimer le modèle en 3D sur une grappe, l'enfoncer dans le sable pour faire l'empreinte, puis couler. Le modèle 3D de la grappe a été généré par Claude, une IA connectée à mon ordinateur, qui a piloté SolidWorks. Je suis parti d'une image générée par une autre IA, Gemini, que Claude a analysée pour repérer les textes et voir comment les réaliser.",
-      "C'était un choix : je ne voulais pas perdre de temps à dessiner une forme complexe, car cette fois je voulais travailler la fonderie, pas la CAO. J'aurais sans doute pu le faire moi-même, mais je me serais peut-être découragé avant. Il aurait été plus satisfaisant de tout faire de A à Z ; un aspect après l'autre.",
-      "Premiers essais à la maison : la grappe est posée au fond d'un cylindre et le sable tassé par-dessus, puis on retourne et on retire le modèle. L'empreinte reprend les lauriers, les chiffres et les lettres. Pour un premier test, le métal est versé directement dans les empreintes, à découvert.",
-      "Ces pièces ressemblent beaucoup aux porte-clés du TP de fonderie : les compétences demandées sont à peu près les mêmes. La différence est que les pièces sont moins larges et beaucoup plus fines : 3 mm d'épaisseur seulement. La version actuelle est déjà simplifiée, il y en a eu de plus complexes auparavant.",
-      "Je remercie l'IUT et le professeur de fonderie de m'avoir laissé utiliser l'imprimante 3D pour ce premier modèle. Si je fais toutes les pièces en 3D, je ne le ferai pas forcément à l'IUT, car cela consomme de la matière : je passerai plutôt par un Fab Lab ouvert aux étudiants."
-    ],
-    "role": "J'ai eu l'idée, défini le besoin, comparé les solutions et choisi la méthode. Le dessin 3D a été fait par l'IA, sous ma direction, pour que je consacre mon temps à la fonderie. À compléter : captures de la session de modélisation avec SolidWorks.",
-    "reflection": "Avant de couler, je voyais déjà que les textes, très petits, sortaient à moitié effacés de l'impression 3D. Les premiers essais montrent que le sable reprend bien les reliefs : les lauriers, le chiffre et le cœur se voient nettement, le texte autour reste plus difficile à lire. Les défauts sont ailleurs : deux empreintes sont abîmées, et le métal versé à découvert déborde et laisse des bavures à ébarber.",
+    "role": "J'ai eu l'idée, défini le besoin, comparé les solutions et choisi la méthode. Le dessin 3D a été fait par l'IA, sous ma direction. À compléter : captures de la session de modélisation avec SolidWorks.",
+    "reflection": "Les reliefs passent bien dans le sable ; les petits textes et les bavures restent à régler.",
     "competencies": [
       "C1",
       "C2",
@@ -1281,42 +1272,109 @@
       "monnaie-empreintes": "Les empreintes dans le sable.",
       "monnaie-premier-essai": "Premier essai dans deux empreintes.",
       "monnaie-pieces-essai": "Deux pièces d'essai.",
-      "monnaie-bavures": "Des pièces brutes, avec leurs bavures."
+      "monnaie-bavures": "Des pièces brutes, avec leurs bavures.",
+      "monnaie-batteries": "Les vieilles batteries de voiture.",
+      "monnaie-chargeur": "Le chargeur appuie sur un bloc posé au sol.",
+      "monnaie-batterie-ouverte": "Une batterie ouverte.",
+      "monnaie-rincage": "Le rinçage à l'eau.",
+      "monnaie-plaques": "Les morceaux récupérés.",
+      "monnaie-casserole": "Avant la fonte.",
+      "monnaie-fonte": "La fonte commence.",
+      "monnaie-crasses": "Le métal fondu et les crasses.",
+      "monnaie-lingot": "Le lingot, la grappe et les premières pièces."
     },
     "docs": [],
     "theme": "fabriquer",
     "link": "monnaie-grand-jeu.html",
     "page": true,
     "hub": "scout",
-    "extra_html": "<p>Le porte-clés que j'ai fait n'avait pas son modèle dans cette grappe : voir le TP de <a href=\"but-fonderie.html\">fonderie</a>.</p>",
-    "prive": {
-      "titre": "Récupérer le métal",
-      "texte": [
-        "Le plomb vient de vieilles batteries de voiture : c'est le métal le plus facile à récupérer, mais il demande de nombreuses précautions. Il faut évacuer l'acide à la déchetterie, rincer, puis sortir les plaques.",
-        "Les morceaux sont rincés à l'eau, puis fondus dans une casserole. Les crasses restent en surface du métal. Une fois refroidi, on obtient un lingot rond, à la forme du récipient."
-      ],
-      "images": [
-        "monnaie-batteries",
-        "monnaie-chargeur",
-        "monnaie-batterie-ouverte",
-        "monnaie-rincage",
-        "monnaie-plaques",
-        "monnaie-casserole",
-        "monnaie-fonte",
-        "monnaie-crasses",
-        "monnaie-lingot"
-      ],
-      "alt": {
-        "monnaie-batteries": "Les vieilles batteries de voiture.",
-        "monnaie-chargeur": "Le chargeur appuie sur un bloc posé au sol.",
-        "monnaie-batterie-ouverte": "Une batterie ouverte.",
-        "monnaie-rincage": "Le rinçage à l'eau.",
-        "monnaie-plaques": "Les morceaux récupérés.",
-        "monnaie-casserole": "Avant la fonte.",
-        "monnaie-fonte": "La fonte commence.",
-        "monnaie-crasses": "Le métal fondu et les crasses.",
-        "monnaie-lingot": "Le lingot, la grappe et les premières pièces."
+    "parties": [
+      {
+        "titre": "Le besoin",
+        "texte": [
+          "À la fin d'un grand jeu, les pièces gagnées comptent pour désigner l'équipe gagnante. Aujourd'hui, ce sont des rondelles de bois coupées à la cisaille. Je veux notre propre monnaie, 50 à 100 pièces en métal."
+        ],
+        "images": []
+      },
+      {
+        "titre": "Frapper ou couler",
+        "texte": [
+          "Les pièces du commerce sont frappées : il faudrait une matrice et un métal assez mou. L'autre solution est de les couler chez moi dans un moule de sable. Le zinc fond trop haut ; il reste l'étain ou le plomb, à choisir."
+        ],
+        "images": []
+      },
+      {
+        "titre": "La grappe modèle",
+        "texte": [
+          "J'ai repris la méthode vue en fonderie à l'IUT : un modèle imprimé en 3D, en grappe. Le dessin 3D a été fait par Claude, une IA qui a piloté SolidWorks, à partir d'une image générée par Gemini. Je voulais passer mon temps sur la fonderie, pas sur la CAO.",
+          "Merci à l'IUT et au professeur de fonderie pour l'imprimante 3D."
+        ],
+        "images": [
+          "monnaie-modele-ia",
+          "monnaie-5sols",
+          "monnaie-tranchage",
+          "monnaie-grappe"
+        ]
+      },
+      {
+        "titre": "Récupérer le plomb",
+        "prive": true,
+        "texte": [
+          "De vieilles batteries de voiture. Il faut beaucoup de précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques."
+        ],
+        "images": [
+          "monnaie-batteries",
+          "monnaie-chargeur",
+          "monnaie-batterie-ouverte",
+          "monnaie-rincage",
+          "monnaie-plaques"
+        ]
+      },
+      {
+        "titre": "La fonte",
+        "prive": true,
+        "texte": [
+          "Les morceaux fondent dans une casserole, les crasses restent en surface. On obtient un lingot à la forme du récipient."
+        ],
+        "images": [
+          "monnaie-casserole",
+          "monnaie-fonte",
+          "monnaie-crasses",
+          "monnaie-lingot"
+        ]
+      },
+      {
+        "titre": "Un moule monovalve",
+        "texte": [
+          "Finalement, le moule n'a qu'une partie : c'est plus simple. La grappe est posée au fond d'un cylindre, on tasse le sable, on retourne et on retire le modèle. Le métal est coulé à découvert, une seule face est donc en relief."
+        ],
+        "images": [
+          "monnaie-moule-grappe",
+          "monnaie-moule-sable",
+          "monnaie-empreintes"
+        ]
+      },
+      {
+        "titre": "Les premiers essais",
+        "texte": [
+          "Le sable reprend bien les lauriers, le chiffre et le cœur. Le texte du pourtour se lit mal : il sortait déjà à moitié effacé de l'impression 3D.",
+          "Deux empreintes sont abîmées, et le métal déborde : il reste des bavures à ébarber."
+        ],
+        "images": [
+          "monnaie-premier-essai",
+          "monnaie-pieces-essai",
+          "monnaie-bavures"
+        ]
+      },
+      {
+        "titre": "Le lien avec l'IUT",
+        "texte": [
+          "Ces pièces demandent à peu près les mêmes compétences que les porte-clés du TP de <a href=\"but-fonderie.html\">fonderie</a>, en plus fin : 3 mm d'épaisseur. Mon porte-clés n'avait pas son modèle dans cette grappe."
+        ],
+        "images": [
+          "fonderie-grappe-porte-cles"
+        ]
       }
-    }
+    ]
   }
 ]
