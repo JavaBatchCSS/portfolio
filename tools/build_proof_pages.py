@@ -127,20 +127,19 @@ wr("but-gmp.html", page("BUT GMP : travaux de formation", "Travaux de première 
 PARTIES = {"scout": ("Scoutisme", "scoutisme.html"), "info": ("Informatique", "service-informatique.html"),
            "but": ("BUT GMP", "but-gmp.html"), "lycee": ("Au lycée", "lycee.html"), "perso": ("Projets perso", "profil.html")}
 # Échelle : chaque année reçoit une largeur (en %) selon son activité ; les graduations marquent les trimestres.
-ANNEES = [(2023, 16), (2024, 16), (2025, 26), (2026, 42)]
+ANNEES = [(2024, 22), (2025, 38), (2026, 40)]
 # (année, moment dans l'année de 0 à 1, partie, titre, lien, image, texte alternatif), dans l'ordre du temps ;
 # les cartes alternent au-dessus et au-dessous de l'axe.
 FRISE = [
-    (2023, .60, "scout", "Taille-tenons", "taille-tenons.html", "taille-tenon-3d", "Modèle 3D du taille-tenons"),
     (2024, .55, "scout", "Tente en escalier", "tente-2024.html", "tente-2024-camp", "Tente en escalier au camp"),
-    (2025, .15, "lycee", "Chapelle en 3D", "ecole-chapelle-3d.html", "ecole-chapelle-1", "Modèle 3D de la chapelle"),
-    (2025, .40, "lycee", "297 tabourets", "ecole-soudure-tabourets.html", "tabourets-serie", "Tabourets soudés"),
-    (2025, .75, "scout", "Tente 8 places", "tente-2025.html", "tente-baches", "Tente 2025 terminée"),
-    (2026, .15, "but", "Fonderie", "but-fonderie.html", "but-fonderie-moule", "Moule de fonderie"),
+    (2025, .10, "lycee", "Chapelle en 3D", "ecole-chapelle-3d.html", "ecole-chapelle-1", "Modèle 3D de la chapelle"),
+    (2025, .35, "lycee", "Atelier en 3D", "ecole-atelier-3d.html", "ecole-atelier-1", "Modèle 3D de l'atelier"),
+    (2025, .55, "lycee", "297 tabourets", "ecole-soudure-tabourets.html", "tabourets-serie", "Tabourets soudés"),
+    (2025, .80, "scout", "Tente 8 places", "tente-2025.html", "tente-baches", "Tente 2025 terminée"),
     (2026, .38, "perso", "Volet roulant", "volet-roulant-esp32.html", "volet-caisson", "Volet roulant dans son caisson"),
     (2026, .50, "info", "Boutique en ligne", "boutique-gdb.html", "tool-boutique", "Accueil de la boutique en ligne"),
-    (2026, .72, "but", "Profil d'aile", "but-aile-bois.html", "but-aile-1", "Profil d'aile en balsa"),
-    (2026, .93, "scout", "Monnaie du jeu", "monnaie-grand-jeu.html", "monnaie-grappe", "Grappe de pièces imprimée en 3D"),
+    (2026, .65, "info", "IGR ScoutMap", "igr-scoutmap.html", "tool-scoutmap", "Carte de l'outil IGR ScoutMap"),
+    (2026, .80, "but", "Profil d'aile", "but-aile-bois.html", "but-aile-1", "Profil d'aile en balsa"),
 ]
 debut, x = {}, 0
 for an, w in ANNEES:
@@ -148,9 +147,9 @@ for an, w in ANNEES:
     x += w
 axe = "".join(f'<span class="an" style="left:{g0}%;width:{w}%">{an}<i></i><i></i><i></i></span>' for an, (g0, w) in debut.items())
 items = "".join(f'''
-        <li class="f-{c} {"haut" if i % 2 == 0 else "bas"}" style="--x:{min(94.5, debut[an][0] + m * debut[an][1]):.1f}%"><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><b>{t}</b></a></li>''' for i, (an, m, c, t, l, im, alt) in enumerate(FRISE))
+        <li class="f-{c} {"haut" if i % 2 == 0 else "bas"}{" debut-an" if i == 0 or FRISE[i - 1][0] != an else ""}" data-an="{an}" style="--x:{min(94.5, debut[an][0] + m * debut[an][1]):.1f}%"><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><b>{t}</b></a></li>''' for i, (an, m, c, t, l, im, alt) in enumerate(FRISE))
 legende = "".join(f'<li class="f-{c}"><a href="{l}">{nom}</a></li>' for c, (nom, l) in PARTIES.items())
-bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes réalisations</h2>
+bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes principales réalisations</h2>
       <div class="frise-scroll" tabindex="0" role="region" aria-label="Frise des réalisations principales"><div class="frise-temps"><div class="frise-axe" aria-hidden="true">{axe}</div>
       <ol>{items}
       </ol></div></div>

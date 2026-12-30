@@ -858,6 +858,21 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .frise-pied ul { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; list-style: none; margin: 0; padding: 0; }
 .frise-pied ul a { text-decoration: none; color: var(--ink); }
 .frise-pied ul a::before { content: ""; display: inline-block; width: .7rem; height: .7rem; margin-right: .4rem; border-radius: 50%; background: var(--c); }
+/* Frise verticale sur téléphone et tablette étroite */
+@media (max-width: 899px) {
+  .frise-scroll { overflow: visible; }
+  .frise-temps { min-width: 0; height: auto; }
+  .frise-axe { display: none; }
+  .frise-temps ol { position: relative; display: grid; gap: .6rem; padding-left: 1.6rem; }
+  .frise-temps ol::before { content: ""; position: absolute; left: .3rem; top: 0; bottom: 0; width: 6px; background: var(--blue); }
+  .frise-temps li, .frise-temps li.haut, .frise-temps li.bas { position: relative; left: auto; top: auto; bottom: auto; width: auto; transform: none; }
+  .frise-temps li.debut-an::before { content: attr(data-an); display: block; font: 700 1.3rem var(--display); margin: .4rem 0; }
+  .frise-temps li::after, .frise-temps li.haut::after, .frise-temps li.bas::after { left: -1.3rem; top: auto; bottom: 1.9rem; width: 1.3rem; height: 2px; }
+  .frise-temps li.haut a, .frise-temps li.bas a { display: flex; align-items: center; gap: .8rem; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #d5dee6 #d5dee6 #d5dee6 var(--c); }
+  .frise-temps img { width: 6rem; flex: none; }
+  .frise-temps b { font-size: .95rem; text-align: left; }
+}
+
 /* Pied de page allégé */
 .foot-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem 2rem; padding-bottom: 1.2rem; }
 .foot-nav { display: block; }
