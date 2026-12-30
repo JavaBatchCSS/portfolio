@@ -1425,12 +1425,14 @@
     "images": [
       "tabourets-serie",
       "tabourets-traverses",
-      "tabourets-cordon"
+      "tabourets-cordon",
+      "tabourets-poste"
     ],
     "alt": {
       "tabourets-serie": "Une partie des tabourets, retournés.",
       "tabourets-traverses": "Les traverses soudées sur un pied.",
-      "tabourets-cordon": "Gros plan sur une soudure."
+      "tabourets-cordon": "Gros plan sur une soudure.",
+      "tabourets-poste": "Le poste utilisé : un GYS Easymig 150."
     },
     "docs": [],
     "link": "ecole-soudure-tabourets.html",
@@ -1448,9 +1450,10 @@
       {
         "titre": "Pointer puis souder",
         "texte": [
-          "Les pièces posées sur un gabarit en bois sont pointées, puis soudées au MIG-MAG."
+          "Les pièces posées sur un gabarit en bois sont pointées, puis soudées au MIG-MAG, avec un poste GYS Easymig 150."
         ],
         "images": [
+          "tabourets-poste",
           "tabourets-traverses",
           "tabourets-cordon"
         ]
