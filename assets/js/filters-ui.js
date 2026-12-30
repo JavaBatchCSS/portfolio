@@ -23,7 +23,9 @@ export function mountToolbar(root, ref, onChange) {
   write(initial);
   root.addEventListener("input", () => {
     const f = read();
-    history.replaceState(null, "", `${location.pathname}${buildQuery(f)}${location.hash}`);
+    let q = buildQuery(f);
+    if (new URLSearchParams(location.search).has("prive")) q += q ? "&prive" : "?prive";
+    history.replaceState(null, "", `${location.pathname}${q}${location.hash}`);
     onChange(f);
   });
   onChange(initial);

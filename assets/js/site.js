@@ -106,3 +106,23 @@ try {
     show(links.indexOf(a)); dlg.showModal();
   });
 })();
+
+// Version privée : ajouter ?prive à l'adresse affiche les blocs .bloc-prive.
+// Ce n'est pas une protection (le site et son dépôt sont publics), seulement un allègement.
+if (new URLSearchParams(location.search).has("prive")) {
+  document.documentElement.classList.add("mode-prive");
+  // Les liens internes gardent le paramètre d'une page à l'autre.
+  const garder = (e) => {
+    const a = e.target.closest?.("a[href]");
+    if (!a || a.getAttribute("href").startsWith("#")) return;
+    const u = new URL(a.href, location.href);
+    if (u.origin !== location.origin || !/(\/|\.html)$/.test(u.pathname) || u.searchParams.has("prive")) return;
+    u.searchParams.set("prive", "");
+    a.href = u.href;
+  };
+  ["pointerdown", "click"].forEach((t) => document.addEventListener(t, garder, true));
+  const badge = document.createElement("p");
+  badge.className = "badge-prive";
+  badge.textContent = "Version privée";
+  document.body.append(badge);
+}

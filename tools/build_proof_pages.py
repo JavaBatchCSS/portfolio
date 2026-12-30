@@ -70,6 +70,11 @@ for dom, items in groups.items():
             navp = "but-gmp.html" if dom == "but" else "profil.html"
         links = [f'<a href="{parent[0]}">{parent[1]}</a>', f'<a href="competences.html#row-{x["id"]}">Dans la matrice</a>', f'<a href="realisations.html#{x["id"]}">Dans les réalisations</a>']
         main = f'    <section><div class="wrap">\n        <div class="gallery photos{" gallery-grid" if len(x["images"]) >= 3 else ""}">{figs}</div>\n        <div class="proof-notes">{notes}{x.get("extra_html","")}</div>\n      </div></section>'
+        if x.get("prive"):
+            v = x["prive"]
+            pf = "".join(f'<figure><a href="assets/img/{im}-1600.webp"><img src="assets/img/{im}-800.webp" alt="{v["alt"][im]}" loading="lazy"></a><figcaption>{v["alt"][im]}</figcaption></figure>' for im in v["images"])
+            pt = "".join(f"<p>{t}</p>" for t in v["texte"])
+            main += f'\n    <section class="bloc-prive"><div class="wrap">\n        <h2>{v["titre"]}</h2>\n        <div class="proof-notes">{pt}</div>\n        <div class="gallery photos gallery-grid">{pf}</div>\n      </div></section>'
         prev = (items[i - 1]["id"] + ".html", short(items[i - 1]["title"])) if i else None
         nxt = (items[i + 1]["id"] + ".html", short(items[i + 1]["title"])) if i < len(items) - 1 else None
         body = "\n    ".join([crumbs([("index.html", "Accueil"), parent, (x["id"] + ".html", short(x["title"]))]), title(x["context"], x["title"], x["summary"]), cart(dd, x["competencies"], links, x["situations"])])

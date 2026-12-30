@@ -1168,7 +1168,7 @@
       "Acheter les tabourets neufs coûtait cher : les fournisseurs de matériel pour collectivités pratiquent des prix élevés. Il revenait moins cher d'acheter la matière première prédécoupée au laser, c'est-à-dire des barres de métal prêtes à assembler, et de les souder nous-mêmes.",
       "Dans le cadre de l'équipe atelier, j'ai participé à de nombreux chantiers pour le lycée, et celui-ci en fait partie : il a fallu souder environ 300 tabourets. Sur les 320, j'en ai soudé 297.",
       "Je travaillais en deux étapes. D'abord le pointage : les pièces étaient posées sur un gabarit en bois, qui les maintenait déjà bien positionnées, puis je les pointais pour figer la forme. Une fois pointé, le tabouret pouvait être soudé. Le procédé était le MIG-MAG.",
-      "Je ne connais pas le chiffre exact de l'économie, et elle n'était peut-être pas énorme. Mais le résultat est plus solide : les tabourets sont faits de tubes de 2 mm d'épaisseur, pas de tubes carrés comme ceux du commerce."
+      "Je ne connais pas le chiffre exact de l'économie, et elle n'était peut-être pas énorme. Mais le résultat est solide : les pieds sont des tubes ronds de 2 mm d'épaisseur, reliés par des traverses de section carrée."
     ],
     "role": "Ce travail m'a été confié par la direction, par l'intermédiaire de l'adjoint. J'ai assuré l'essentiel de la soudure, avec d'autres élèves. Mon record est un tabouret en 6 minutes.",
     "reflection": "Le gabarit en bois a rendu la série régulière : chaque pièce était déjà à sa place avant le pointage. Mais à courir après la cadence, j'ai parfois sacrifié la finition : j'aurais dû prendre plus de temps pour bien fignoler chaque tabouret.",
@@ -1180,8 +1180,16 @@
       "BM",
       "OPI"
     ],
-    "images": [],
-    "alt": {},
+    "images": [
+      "tabourets-serie",
+      "tabourets-traverses",
+      "tabourets-cordon"
+    ],
+    "alt": {
+      "tabourets-serie": "Une partie des tabourets, retournés.",
+      "tabourets-traverses": "Les traverses soudées sur un pied.",
+      "tabourets-cordon": "Gros plan sur une soudure."
+    },
     "docs": [],
     "link": "ecole-soudure-tabourets.html",
     "theme": "fabriquer"
@@ -1228,17 +1236,18 @@
     "domain": "froissartage",
     "context": "Projet personnel · Fonderie et scoutisme (en cours)",
     "title": "Une monnaie pour le grand jeu : couler nos propres pièces",
-    "summary": "Pour compter les gains d'un grand jeu, la troupe utilise des rondelles de bois découpées à la va-vite. Je veux faire de vraies pièces en métal : j'ai comparé le frappage et la coulée en moule de sable, et fait imprimer en 3D la grappe de pièces qui servira de modèle.",
+    "summary": "Pour compter les gains d'un grand jeu, la troupe utilise des rondelles de bois découpées à la va-vite. Je veux faire de vraies pièces en métal : j'ai comparé le frappage et la coulée en moule de sable, et fait imprimer en 3D la grappe de pièces qui sert de modèle. Les premiers essais sont coulés.",
     "summary_long": [
       "À la fin d'un grand jeu, le nombre de pièces gagnées compte, avec d'autres critères, pour désigner l'équipe gagnante. Aujourd'hui, ces pièces sont de petites rondelles de bois, découpées à la cisaille à la va-vite. Je me suis dit qu'on pourrait se fabriquer notre propre monnaie, avec de vraies pièces.",
-      "J'ai comparé deux solutions. Les pièces du commerce sont frappées : on pourrait donc faire une matrice et frapper des pièces dans un métal assez mou (plomb, étain, laiton), peut-être à partir de jetons vierges prêts à frapper, qu'on trouve à bas prix. L'autre idée est de les couler chez moi, dans un moule de sable très précis, en étain ou en plomb. Le plomb est le plus facile à récupérer, dans de vieilles batteries de voiture, mais il demande de nombreuses précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques. Le zinc demande une température trop élevée pour être intéressant. Le métal n'est pas encore choisi. L'objectif est de produire entre 50 et 100 pièces.",
+      "J'ai comparé deux solutions. Les pièces du commerce sont frappées : on pourrait donc faire une matrice et frapper des pièces dans un métal assez mou (plomb, étain, laiton), peut-être à partir de jetons vierges prêts à frapper, qu'on trouve à bas prix. L'autre idée est de les couler chez moi, dans un moule de sable très précis, en étain ou en plomb. Le zinc demande une température trop élevée pour être intéressant. Le métal n'est pas encore choisi. L'objectif est de produire entre 50 et 100 pièces.",
       "J'ai retenu la méthode vue en fonderie à l'IUT : imprimer le modèle en 3D sur une grappe, l'enfoncer dans le sable pour faire l'empreinte, puis couler. Le modèle 3D de la grappe a été généré par Claude, une IA connectée à mon ordinateur, qui a piloté SolidWorks. Je suis parti d'une image générée par une autre IA, Gemini, que Claude a analysée pour repérer les textes et voir comment les réaliser.",
       "C'était un choix : je ne voulais pas perdre de temps à dessiner une forme complexe, car cette fois je voulais travailler la fonderie, pas la CAO. J'aurais sans doute pu le faire moi-même, mais je me serais peut-être découragé avant. Il aurait été plus satisfaisant de tout faire de A à Z ; un aspect après l'autre.",
+      "Premiers essais à la maison : la grappe est posée au fond d'un cylindre et le sable tassé par-dessus, puis on retourne et on retire le modèle. L'empreinte reprend les lauriers, les chiffres et les lettres. Pour un premier test, le métal est versé directement dans les empreintes, à découvert.",
       "Ces pièces ressemblent beaucoup aux porte-clés du TP de fonderie : les compétences demandées sont à peu près les mêmes. La différence est que les pièces sont moins larges et beaucoup plus fines : 3 mm d'épaisseur seulement. La version actuelle est déjà simplifiée, il y en a eu de plus complexes auparavant.",
       "Je remercie l'IUT et le professeur de fonderie de m'avoir laissé utiliser l'imprimante 3D pour ce premier modèle. Si je fais toutes les pièces en 3D, je ne le ferai pas forcément à l'IUT, car cela consomme de la matière : je passerai plutôt par un Fab Lab ouvert aux étudiants."
     ],
     "role": "J'ai eu l'idée, défini le besoin, comparé les solutions et choisi la méthode. Le dessin 3D a été fait par l'IA, sous ma direction, pour que je consacre mon temps à la fonderie. À compléter : captures de la session de modélisation avec SolidWorks.",
-    "reflection": "Premier retour, avant d'avoir coulé quoi que ce soit : ce qui rend très bien sur un dessin 3D rend beaucoup moins bien une fois imprimé. Les textes, très petits, sont à moitié effacés et on comprend mal ce qu'ils disent. On peut donc s'attendre à ce qu'ils soient presque illisibles après la coulée. Il faut tester en fonderie pour voir ce que ça donne. À compléter : le résultat de la coulée.",
+    "reflection": "Avant de couler, je voyais déjà que les textes, très petits, sortaient à moitié effacés de l'impression 3D. Les premiers essais montrent que le sable reprend bien les reliefs : les lauriers, le chiffre et le cœur se voient nettement, le texte autour reste plus difficile à lire. Les défauts sont ailleurs : deux empreintes sont abîmées, et le métal versé à découvert déborde et laisse des bavures à ébarber.",
     "competencies": [
       "C1",
       "C2",
@@ -1253,20 +1262,61 @@
       "monnaie-modele-ia",
       "monnaie-5sols",
       "monnaie-tranchage",
-      "fonderie-grappe-porte-cles"
+      "fonderie-grappe-porte-cles",
+      "monnaie-moule-grappe",
+      "monnaie-moule-sable",
+      "monnaie-empreintes",
+      "monnaie-premier-essai",
+      "monnaie-pieces-essai",
+      "monnaie-bavures"
     ],
     "alt": {
-      "monnaie-grappe": "Grappe de sept pièces imprimée en 3D.",
+      "monnaie-grappe": "Grappe de huit pièces imprimée en 3D.",
       "monnaie-modele-ia": "L'image de départ, générée par une IA.",
       "monnaie-5sols": "Détail d'une pièce.",
       "monnaie-tranchage": "Aperçu de la découpe pour l'impression.",
-      "fonderie-grappe-porte-cles": "Grappe du TP de fonderie (porte-clés)."
+      "fonderie-grappe-porte-cles": "Grappe du TP de fonderie (porte-clés).",
+      "monnaie-moule-grappe": "La grappe au fond du cylindre, à côté du sable.",
+      "monnaie-moule-sable": "Le sable tassé sur la grappe.",
+      "monnaie-empreintes": "Les empreintes dans le sable.",
+      "monnaie-premier-essai": "Premier essai dans deux empreintes.",
+      "monnaie-pieces-essai": "Deux pièces d'essai.",
+      "monnaie-bavures": "Des pièces brutes, avec leurs bavures."
     },
     "docs": [],
     "theme": "fabriquer",
     "link": "monnaie-grand-jeu.html",
     "page": true,
     "hub": "scout",
-    "extra_html": "<p>Le porte-clés que j'ai fait n'avait pas son modèle dans cette grappe : voir le TP de <a href=\"but-fonderie.html\">fonderie</a>.</p>"
+    "extra_html": "<p>Le porte-clés que j'ai fait n'avait pas son modèle dans cette grappe : voir le TP de <a href=\"but-fonderie.html\">fonderie</a>.</p>",
+    "prive": {
+      "titre": "Récupérer le métal",
+      "texte": [
+        "Le plomb vient de vieilles batteries de voiture : c'est le métal le plus facile à récupérer, mais il demande de nombreuses précautions. Il faut évacuer l'acide à la déchetterie, rincer, puis sortir les plaques.",
+        "Les morceaux sont rincés à l'eau, puis fondus dans une casserole. Les crasses restent en surface du métal. Une fois refroidi, on obtient un lingot rond, à la forme du récipient."
+      ],
+      "images": [
+        "monnaie-batteries",
+        "monnaie-chargeur",
+        "monnaie-batterie-ouverte",
+        "monnaie-rincage",
+        "monnaie-plaques",
+        "monnaie-casserole",
+        "monnaie-fonte",
+        "monnaie-crasses",
+        "monnaie-lingot"
+      ],
+      "alt": {
+        "monnaie-batteries": "Les vieilles batteries de voiture.",
+        "monnaie-chargeur": "Le chargeur appuie sur un bloc posé au sol.",
+        "monnaie-batterie-ouverte": "Une batterie ouverte.",
+        "monnaie-rincage": "Le rinçage à l'eau.",
+        "monnaie-plaques": "Les morceaux récupérés.",
+        "monnaie-casserole": "Avant la fonte.",
+        "monnaie-fonte": "La fonte commence.",
+        "monnaie-crasses": "Le métal fondu et les crasses.",
+        "monnaie-lingot": "Le lingot, la grappe et les premières pièces."
+      }
+    }
   }
 ]
