@@ -1586,7 +1586,7 @@
       {
         "titre": "Frapper ou couler",
         "texte": [
-          "Les pièces du commerce sont frappées : il faudrait une matrice et un métal assez mou. L'autre solution est de les couler chez moi dans un moule de sable. Le zinc fond trop haut ; il reste l'étain ou le plomb, à choisir."
+          "Les pièces du commerce sont frappées : il faudrait une matrice et un métal assez mou. L'autre solution est de les couler chez moi dans un moule de sable. Le zinc fond trop haut ; il reste l'étain, qui coûte cher, ou le plomb. À choisir."
         ],
         "images": []
       },
@@ -1607,7 +1607,8 @@
         "titre": "Récupérer le plomb",
         "prive": true,
         "texte": [
-          "De vieilles batteries de voiture, cassées en appuyant dessus avec un télescopique. Il faut beaucoup de précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques."
+          "De vieilles batteries de voiture, cassées en appuyant dessus avec un télescopique. Il faut beaucoup de précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques.",
+          "Une batterie me donne environ 1,5 kg de plomb, et une pièce pèse environ 25 g : une soixantaine de pièces par batterie."
         ],
         "images": [
           "monnaie-batteries",

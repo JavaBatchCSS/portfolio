@@ -122,3 +122,58 @@ body += f'''{cards}
         <p class="links">Hors formation : <a href="but-electronique-embarquee.html">projet personnel d'électronique embarquée</a> · <a href="realisations.html?d=but">toutes les preuves BUT</a></p>
     </div></section>'''
 wr("but-gmp.html", page("BUT GMP : travaux de formation", "Travaux de première année du BUT GMP : SAÉ profil d'aile, tôlerie, usinage CNC, fonderie, analyse de systèmes, mesures.", body, "but-gmp.html"))
+
+# Frise chronologique : une colonne par partie du site, une ligne par année.
+COLS = [("scout", "Scoutisme", "scoutisme.html"), ("info", "Informatique", "service-informatique.html"),
+        ("but", "BUT GMP", "but-gmp.html"), ("lycee", "Au lycée", "lycee.html"), ("perso", "Projets perso", "profil.html")]
+PX = {x["id"]: x for x in P}
+def img(i):
+    v = PX.get(i, {}).get("images") or []
+    return v[0] if v else ""
+# (année, colonne, titre court, lien, image)
+E = []
+def ev(an, col, t, lien, im=""): E.append((an, col, t, lien, im))
+def fiche(i, an, col, t, im=None): ev(an, col, t, PX[i]["link"], img(i) if im is None else im)
+fiche("trottinette-modifiee", 2017, "perso", "Trottinette modifiée")
+fiche("lave-vaisselle-2018", 2018, "perso", "Réparer un lave-vaisselle")
+fiche("tente-2021", 2021, "scout", "Tente de 2021")
+fiche("tente-2022", 2022, "scout", "Tente de 2022")
+fiche("stage-fldi", 2022, "perso", "Stage chez FLDI")
+ev(2023, "scout", "Tente de 2023", "tente-2023.html", "tente-2023-01")
+fiche("taille-tenons", 2023, "scout", "Taille-tenons")
+ev(2024, "scout", "Tente en escalier", "tente-2024.html", "tente-2024-camp")
+ev(2025, "scout", "Tente 8 places", "tente-2025.html", "tente-baches")
+fiche("mobilier-camp", 2025, "scout", "Mobilier de camp")
+fiche("entretien-materiel", 2025, "scout", "Matériel de camp")
+fiche("ecole-chapelle-3d", 2025, "lycee", "Chapelle Saint-Michel")
+fiche("ecole-atelier-3d", 2025, "lycee", "Atelier en 3D")
+fiche("ecole-wc-plan", 2025, "lycee", "Plan des WC")
+fiche("ecole-soudure-tabourets", 2025, "lycee", "297 tabourets soudés")
+ev(2026, "scout", "Tente en deux moitiés", "tente-2026.html", "evolution-02")
+fiche("monnaie-grand-jeu", 2026, "scout", "Monnaie du grand jeu")
+ev(2026, "info", "Boutique en ligne", "boutique-gdb.html", "tool-boutique")
+fiche("igr-scoutmap", 2026, "info", "IGR ScoutMap")
+fiche("soleadworks", 2026, "info", "SoLeadWorks")
+fiche("portfolio-site", 2026, "info", "Ce portfolio")
+for i, t in [("but-avion-tole", "Avion en tôle"), ("but-cadran-solaire", "Cadran solaire"), ("but-fonderie", "Fonderie"),
+             ("but-moteur-demontage", "Démontage moteur"), ("but-mesures", "Mesures"), ("but-aile-bois", "Profil d'aile"),
+             ("but-sae-1-1", "SAÉ 1.1 : laser"), ("but-sae-1-2", "SAÉ 1.2 : lève-sac"), ("but-dessin-ensemble", "Dessin d'ensemble")]:
+    fiche(i, 2026, "but", t)
+for i, t in [("volet-roulant-esp32", "Volet roulant"), ("camera-esp32-s3", "Caméra ESP32"),
+             ("but-electronique-embarquee", "Électronique 433 MHz"), ("but-centrale-vapeur", "Centrale vapeur")]:
+    fiche(i, 2026, "perso", t)
+
+def vignette(col, nom, t, lien, im):
+    alt = next((x["alt"][im] for x in P if im in x.get("alt", {})), t)
+    pic = f'<img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy">' if im else ""
+    return f'<a class="jalon" href="{lien}">{pic}<span>{t}<small>{nom}</small></span></a>'
+rows = ""
+for an in sorted({e[0] for e in E}, reverse=True):
+    cells = "".join(f'<div class="f-{c}">' + "".join(vignette(c, nom, t, l, im) for a, k, t, l, im in E if a == an and k == c) + "</div>" for c, nom, _ in COLS)
+    rows += f'\n        <section class="frise-an"><h2>{an}</h2>{cells}</section>'
+tetes = "".join(f'<a class="f-{c}" href="{l}">{nom}</a>' for c, nom, l in COLS)
+bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes réalisations</h2><p>Chaque vignette ouvre sa page. Pour les classer par compétence : <a href="competences.html">la matrice</a>.</p><div class="frise-tetes"><span></span>{tetes}</div>{rows}
+    </div></section>'''
+src = rd("index.html")
+i, j = src.index("<!-- frise -->"), src.index("<!-- /frise -->")
+wr("index.html", src[:i] + "<!-- frise -->\n" + bloc + "\n" + src[j:])
