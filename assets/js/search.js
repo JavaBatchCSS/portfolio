@@ -6,7 +6,7 @@ async function buildIndex() {
   const [pages, proofs] = await Promise.all([loadJSON("pages"), loadJSON("preuves")]);
   const items = pages.map((p) => ({ kind: "Page", url: p.url, title: p.title, text: p.text, body: "" }));
   for (const p of proofs) {
-    const url = ["but", "perso"].includes(p.domain) ? `${p.id}.html` : `realisations.html#${p.id}`;
+    const url = ["but", "perso", "lycee", "stage"].includes(p.domain) ? `${p.id}.html` : `realisations.html#${p.id}`;
     items.push({ kind: "Réalisation", url, title: p.title, text: p.summary, body: [p.context, p.role, p.reflection, ...(p.parties || []).filter((q) => !q.prive).flatMap((q) => [q.titre, ...q.texte]), (p.competencies || []).join(" "), (p.situations || []).join(" ")].join(" ") });
   }
   return items;

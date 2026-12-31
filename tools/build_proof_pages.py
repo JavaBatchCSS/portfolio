@@ -55,7 +55,7 @@ HUBS = {
 keyof = lambda x: x.get("hub") or x["domain"]
 groups = {}
 for x in P:
-    if x["domain"] in ("but", "perso") or x.get("page"):
+    if x["domain"] in ("but", "perso", "lycee", "stage") or x.get("page"):
         groups.setdefault(keyof(x), []).append(x)
 groups.setdefault("but", [])
 for dom, items in groups.items():

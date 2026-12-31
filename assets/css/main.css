@@ -883,3 +883,13 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .foot-nav { display: block; }
 .foot-nav ul { display: flex; flex-wrap: wrap; gap: .4rem 1.8rem; }
 html:not(.mode-prive) .todo { display: none; }
+
+/* Accueil : une vignette illustrée par rubrique */
+#rubriques { padding-block: 0 2.5rem; }
+.rubriques { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; list-style: none; margin: .8rem 0 0; padding: 0; }
+.rubriques a { display: block; height: 100%; background: var(--surface); border: 1px solid #d5dee6; color: var(--ink); text-decoration: none; }
+.rubriques img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.rubriques b { display: block; padding: .6rem .7rem 0; font: 700 1.25rem var(--display); }
+.rubriques span { display: block; padding: .15rem .7rem .7rem; font-size: .85rem; line-height: 1.35; }
+.rubriques a:hover b { color: var(--blue); }
+@media (max-width: 899px) { .rubriques { grid-template-columns: 1fr 1fr; } .rubriques li:last-child { grid-column: 1 / -1; } .rubriques li:last-child img { aspect-ratio: 8 / 3; } }

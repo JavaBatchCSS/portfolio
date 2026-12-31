@@ -94,6 +94,18 @@
       "name": "Projets personnels",
       "summary": "Réparations, électronique et fabrications menées à titre personnel.",
       "page": "perso.html"
+    },
+    {
+      "id": "lycee",
+      "name": "Au lycée",
+      "summary": "Modèles 3D et soudure réalisés pour l'établissement.",
+      "page": "lycee.html"
+    },
+    {
+      "id": "stage",
+      "name": "Stage en entreprise",
+      "summary": "Stage de 3e chez FLDI.",
+      "page": "stage-fldi.html"
     }
   ],
   "themes": [
