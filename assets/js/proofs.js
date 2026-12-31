@@ -3,6 +3,10 @@ import { matches, href } from "./filters.js";
 import { mountToolbar, describe } from "./filters-ui.js";
 import { competenceChip, situationChip, domainChip } from "./chips.js";
 
+// En version publique, les champs encore à rédiger ne sont pas affichés.
+const prive = new URLSearchParams(location.search).has("prive");
+const ligne = (nom, t) => (!prive && String(t).startsWith("À compléter") ? "" : `<dt>${nom}</dt><dd>${text(t)}</dd>`);
+
 const root = $("#proofs-root");
 try {
   const [ref, preuves] = await Promise.all([loadJSON("competences"), loadJSON("preuves")]);
@@ -18,7 +22,7 @@ try {
   const card = (p) => `
     <article class="proof" id="${p.id}">
       <header>
-        <span class="tag">${esc(p.period)} · ${domainChip(dById[p.domain])}</span>
+        <span class="tag">${!prive && p.period.startsWith("À compléter") ? "" : `${esc(p.period)} · `}${domainChip(dById[p.domain])}</span>
         <h3>${esc(p.title)}</h3>
         <div class="chips">${p.competencies.map((c) => competenceChip(c, cName[c])).join("")}${p.situations.map((s) => situationChip(s, sName[s])).join("")}</div>
       </header>
@@ -26,8 +30,8 @@ try {
       <dl>
         <dt>Contexte</dt><dd>${esc(p.context)}</dd>
         <dt>Résultat</dt><dd>${esc(p.summary)}</dd>
-        <dt>Mon rôle</dt><dd>${text(p.role)}</dd>
-        <dt>Retour</dt><dd>${text(p.reflection)}</dd>
+        ${ligne("Mon rôle", p.role)}
+        ${ligne("Retour", p.reflection)}
         <dt>Naviguer</dt><dd class="links">${[
           p.link ? `<a href="${esc(p.link)}">Voir dans l'étude de cas</a>` : "",
           `<a href="competences.html#row-${p.id}">Voir dans la matrice</a>`,

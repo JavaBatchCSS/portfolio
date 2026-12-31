@@ -9,13 +9,13 @@
     "page": true,
     "context": "Camp scout · Tente de 2021 (modèle 3D refait après coup)",
     "title": "Tente de 2021",
-    "summary": "En 2021, l'installation était une plateforme : six lits côte à côte sur un plateau, et un septième en dessous. Je n'avais pas encore commencé les plans 3D : je l'ai modélisée après coup.",
+    "summary": "En 2021, l'installation de la patrouille était une plateforme de sept lits : six côte à côte sur un plateau, et un septième en dessous. Je l'ai modélisée en 3D plus tard, après sa construction.",
     "summary_long": [
-      "Quand j'ai décidé de commencer à dessiner mes installations en 3D, j'ai d'abord essayé de refaire celles des années passées. C'est pourquoi la tente de 2021 existe en 3D alors qu'elle a été construite avant que je modélise quoi que ce soit.",
-      "Ce modèle sert de point de départ : on voit d'où l'on part, avant les tentes de 2022, 2023, 2024, 2025 et 2026."
+      "Lorsque j'ai commencé à dessiner des installations en 3D, j'ai d'abord reproduit celles des années précédentes. C'est pourquoi cette tente existe en 3D alors qu'elle a été construite avant que je ne modélise.",
+      "Ce modèle constitue un point de départ, auquel comparer les tentes des années suivantes."
     ],
-    "role": "J'ai aidé à la réalisation de cette installation en coupant du bois, mais ce n'est pas moi qui l'ai imaginée : je l'ai modélisée plus tard.",
-    "reflection": "Il n'y a pas de bilan à faire ici : ce ne sont que des plans dessinés après coup, pour une tente déjà construite.",
+    "role": "J'ai participé à sa construction en coupant du bois. Cependant, ce n'est pas moi qui l'ai imaginée : je l'ai seulement modélisée par la suite.",
+    "reflection": "Comme il s'agit d'un plan dessiné après coup, pour une tente déjà construite, il n'y a pas réellement de bilan à en tirer.",
     "competencies": [
       "C1",
       "C2"
@@ -44,12 +44,12 @@
     "page": true,
     "context": "Camp scout · Tente de 2022 (modèle 3D refait après coup)",
     "title": "Tente de 2022",
-    "summary": "En 2022, la patrouille a construit une tente en U. Comme celle de 2021, je l'ai modélisée en 3D après coup, quand j'ai commencé à dessiner mes installations.",
+    "summary": "En 2022, la patrouille a construit une tente en U. Comme celle de 2021, je l'ai modélisée en 3D après sa construction.",
     "summary_long": [
-      "Le modèle montre la forme en U de l'installation. Il fait partie de la série que j'ai refaite en remontant le temps, pour pouvoir comparer toutes les tentes sur le même plan."
+      "Le modèle montre la forme en U de l'installation. Il appartient à la série de reconstitutions qui permet de comparer toutes les tentes sur les mêmes bases."
     ],
-    "role": "J'ai aidé à la réalisation de cette tente en coupant du bois, mais ce n'est pas moi qui l'ai imaginée : je l'ai modélisée plus tard.",
-    "reflection": "Il n'y a pas de bilan à faire ici : ce ne sont que des plans dessinés après coup, pour une tente déjà construite.",
+    "role": "J'ai participé à sa construction en coupant du bois. Cependant, ce n'est pas moi qui l'ai imaginée : je l'ai seulement modélisée par la suite.",
+    "reflection": "Comme il s'agit d'un plan dessiné après coup, pour une tente déjà construite, il n'y a pas réellement de bilan à en tirer.",
     "competencies": [
       "C1",
       "C2"
@@ -75,7 +75,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente 8 places, version D",
     "title": "Modélisation 3D de la tente 8 places",
-    "summary": "J'ai modélisé toute la structure de la tente sous FreeCAD. Le modèle se regarde sous plusieurs angles (isométrique, face, dessus) et on peut le faire tourner directement dans le navigateur.",
+    "summary": "J'ai modélisé l'ensemble de la structure de la tente sous FreeCAD. Le modèle peut être consulté sous plusieurs angles et manipulé directement dans le navigateur.",
     "role": "À compléter : ce que j'ai modélisé moi-même.",
     "competencies": [
       "C2",
@@ -108,7 +108,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente 8 places, version D",
     "title": "Liste des pièces et gamme de coupe et d'usinage",
-    "summary": "Avant de couper quoi que ce soit, il fallait savoir quoi couper : 14 références, 39 pièces, 81,4 m de bois au total. Pour chacune j'ai noté la quantité, la longueur, le diamètre accepté, la précision de coupe (± 15 cm) et les usinages à prévoir : tenons, mi-bois, trous de tarière, fendage.",
+    "summary": "Avant toute coupe, il fallait établir la liste des pièces : 14 références, 39 pièces et 81,4 m de bois. J'ai noté pour chacune la quantité, la longueur, le diamètre admis, la précision de coupe (± 15 cm) et les usinages à prévoir : tenons, mi-bois, trous de tarière et fendage.",
     "role": "À compléter : ma part dans la définition des pièces.",
     "competencies": [
       "C2",
@@ -141,7 +141,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente 8 places, version D",
     "title": "Gamme d'assemblage en 16 étapes",
-    "summary": "Le montage se fait en 16 étapes, par sous-ensembles. À chaque étape on ajoute des pièces (4, 5, 9, 18… jusqu'à 39), puis on pose le paraboloïde hyperbolique, la toile en forme de selle. Je recompte les pièces par référence à chaque fois pour vérifier qu'il n'en manque pas.",
+    "summary": "Le montage se déroule en 16 étapes, par sous-ensembles. Chaque étape ajoute des pièces, jusqu'à un total de 39, avant la pose de la toile en paraboloïde hyperbolique, en forme de selle. Les pièces sont recomptées par référence à chaque étape.",
     "role": "À compléter.",
     "competencies": [
       "C2",
@@ -174,7 +174,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Camp scout : réalisation de la tente",
     "title": "Réalisation sur le terrain et organisation du chantier",
-    "summary": "Sur le terrain, on coupe, on perce à la tarière, on taille au couteau et on assemble par ligatures, en patrouille, avec peu de moyens et des règles de sécurité à respecter. La même méthode a servi pour la tente et pour le mobilier.",
+    "summary": "Sur le terrain, la patrouille coupe, perce à la tarière, taille au couteau et assemble par ligatures, avec des moyens limités et dans le respect des règles de sécurité. La même méthode a servi pour la tente et pour le mobilier.",
     "role": "À compléter : mon rôle dans l'équipe.",
     "competencies": [
       "C3",
@@ -205,8 +205,8 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
     "title": "Plans de définition de la tente 2026 (vue d'ensemble et cotation)",
-    "summary": "Deux planches pour la tente 2026 : une vue d'ensemble de la structure, et une planche de cotation avec les hauteurs, les largeurs, les entraxes et les longueurs de pièces. Échelles 1:20 et 1:40, format A4.",
-    "role": "Dessinateur de la tente : modèle 3D et mise en plan.",
+    "summary": "Deux planches au format A4 pour la tente de 2026 : une vue d'ensemble au 1:20 et une planche de cotation au 1:40 (hauteurs, largeurs, entraxes et longueurs des pièces).",
+    "role": "Conception du modèle 3D et mise en plan.",
     "competencies": [
       "C1",
       "C3"
@@ -244,7 +244,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
     "title": "Liste de débit 2026 : 42 pièces, 74,8 m de bois",
-    "summary": "La liste de débit de 2026 : 42 pièces, 74,8 m de bois, réparties en dix références (pieds, équerres fendues, traverses de plusieurs longueurs). Les faîtières ne sont pas coupées d'avance, on les ajuste sur place.",
+    "summary": "La liste de débit de 2026 compte 42 pièces et 74,8 m de bois, réparties en dix références : pieds, équerres fendues et traverses de plusieurs longueurs. Les faîtières sont ajustées sur place.",
     "role": "À compléter : établissement de la liste, repérage des variantes.",
     "competencies": [
       "C2",
@@ -272,7 +272,7 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Projet de camp : tente de la patrouille du Cerf, version 2026",
     "title": "Évolution du projet : de la version D à la V2.0 « fermée »",
-    "summary": "La conception a beaucoup changé en cours de route. Ces modèles FreeCAD montrent le chemin : deux demi-structures au départ, puis la version V2.0 « fermée ». Chaque étape peut se regarder en 3D.",
+    "summary": "La conception a beaucoup évolué. Les modèles FreeCAD retracent ce cheminement, des deux demi-structures initiales à la version V2.0 « fermée », et chaque étape peut être consultée en 3D.",
     "role": "À compléter : choix de conception retenus et raisons.",
     "competencies": [
       "C1",
@@ -303,8 +303,8 @@
     "ue": "Scoutisme · Froissartage",
     "context": "Camp scout : mobilier",
     "title": "Mobilier de camp",
-    "summary": "Une table à plateau en lattes et des lits surélevés, faits de la même façon que la tente : des pièces choisies dans le bois disponible, assemblées par ligatures et entailles, sans quincaillerie.",
-    "role": "Pour le mobilier, tout le monde participe à tout. La tente, elle, est en général faite par le chef de patrouille et le second, avec l'aide des autres, même si ce n'a pas forcément été mon cas.",
+    "summary": "Une table à plateau en lattes et des lits surélevés, construits comme la tente : des pièces choisies dans le bois disponible, assemblées par ligatures et entailles, sans quincaillerie.",
+    "role": "Pour le mobilier, toute la patrouille participe. La tente, quant à elle, est généralement réalisée par le chef de patrouille et son second, avec l'aide des autres, bien que cela n'ait pas toujours été mon cas.",
     "competencies": [
       "C2",
       "C3"
@@ -329,8 +329,8 @@
     "page": true,
     "hub": "scout",
     "summary_long": [
-      "Chaque année, il faut refaire les installations autour de la tente. Je n'en présente pas une par année, ce serait trop long : je montre surtout la construction de la table de préparation et du vaisselier en 2025.",
-      "Sur la photo du chantier, un scout est à genoux par terre en train de scier un morceau : les pièces sont taillées sur place, au fur et à mesure, à partir des arbres coupés."
+      "Chaque année, les installations qui entourent la tente sont à refaire. Je ne les présente pas toutes : je montre principalement la construction de la table de préparation et du vaisselier en 2025.",
+      "Les pièces sont taillées sur place, au fur et à mesure, dans les arbres coupés."
     ]
   },
   {
@@ -341,7 +341,7 @@
     "ue": "Scoutisme · Service informatique de la fédération",
     "context": "Boutique en ligne de la fédération (« Boutique GDB »)",
     "title": "Boutique en ligne de la fédération : architecture et interfaces",
-    "summary": "La fédération vend ses articles en ligne, et j'ai travaillé sur cette boutique. Elle tourne sur Google Apps Script : un classeur Google Sheets sert de base de données, Drive garde les documents et les images, HelloAsso prend les paiements par carte et Mondial Relay gère la livraison en point relais. Il y a trois interfaces, une pour le client, une pour le vendeur et une pour l'administration.",
+    "summary": "J'ai travaillé sur la boutique en ligne de la fédération. Elle repose sur Google Apps Script : Google Sheets sert de base de données, Drive conserve les documents et les images, HelloAsso assure le paiement par carte et Mondial Relay la livraison en point relais. Elle propose trois interfaces : client, vendeur et administrateur.",
     "role": "À compléter : ma part dans la conception et le développement.",
     "competencies": [
       "C1",
@@ -366,7 +366,7 @@
     "ue": "Scoutisme · Service informatique de la fédération",
     "context": "Boutique en ligne de la fédération (« Boutique GDB »)",
     "title": "Maintenance, tests et déploiement versionné de la boutique",
-    "summary": "La boutique compte 51 fichiers et en est à sa 543e version. Pour éviter de casser quelque chose, chaque changement suit toujours les mêmes étapes : je modifie, je vérifie la cohérence, je lance les tests, je regarde le résultat en local, je déploie en développement, et seulement après je publie.",
+    "summary": "La boutique compte 51 fichiers et en est à sa 543e version. Pour éviter les régressions, chaque modification suit les mêmes étapes : modification, vérification de cohérence, tests, contrôle en local, déploiement en développement, puis publication.",
     "role": "À compléter : ma part dans la maintenance et la documentation.",
     "competencies": [
       "C3",
@@ -390,8 +390,8 @@
     "ue": "BUT 1 GMP",
     "context": "TP de fabrication : tôlerie",
     "title": "Maquette d'avion en tôle : découpe, gravure et pliage",
-    "summary": "Un avion en tôle découpée, gravée et pliée, monté sur son socle.",
-    "role": "TP par groupes de quatre, chacun fabriquant son avion. J'ai plié mon empennage, repéré l'erreur et expliqué la correction.",
+    "summary": "Un avion en tôle : pièces découpées et gravées (« IUT », « GMP », « Toulouse »), pliées à la plieuse puis montées sur un socle en tôle.",
+    "role": "Ce TP se déroulait en groupe de quatre : nous avons travaillé la partie théorique ensemble, puis chacun a fabriqué son propre avion.",
     "competencies": [
       "C2",
       "C3"
@@ -413,14 +413,14 @@
     },
     "docs": [],
     "link": "but-avion-tole.html",
-    "reflection": "Je vérifie désormais l'appui avant de plier.",
+    "reflection": "Je me suis fié à une butée sans vérifier que c'était la bonne. Depuis, je contrôle l'appui avant de plier.",
     "domain": "but",
     "theme": "fabriquer",
     "parties": [
       {
         "titre": "La pièce",
         "texte": [
-          "Des pièces découpées et gravées, pliées à la plieuse, puis montées sur un socle."
+          "Les pièces sont découpées et gravées, mises en forme à la plieuse, puis assemblées sur le socle."
         ],
         "images": [
           "but-avion-1",
@@ -431,8 +431,9 @@
       {
         "titre": "L'erreur de pliage",
         "texte": [
-          "Pour l'empennage, j'ai pris appui sur une butée qui n'en était pas une : le pli s'est fait 2 mm à côté et la tôle s'est gondolée.",
-          "J'ai redressé à la main puis à la pince ; il reste une petite encoche symétrique. J'ai montré à mes camarades comment l'éviter."
+          "Pour plier l'empennage, je me suis positionné contre les butées à réglage automatique de la machine. L'un de mes appuis n'en était pas une : la pièce était légèrement décalée, le pli s'est formé en bout de plieuse, là où il ne devait pas y en avoir, et la tôle s'est gondolée.",
+          "Le défaut, limité à 2 mm, a pu être redressé à la main puis à la pince. Il subsiste une petite encoche arrondie et symétrique, à peine visible.",
+          "J'ai signalé le problème à mes camarades et leur ai montré comment corriger le calage de 2 mm pour les pièces suivantes."
         ],
         "images": [
           "but-plieuse"
@@ -447,8 +448,8 @@
     "ue": "BUT 1 GMP",
     "context": "TP de fabrication : usinage",
     "title": "Cadran solaire : programmation et usinage CNC",
-    "summary": "Pour ce cadran solaire, j'ai calculé les coordonnées des rainures et des gravures, écrit le programme, puis usiné la pièce en aluminium sur un centre d'usinage à commande numérique. Elle porte la gravure « BUT GMP Toulouse ».",
-    "role": "TP en binôme : la partie théorique s'est faite à deux, mais chacun a ensuite réalisé son propre cadran solaire, donc sa propre partie pratique.",
+    "summary": "J'ai calculé les coordonnées des rainures et des gravures d'un cadran solaire, écrit le programme, puis usiné la pièce en aluminium sur un centre d'usinage à commande numérique.",
+    "role": "Pour ce TP en binôme, nous avons traité la partie théorique à deux, puis chacun a réalisé son propre cadran solaire.",
     "competencies": [
       "C2",
       "C3"
@@ -470,7 +471,7 @@
     },
     "docs": [],
     "link": "but-cadran-solaire.html",
-    "reflection": "Le texte que j'ai gravé à l'arrière est trop large : il manque 1 mm de chaque côté, et certaines lettres sont un tout petit peu coupées. Je le referais en réduisant encore la taille avec la police d'écriture.",
+    "reflection": "Le texte gravé au dos est trop large : il manque 1 mm de chaque côté, et certaines lettres sont légèrement coupées. Il aurait fallu réduire davantage la taille de la police.",
     "domain": "but",
     "theme": "fabriquer"
   },
@@ -481,8 +482,8 @@
     "ue": "BUT 1 GMP",
     "context": "TP de fabrication : fonderie",
     "title": "Fonderie : moulage au sable et pièce coulée",
-    "summary": "Un moule en sable (châssis ouvert, empreinte, noyaux) et la pièce coulée dedans, en alliage léger : une croix occitane, avec sa queue d'attache.",
-    "role": "TP en binôme, avec cette fois un vrai travail en commun du début à la fin.",
+    "summary": "Un moule en sable (châssis ouvert, empreinte, noyaux) et la pièce coulée en alliage léger : un porte-clés en forme de croix occitane.",
+    "role": "Il s'agissait d'un TP en binôme, avec cette fois un véritable travail en commun du début à la fin.",
     "competencies": [
       "C2",
       "C3"
@@ -502,13 +503,13 @@
     },
     "docs": [],
     "link": "but-fonderie.html",
-    "reflection": "La difficulté de la fonderie, c'est la précision : un moulage au sable n'a pas la précision d'un moulage en coquille sous pression. C'est le défaut du procédé, mais c'était déjà extrêmement intéressant d'avoir une fonderie à l'IUT : je crois qu'il n'y a que deux écoles en France qui en ont une, une vraie chance.",
+    "reflection": "La principale difficulté de la fonderie est la précision, car un moulage au sable n'atteint pas celle d'un moulage en coquille sous pression. C'est néanmoins une vraie chance d'avoir une fonderie à l'IUT.",
     "domain": "but",
     "theme": "fabriquer",
     "summary_long": [
-      "La pièce coulée est un porte-clés. Pour la mouler, on utilise des modèles imprimés en 3D et montés en grappe : la grappe s'enfonce dans le sable pour faire l'empreinte. Le porte-clés que j'ai fait n'avait pas son modèle dans la grappe photographiée."
+      "Pour le moulage, des modèles imprimés en 3D et assemblés en grappe sont enfoncés dans le sable afin de former l'empreinte. Mon porte-clés n'avait pas son modèle dans la grappe photographiée."
     ],
-    "extra_html": "<p>Je reprends cette méthode pour un projet personnel : <a href=\"monnaie-grand-jeu.html\">une monnaie pour le grand jeu</a>, coulée en moule de sable.</p>"
+    "extra_html": "<p>J'ai repris cette méthode pour un projet personnel : <a href=\"monnaie-grand-jeu.html\">une monnaie pour le grand jeu</a>, coulée en moule de sable.</p>"
   },
   {
     "id": "but-moteur-demontage",
@@ -517,8 +518,8 @@
     "ue": "BUT 1 GMP",
     "context": "TP d'analyse de systèmes",
     "title": "Démontage d'un moteur thermique et analyse fonctionnelle",
-    "summary": "Démonter un moteur monocylindre sur un poste de travail, en suivant une fiche, puis comprendre à quoi sert chaque pièce et comment l'énergie circule dans le moteur.",
-    "role": "Le démontage était facile : les vis n'étaient pas serrées, il suffisait de les dévisser à la main. Le but du TP était de comprendre comment fonctionne le moteur, pas de réussir un démontage difficile.",
+    "summary": "Démontage d'un moteur monocylindre en suivant une fiche, puis analyse du rôle de chaque pièce et de la circulation de l'énergie.",
+    "role": "Le démontage en lui-même ne présentait pas de difficulté, les vis n'étant pas serrées. L'objectif du TP était avant tout de comprendre le fonctionnement du moteur.",
     "competencies": [
       "C1",
       "C4"
@@ -534,7 +535,7 @@
     },
     "docs": [],
     "link": "but-moteur-demontage.html",
-    "reflection": "Ce TP m'a appris à lire un mécanisme pièce par pièce : à quoi sert chaque élément, et comment l'énergie circule dans le moteur.",
+    "reflection": "Ce TP m'a permis d'apprendre à lire un mécanisme pièce par pièce, pour comprendre le rôle de chaque élément et la manière dont l'énergie circule dans le moteur.",
     "domain": "but",
     "theme": "analyser"
   },
@@ -545,7 +546,7 @@
     "ue": "BUT 1 GMP",
     "context": "TP n°2 · Thermistance",
     "title": "TP d'électricité : capteur de température à thermistance",
-    "summary": "Ce TP d'électricité portait sur un capteur de température à thermistance. J'ai monté un pont diviseur de tension, relevé la tension aux bornes de la thermistance pendant qu'un bain chauffait, et utilisé le comparateur intégré, en respectant les consignes de sécurité.",
+    "summary": "TP d'électricité sur un capteur de température à thermistance : montage d'un pont diviseur de tension, relevé de la tension pendant le chauffage d'un bain et utilisation du comparateur intégré, dans le respect des consignes de sécurité.",
     "role": "À compléter : mon rôle exact (seul ou en binôme), ce que j'ai réalisé.",
     "competencies": [
       "C2",
@@ -573,8 +574,8 @@
     "ue": "BUT 1 GMP",
     "context": "SAÉ 1.3 · Équipe de quatre",
     "title": "SAÉ 1.3 : profil d'aile NACA 23015, de la conception à la soufflerie",
-    "summary": "Un profil d'aile NACA 23015 en balsa, du calcul des points jusqu'aux mesures en soufflerie.",
-    "role": "Première SAÉ. J'ai participé à toutes les étapes, en compensant des absences dans l'équipe (d'après mon compte rendu personnel).",
+    "summary": "Un profil d'aile NACA 23015 en balsa, depuis le calcul des points sous Excel jusqu'aux mesures de portance en soufflerie, comparées à la théorie.",
+    "role": "Pour ma part, j'ai participé à toutes les étapes, afin de compenser les absences de certains.",
     "competencies": [
       "C2",
       "C3",
@@ -598,14 +599,15 @@
     },
     "docs": [],
     "link": "but-aile-bois.html",
-    "reflection": "J'aurais dû laisser plus de place aux autres. La chaîne numérique n'était pas continue : nous découvrions Catia.",
+    "reflection": "J'aurais peut-être dû davantage laisser faire les autres, pour qu'ils puissent mieux s'approprier la SAÉ. Par ailleurs, la chaîne numérique n'était pas continue (Excel, Catia, Inkscape, logiciel de soufflerie) : Catia aurait sans doute suffi, mais nous le découvrions encore.",
     "domain": "but",
     "theme": "analyser",
     "parties": [
       {
         "titre": "Fabriquer le profil",
         "texte": [
-          "Points du profil sous Excel, nervures et gabarit sous Catia, découpe laser dans le balsa, enveloppe collée puis ponçage du bord d'attaque."
+          "Cette première SAÉ m'a permis de participer à la réalisation d'un produit, depuis la conception numérique jusqu'au prototype : calcul des points du profil, modélisation sous Catia des longerons, des nervures et du gabarit de ponçage, puis découpe et gravure au laser dans le balsa.",
+          "Nous avons ensuite collé une enveloppe de balsa autour de la structure pour former le profil, puis poncé le bord d'attaque, à partir d'un petit ressaut en bois, en respectant le profil NACA 23015."
         ],
         "images": [
           "but-aile-1",
@@ -616,8 +618,8 @@
       {
         "titre": "En soufflerie",
         "texte": [
-          "Décrochage à 14°, comme la théorie. Portance maximale 0,80 contre 1,21 en théorie 2D : l'équipe l'explique par les tourbillons d'une aile courte et la vitesse à corriger.",
-          "Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %."
+          "La différence entre la théorie et la pratique est apparue lors de la comparaison des valeurs. Le décrochage survient à 14°, comme prévu, mais la portance maximale mesurée est de 0,80, contre 1,21 en théorie bidimensionnelle.",
+          "Cet écart s'explique par les tourbillons marginaux d'une aile courte, et par la vitesse, qu'il fallait corriger en cours d'essai. Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %."
         ],
         "images": [
           "but-labo-soufflerie"
@@ -632,8 +634,8 @@
     "ue": "Projet personnel",
     "context": "Projet personnel",
     "title": "Électronique embarquée : émetteur 433 MHz et caméra ESP32-S3",
-    "summary": "Deux montages d'électronique : un boîtier avec une carte radio 433 MHz, son antenne et un bornier, câblé sur plaque à trous, et une carte ESP32-S3 avec caméra, placée dans un boîtier de caméra de surveillance récupéré.",
-    "role": "Projet personnel. J'ai commencé l'électronique embarquée sur une voiture de course télécommandée dont la carte de commande ne fonctionnait plus. Le boîtier 433 MHz devait servir de passerelle : depuis l'extérieur, en passant par le réseau local de la maison, il aurait permis de commander tous les protocoles radio de la maison, comme les volets et les lampes. Pas les portails, par prudence : en cas de piratage, quelqu'un pourrait entrer chez moi.",
+    "summary": "Deux montages électroniques : un boîtier radio 433 MHz (carte, antenne et bornier sur plaque à trous) et une carte ESP32-S3 avec caméra, logée dans un boîtier de vidéosurveillance récupéré.",
+    "role": "J'ai commencé l'électronique embarquée, à titre personnel, sur une voiture télécommandée dont la carte de commande ne fonctionnait plus. Le boîtier 433 MHz devait ensuite servir de passerelle, afin de commander à distance les équipements radio de la maison, comme les volets et les lampes. J'en ai volontairement exclu les portails, car un piratage permettrait d'entrer chez moi.",
     "competencies": [
       "C2"
     ],
@@ -650,7 +652,7 @@
     },
     "docs": [],
     "link": "but-electronique-embarquee.html",
-    "reflection": "Ce projet date, et il faudrait que je le reprenne. Mais je passe beaucoup de temps sur le service informatique, qui est presque devenu une passion, et je n'ai plus trop le temps.",
+    "reflection": "Ce projet ancien mériterait d'être repris. Cependant, le service informatique, qui est devenu une passion, occupe aujourd'hui l'essentiel de ce temps.",
     "domain": "perso",
     "theme": "numerique",
     "nav": "service-informatique.html"
@@ -664,10 +666,15 @@
     "id": "but-sae-1-1",
     "context": "SAÉ 1.1 · Binôme",
     "title": "SAÉ 1.1 : analyse du mécanisme de déplacement du laser d'un lecteur CD",
-    "summary": "On a démonté un lecteur CD pour comprendre comment il déplace son laser : nomenclature, classes d'équivalence, graphe des liaisons, schéma cinématique. J'ai fini par calculer la vitesse du chariot, 3,6 mm/s, à partir d'un rapport de réduction de 1/35.",
-    "summary_long": "Moteur à 500 tr/min, deux trains d'engrenages (10/60 puis 12/70) : le pignon qui entraîne la crémaillère (pas 1,25 mm) tourne à 14,3 tr/min, d'où une vitesse de chariot de 3,57·10⁻³ m/s.",
-    "role": "Nous avons travaillé ensemble sur tout le sujet. C'est moi qui ai trouvé le mécanisme de déplacement du laser, et j'ai rédigé moi-même le compte rendu.",
-    "reflection": "Cette SAÉ a été vite faite, parce que notre mécanisme était tout petit, assez riche, mais presque sans besoin de le démonter : je l'avais déjà démonté et retrouvé dans mes boîtes de pièces récupérées. Il tenait dans la poche. Nous avons gagné du temps sur les autres groupes, qui avaient des mécanismes complexes et encombrants à démonter : un perforateur, une agrafeuse électrique, des scies sauteuses, des taille-haies.",
+    "summary": "Analyse du mécanisme qui déplace le laser d'un lecteur CD : nomenclature, classes d'équivalence, graphe des liaisons, schéma cinématique et chaîne d'énergie, puis calculs de vitesse, d'effort et de résistance.",
+    "summary_long": [
+      "Nous avons d'abord calculé la vitesse du chariot. Le moteur tourne à 500 tr/min et entraîne deux trains d'engrenages (10/60, puis 12/70), soit un rapport de réduction de 1/35 : le pignon de la crémaillère tourne alors à 14,3 tr/min. Comme il possède 12 dents et que le pas de la crémaillère est de 1,25 mm, il devient facile d'en déduire la vitesse du chariot, soit 3,6 mm/s.",
+      "Ensuite, à partir de la puissance du moteur et des rendements estimés, nous avons déterminé l'effort de poussée maximal du chariot, environ 18,7 N.",
+      "Nous avons également analysé la liaison entre le châssis et le chariot, qui peut être assimilée à une glissière, et proposé une autre manière de la réaliser.",
+      "Enfin, nous avons vérifié la solidité d'une dent du pignon avec la méthode de Lewis : la contrainte obtenue, 57,2 MPa, reste inférieure à la limite d'élasticité du POM (environ 64 MPa), ce qui montre que le résultat est cohérent."
+    ],
+    "role": "Nous avons travaillé ensemble sur l'ensemble du sujet. Pour ma part, j'ai identifié le mécanisme de déplacement du laser et rédigé le compte rendu.",
+    "reflection": "Cette SAÉ a été menée rapidement, car notre mécanisme était petit, tout en restant assez riche à analyser : je l'avais déjà démonté et conservé parmi mes pièces de récupération. Cela nous a fait gagner du temps sur les autres groupes, dont les mécanismes, plus encombrants, étaient longs à démonter.",
     "competencies": [
       "C1",
       "C4"
@@ -697,10 +704,13 @@
     "id": "but-sae-1-2",
     "context": "SAÉ 1.2 · Travail individuel",
     "title": "SAÉ 1.2 : modification d'un lève-sac de tracteur",
-    "summary": "Le sujet : modifier un lève-sac de tracteur. J'ai fait la statique graphique pour cinq hauteurs du bras (de 1,5 à 4,5 m), cherché la course minimale du vérin et l'effort critique, puis dessiné une liaison pivot en coupe A-A.",
-    "summary_long": "Le tracé donne un vérin de 660 à 960 mm (course minimale 300 mm) et un effort qui monte de 24 400 N à 35 200 N en haut de course : c'est l'effort critique qui dimensionne le vérin. Le dessin d'ensemble représente le pivot : axe épaulé, entretoises, rondelle et circlips.",
-    "role": "Travail individuel, rendu en jalons : tracés à l'échelle, relevés au papier millimétré, dessin à la main.",
-    "reflection": "Ce que j'ai aimé ici, c'est qu'on pouvait choisir la méthode, contrairement à un sujet d'examen. Je n'aime pas les raisonnements imposés : quand les questions s'enchaînent, je ne vois pas à quoi sert la démarche. Je préfère qu'on me donne un besoin (choisir un vérin), puis construire moi-même un raisonnement cohérent. J'ai en revanche du mal à suivre le raisonnement d'un autre, surtout à l'oral : il me faut me concentrer longuement. Autre atout de cette SAÉ : on avait tout le temps voulu. J'ai passé au moins une demi-journée, un samedi, sur les épures, et j'ai pu les faire propres et lisibles.",
+    "summary": "Modification d'un lève-sac de tracteur : statique graphique pour cinq hauteurs du bras (de 1,5 à 4,5 m), détermination de la course minimale du vérin et de l'effort critique, puis dessin d'une liaison pivot en coupe A-A.",
+    "summary_long": [
+      "Le tracé donne un vérin de 660 à 960 mm (course minimale de 300 mm) et un effort passant de 24 400 N à 35 200 N en haut de course : cet effort critique dimensionne le vérin.",
+      "Le dessin d'ensemble représente le pivot : axe épaulé, entretoises, rondelle et circlips."
+    ],
+    "role": "Il s'agissait d'un travail individuel, rendu par jalons : tracés à l'échelle, relevés sur papier millimétré et dessin à la main.",
+    "reflection": "J'ai particulièrement apprécié de pouvoir choisir ma méthode. Je progresse mieux à partir d'un besoin, comme le choix d'un vérin, en construisant moi-même mon raisonnement, qu'en suivant une succession de questions. En revanche, suivre le raisonnement d'un autre, surtout à l'oral, me demande un réel effort de concentration. Enfin, comme nous disposions du temps nécessaire, j'ai pu consacrer au moins une demi-journée aux épures, afin qu'elles soient propres et lisibles.",
     "competencies": [
       "C2",
       "C4"
@@ -728,9 +738,9 @@
     "domain": "but",
     "context": "Dessin technique assisté par ordinateur",
     "title": "Mise en plan d'un support anti-vibratile",
-    "summary": "Une mise en plan d'un support anti-vibratile (pièce métallique avec ressort et vis) : vue de face, coupe A-A et vue isométrique, avec traits d'axe, hachures et filetages normalisés.",
-    "role": "Ce dessin a été fait pendant un TP-TD de construction mécanique. Le but était d'apprendre à utiliser CATIA, que je découvrais.",
-    "reflection": "La difficulté n'a pas été très grande, parce que j'avais déjà de l'expérience avec des logiciels 3D. Il m'a quand même fallu me remettre complètement à l'interface de CATIA.",
+    "summary": "Mise en plan d'un support anti-vibratile : vue de face, coupe A-A et vue isométrique, avec traits d'axe, hachures et filetages normalisés.",
+    "role": "Ce dessin a été réalisé lors d'un TP-TD de construction mécanique, dont le but était de découvrir CATIA.",
+    "reflection": "La difficulté n'a pas été très grande, car j'avais déjà l'expérience d'autres logiciels 3D. Il m'a néanmoins fallu m'approprier l'interface de CATIA.",
     "competencies": [
       "C2"
     ],
@@ -760,12 +770,12 @@
     ],
     "docs": [],
     "theme": "numerique",
-    "role": "Je l'ai développé intégralement moi-même, de A à Z, avec l'aide de Claude, une IA. Je lui indique l'apparence que je veux et les fonctions que je veux, et elle génère l'interface. Mais je dirige moi-même tout ce qui est visuel.",
-    "reflection": "L'outil est déjà déployé et le lien est partagé avec tous ceux qui en ont besoin ; il reste à l'utiliser. Il est destiné aux chefs, car chez les grands scouts, seuls les chefs ont un téléphone. Les chefs de patrouille peuvent aussi s'en servir en amont, à la maison, sur ordinateur. Il permet de télécharger des cartes hors connexion pour continuer à fonctionner sans réseau.",
+    "role": "J'ai développé entièrement cet outil avec l'aide de Claude, une IA : je définis l'apparence et les fonctions attendues, l'IA génère l'interface, et je dirige tous les choix visuels.",
+    "reflection": "L'outil est déjà déployé et partagé avec ceux qui en ont besoin ; il reste désormais à l'utiliser. Il est destiné aux chefs, qui sont les seuls à disposer d'un téléphone chez les grands scouts, mais les chefs de patrouille peuvent aussi s'en servir en amont, sur ordinateur. Les cartes peuvent être téléchargées, afin de continuer à fonctionner sans réseau.",
     "id": "igr-scoutmap",
     "context": "Outil en ligne de la fédération",
     "title": "IGR ScoutMap : préparer itinéraires, grands jeux et raids",
-    "summary": "Une application web pour préparer des itinéraires, des grands jeux ou des raids sur la carte IGN au 1:20 000. On trace un aller simple ou une boucle, elle propose un parcours optimisé, et il y a un mode sans carte pour travailler à la boussole. Le résultat s'exporte en PDF.",
+    "summary": "Une application web de préparation d'itinéraires, de grands jeux et de raids sur la carte IGN au 1:20 000. Elle propose un parcours optimisé, en aller simple ou en boucle, offre un mode sans carte pour la boussole et exporte le résultat en PDF.",
     "images": [
       "tool-scoutmap"
     ],
@@ -790,12 +800,12 @@
     ],
     "docs": [],
     "theme": "numerique",
-    "role": "Je l'ai développé intégralement moi-même, de A à Z, avec l'aide de Claude, une IA. Je lui indique l'apparence que je veux et les fonctions que je veux, et elle génère l'interface. Mais je dirige moi-même tout ce qui est visuel.",
-    "reflection": "Cette idée me trottait dans la tête depuis un certain temps. J'avais réussi à me mettre à FreeCAD et je le maîtrisais assez bien, mais ceux à qui j'avais conseillé de faire des plans ont essayé de l'installer et l'ont trouvé trop compliqué, trop confus. À l'époque, il n'existait pas encore de site de conception 3D en ligne. Je me suis dit que j'allais innover dans les deux domaines : faire un site de CAO en ligne, et qu'il soit accessible à tout le monde. Je pense avoir assez bien réussi. C'est un outil performant, mais en version bêta : il n'a pas encore fait ses preuves. Je vais commencer à le déployer, uniquement dans le cadre des scouts, pour la fédération.",
+    "role": "J'ai développé entièrement cet outil avec l'aide de Claude, une IA : je définis l'apparence et les fonctions attendues, l'IA génère l'interface, et je dirige tous les choix visuels.",
+    "reflection": "J'avais appris à maîtriser FreeCAD, mais ceux à qui je conseillais de faire des plans le trouvaient trop complexe, et je ne connaissais pas d'outil de conception en ligne adapté. J'ai donc voulu créer un outil de CAO en ligne, accessible à tous. Je pense y être assez bien parvenu, même s'il s'agit encore d'une version bêta, que je vais commencer à déployer dans la fédération.",
     "id": "soleadworks",
     "context": "Outil en ligne de la fédération",
     "title": "SoLeadWorks : concevoir du mobilier de camp",
-    "summary": "Une application web pour concevoir du mobilier de froissartage : on place les traverses, on choisit les assemblages (tenons, mi-bois), et elle sort un plan coté et la liste du bois à couper.",
+    "summary": "Une application web de conception de mobilier de froissartage : on place les traverses, on choisit les assemblages (tenons, mi-bois), puis on obtient un plan coté et la liste du bois à couper.",
     "images": [
       "tool-soleadworks"
     ],
@@ -814,9 +824,9 @@
     "domain": "perso",
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'une centrale vapeur Bosch Sensixx",
-    "summary": "Ma centrale vapeur Bosch Sensixx B22L ne marchait plus. Je l'ai ouverte et j'ai trouvé la panne : la valve qui redirige l'eau entre la cuve et le trop-plein vers la réserve, placée après la pompe, était défaillante. Il y avait aussi de la boue dans un filtre.",
-    "role": "Réparation faite seul, chez moi, un jour où mon TP était annulé.",
-    "reflection": "Comprendre l'ensemble, puis tester les composants séparément, puis ensemble : c'est ce qui m'a fait trouver le clapet.",
+    "summary": "Ma centrale vapeur Bosch Sensixx B22L ne fonctionnait plus. Je l'ai ouverte et j'ai identifié la panne.",
+    "role": "J'ai mené cette réparation seul, chez moi.",
+    "reflection": "Lorsqu'on ouvre un appareil, il faut d'abord comprendre son fonctionnement d'ensemble pour localiser le problème, puis tester les composants séparément, et enfin par groupes. Cette réparation m'a également tenu lieu de TP, un jour où la séance de l'IUT avait été annulée.",
     "competencies": [
       "C1",
       "C4"
@@ -839,7 +849,8 @@
       {
         "titre": "Ouvrir et tester",
         "texte": [
-          "J'ai démonté jusqu'à la chaudière et monté un circuit de test avec des pinces crocodiles. J'ai testé les composants un par un, puis par groupes."
+          "J'ai démonté l'appareil pour accéder à la chaudière, à l'électrovanne, à la carte électronique et au câblage, puis monté un circuit de test provisoire avec des pinces crocodiles.",
+          "La pompe, testée seule, fonctionnait ; j'ai vérifié les tuyaux en soufflant dedans ; puis j'ai testé les composants par groupes."
         ],
         "images": [
           "but-vapeur-dessus",
@@ -849,14 +860,14 @@
       {
         "titre": "La panne",
         "texte": [
-          "La pompe seule marchait, pas avec le clapet placé à sa sortie, qui dirige l'eau vers la chaudière ou vers la réserve. Un filtre était aussi encrassé de boue."
+          "La pompe seule fonctionnait, mais plus avec le clapet placé à sa sortie. Ce clapet dirige l'eau vers la chaudière ou, lorsque la pression est trop forte, vers la réserve. Un filtre était également encrassé par de la boue."
         ],
         "images": []
       },
       {
         "titre": "Le résultat",
         "texte": [
-          "Clapet nettoyé, l'appareil ressert, mais il faut parfois amorcer la pompe."
+          "Après nettoyage du clapet, l'appareil est de nouveau utilisable, mais imparfaitement : le clapet laisse parfois passer trop peu d'eau vers la chaudière. Il faut alors amorcer la pompe, faute de quoi elle peut tourner une demi-heure sans rien envoyer."
         ],
         "images": []
       }
@@ -870,9 +881,9 @@
     "domain": "perso",
     "context": "Stage d'observation de 3e chez FLDI, La Force (Aude)",
     "title": "Stage de 3e chez FLDI : bureau d'études et essais en champ",
-    "summary": "Mon stage de 3e chez FLDI, qui conçoit et fabrique des machines spéciales pour l'agriculture et l'industrie, a orienté mon parcours vers le GMP.",
-    "role": "Modélisation 3D au bureau d'études et participation aux essais.",
-    "reflection": "Un ingénieur du bureau d'études m'a dit avoir fait un BUT GMP. C'est ce qui m'a donné envie de suivre cette voie.",
+    "summary": "Mon stage de 3e chez FLDI, entreprise qui conçoit et fabrique des machines spéciales pour l'agriculture et l'industrie, a orienté mon parcours vers le GMP.",
+    "role": "J'ai réalisé des modélisations 3D au bureau d'études et participé à des essais en champ.",
+    "reflection": "Un des ingénieurs du bureau d'études m'a appris qu'il avait lui-même suivi un BUT Génie mécanique et productique. C'est ce qui m'a donné envie de suivre cette voie, en plus de tout ce que j'ai pu voir à l'atelier et sur le terrain.",
     "competencies": [
       "C2",
       "C3",
@@ -890,7 +901,8 @@
       {
         "titre": "Ce que j'y ai fait",
         "texte": [
-          "J'ai modélisé un bureau pour leur nouvelle imprimante 3D, puis une réserve d'azote pour un circuit hydraulique. J'ai parcouru tout l'atelier et participé à des essais en champ."
+          "J'ai modélisé en 3D un bureau destiné à supporter la nouvelle imprimante 3D du bureau d'études, puis une réserve d'azote pour un circuit hydraulique.",
+          "J'ai aussi découvert l'ensemble de l'atelier et de l'entreprise, et participé à des essais en champ de machines inventées sur place : prototypage, correctifs et innovations."
         ],
         "images": []
       },
@@ -910,9 +922,9 @@
     "domain": "perso",
     "context": "Projet personnel · Dépannage et refonte de la commande d'un volet roulant Somfy",
     "title": "Volet roulant : une carte ESP32 à la place de la commande Somfy",
-    "summary": "L'électronique d'un volet roulant Somfy était en panne. Je l'ai remplacée par une carte ESP32-S3 avec un récepteur radio et des relais, en gardant le moteur d'origine et en écrivant un nouveau logiciel pour que les télécommandes d'origine marchent toujours.",
-    "role": "Je l'ai fait seul, avec une IA pour chercher des solutions et écrire le code. Le volet fonctionne, mais il faut parfois appuyer deux fois sur la télécommande, et je n'ai pas trouvé pourquoi.",
-    "reflection": "Commander un système à côté d'un moteur qui émet des parasites est moins simple que prévu. L'IA s'est pas mal trompée au début : il fallait repérer ses erreurs.",
+    "summary": "L'électronique d'un volet roulant Somfy était en panne. Je l'ai remplacée par une carte ESP32-S3, un récepteur radio et des relais, en conservant le moteur d'origine et la compatibilité avec les télécommandes.",
+    "role": "J'ai mené ce projet seul, en m'aidant d'une IA pour la recherche de solutions et l'écriture du code.",
+    "reflection": "Concevoir un système télécommandé à côté d'un moteur qui émet des parasites s'est révélé plus difficile que prévu. L'IA m'a été très utile, mais elle s'est souvent trompée au début : il a donc fallu garder un esprit critique pour repérer ses erreurs.",
     "competencies": [
       "C1",
       "C2",
@@ -950,7 +962,8 @@
       {
         "titre": "Le besoin",
         "texte": [
-          "Garder le moteur 230 V et ses fins de course, ne changer que la commande : un ESP32-S3 Mini, un récepteur radio CC1101 (433,42 MHz) et des relais. La télécommande Somfy d'origine doit toujours marcher, avec en plus un contrôle par le réseau."
+          "L'objectif était de conserver le moteur tubulaire 230 V et ses fins de course mécaniques, et de ne remplacer que la commande. Le module associe un ESP32-S3 Mini, un récepteur radio CC1101 (433,42 MHz) et une carte relais.",
+          "Il doit rester compatible avec la télécommande Somfy Telis 1 RTS existante et permettre un pilotage par le réseau pour la domotique."
         ],
         "images": [
           "volet-caisson",
@@ -961,15 +974,15 @@
       {
         "titre": "La radio",
         "texte": [
-          "J'ai capté et décodé le protocole Somfy RTS : adresse, commande et code tournant, gardé en mémoire pour survivre à une coupure de courant."
+          "J'ai capté et analysé les signaux de la télécommande pour décoder le protocole Somfy RTS : adresse, commande (montée, descente, arrêt, programmation) et code tournant, différent à chaque appui. Ce code est conservé en mémoire non volatile pour résister aux coupures de courant ; l'appairage se fait par un bouton virtuel."
         ],
         "images": []
       },
       {
         "titre": "Le câblage et les relais",
         "texte": [
-          "J'ai adapté le brochage à ma carte, où plusieurs broches étaient inutilisables.",
-          "Un premier relais fait marche-arrêt, un second choisit le sens : il est physiquement impossible d'alimenter montée et descente en même temps."
+          "Ma carte réunissait le lecteur microSD et le CC1101 en un seul bloc et plusieurs broches étaient inutilisables. J'ai adapté le brochage et alimenté le CC1101 depuis une broche de l'ESP32, ce qui permet de le redémarrer par logiciel.",
+          "Avec deux relais indépendants, un défaut au démarrage aurait pu alimenter les deux sens à la fois et détruire le moteur, dont un condensateur relie les enroulements. J'ai retenu un premier relais marche-arrêt suivi d'un second qui choisit le sens : la double alimentation devient physiquement impossible."
         ],
         "images": [
           "volet-cartes",
@@ -980,8 +993,8 @@
       {
         "titre": "Les parasites",
         "texte": [
-          "Moteur branché, l'ESP32 se figeait à chaque arrêt : la coupure du courant créait une surtension et un arc entre les contacts.",
-          "J'ai posé des filtres RC sur les contacts, séparé l'alimentation des bobines, réparti les tâches sur les deux cœurs et ajouté une courte attente après chaque commutation."
+          "Tout fonctionnait à vide. Moteur branché, l'ESP32 se figeait, le bus SPI se bloquait et la carte redémarrait à chaque arrêt : la coupure du courant dans cette charge inductive provoquait une surtension et un arc entre les contacts.",
+          "J'ai placé des filtres RC sur les contacts, séparé l'alimentation des bobines de celle de la logique, réparti les tâches sur les deux cœurs, filtré les interruptions radio et ajouté une courte temporisation après chaque commutation. En cas de désynchronisation, le CC1101 est réinitialisé."
         ],
         "images": [
           "volet-test-1",
@@ -989,10 +1002,17 @@
         ]
       },
       {
+        "titre": "Le résultat",
+        "texte": [
+          "Le volet fonctionne. Il subsiste un défaut : il faut parfois appuyer deux fois sur la télécommande. Je suppose que l'ESP32-S3 Mini, carte grand public sans protection électromagnétique, reste sensible aux parasites, d'autant que l'électronique est logée dans le tube du moteur, comme à l'origine."
+        ],
+        "images": []
+      },
+      {
         "titre": "",
         "texte": [],
         "images": [],
-        "html": "<h3>Le logiciel</h3><p>Le programme (version 6.4) tourne sur l'ESP32-S3. Le décodage de la radio se fait sur un cœur, à partir des impulsions captées par le CC1101, pour que l'autre cœur reste libre de piloter les relais. Chaque trame reçue est vérifiée (somme de contrôle), puis comparée au code tournant déjà vu pour cette télécommande : un doublon ou un code trop en avance est refusé, ce qui empêche de rejouer une trame enregistrée.</p><p>Côté sécurité, le moteur ne peut jamais être alimenté dans les deux sens à la fois, les fins de course matériels coupent le mouvement, et un délai maximal de 60 secondes arrête le moteur s'il ne s'arrête pas de lui-même. Après chaque arrêt, la radio est ignorée pendant 200 ms pour ne pas capter le bruit du relais. L'appairage d'une nouvelle télécommande se fait avec un bouton sur la carte ; un appui de plus de 8 secondes efface tout.</p><p class=\"links\"><a href=\"assets/docs/somfy-rts-volet-v6-4.ino\" download>Télécharger le programme (.ino)</a></p>"
+        "html": "<h3>Le logiciel</h3><p>Le programme (version 6.4) décode la radio sur un cœur, à partir des impulsions du CC1101, et pilote les relais sur l'autre. Chaque trame est vérifiée par somme de contrôle puis comparée au code tournant connu : un doublon ou un code trop en avance est rejeté, ce qui empêche de rejouer un signal enregistré.</p><p>Le moteur ne peut pas être alimenté dans les deux sens, les fins de course matérielles coupent le mouvement et un délai maximal de 60 secondes l'arrête. La radio est ignorée 200 ms après chaque arrêt. Un bouton sur la carte sert à l'appairage ; un appui de plus de 8 secondes efface tout.</p><p class=\"links\"><a href=\"assets/docs/somfy-rts-volet-v6-4.ino\" download>Télécharger le programme (.ino)</a></p>"
       }
     ]
   },
@@ -1005,8 +1025,8 @@
     "context": "Projet personnel · Dépannage d'un appareil domestique",
     "title": "Réparation d'un lave-vaisselle",
     "summary": "Depuis 2018, je répare les appareils de la maison. Le premier a été un lave-vaisselle.",
-    "role": "Je ne me souviens plus exactement de la panne. Je l'ai démonté et j'ai cherché ce qui n'allait pas ; je crois que j'ai peut-être seulement rebranché un tuyau. Le lave-vaisselle a ensuite refonctionné pendant plusieurs années.",
-    "reflection": "Ce n'est pas vraiment ce lave-vaisselle qui m'a donné envie de réparer d'autres appareils, même s'il a un peu aidé. Depuis tout petit, je démonte les appareils qui ne marchent plus pour voir ce qui pourrait fonctionner. Au début, une fois démonté, l'appareil avait en général plus de chances d'être cassé pour de bon que de remarcher. C'est en faisant qu'on apprend : avec le temps, j'ai fini par ne plus rendre la casse définitive, par réparer parfois, ou au moins par remettre l'appareil dans l'état où il était.",
+    "role": "Je ne me souviens plus précisément de la panne. Après avoir démonté l'appareil et recherché le défaut, je crois avoir simplement rebranché un tuyau. Le lave-vaisselle a ensuite fonctionné encore plusieurs années.",
+    "reflection": "Depuis mon enfance, je démonte les appareils hors service pour comprendre ce qui pourrait encore fonctionner. Au début, ils avaient souvent peu de chances de remarcher ensuite ; mais c'est en faisant que l'on apprend, et j'ai fini par ne plus les endommager, puis parfois par les réparer.",
     "competencies": [
       "C1",
       "C4"
@@ -1028,8 +1048,8 @@
     "domain": "perso",
     "context": "Projet personnel · Conception et réalisation d'un véhicule modifié",
     "title": "Une trottinette modifiée : siège en bois, clignotants et toit",
-    "summary": "Du primaire à la 5e, j'ai ajouté à une trottinette en fer un siège en bois, des clignotants et même un toit.",
-    "role": "Conception et réalisation seul, du primaire à la 5e.",
+    "summary": "Du primaire à la 5e, j'ai équipé une trottinette en fer d'un siège en bois, de clignotants et, pendant un temps, d'un toit.",
+    "role": "J'ai conçu et réalisé ces modifications moi-même.",
     "reflection": "J'ai passé moins de temps à la concevoir qu'à la réaliser.",
     "competencies": [
       "C2",
@@ -1047,22 +1067,22 @@
       {
         "titre": "La base",
         "texte": [
-          "Une grande trottinette en fer, non électrique, à roues gonflables de 20 à 30 cm."
+          "Il s'agit d'une grande trottinette en fer, non électrique, à roues gonflables de 20 à 30 cm de diamètre."
         ],
         "images": []
       },
       {
         "titre": "Le siège",
         "texte": [
-          "Deux montants en bois percés d'un trou lamé sont fixés sur l'axe arrière, de chaque côté de la roue, en liaison pivot.",
-          "Pour bloquer ce mouvement, une plaque métallique inclinée à 45° porte un troisième appui et le plancher."
+          "L'axe arrière fileté dépassait légèrement : j'y ai fixé, de part et d'autre de la roue, deux montants en bois qui portent le siège, percés d'un trou lamé pour loger la tête de vis. Ils étaient en liaison pivot autour de l'axe.",
+          "Pour bloquer cette rotation, j'ai ajouté devant la roue une plaque métallique pré-percée, inclinée à environ 45°, qui fixe aussi le plancher en plastique et reçoit un troisième montant. Le siège repose ainsi sur trois appuis."
         ],
         "images": []
       },
       {
         "titre": "À l'usage",
         "texte": [
-          "Mousse, carter souple, clignotants, et un toit pendant un temps. À l'école, parmi les trottinettes du commerce, la mienne faisait rigolo. Photo à ajouter."
+          "J'ai ajouté une mousse maintenue par un carter souple, des clignotants et, un temps, un toit. Je l'utilisais beaucoup sur les pistes goudronnées de l'école, où elle se distinguait des trottinettes, waveboards et rollers du commerce."
         ],
         "images": []
       }
@@ -1076,9 +1096,9 @@
     "domain": "froissartage",
     "context": "Projet personnel pour les camps · Machine à tailler les tenons",
     "title": "Un taille-tenons manuel, comme un gros taille-crayon",
-    "summary": "En 2023, j'ai conçu et fabriqué une machine pour tailler les tenons sans hachette ni ciseau à bois. Elle fonctionnait comme un gros taille-crayon. Elle n'a pas marché, mais j'ai compris pourquoi.",
-    "role": "J'ai dessiné les plans et fabriqué le modèle réel.",
-    "reflection": "Un échec instructif : un dimensionnement mal estimé, et une solution mal adaptée au besoin.",
+    "summary": "En 2023, j'ai conçu et fabriqué une machine destinée à tailler les tenons sans hachette ni ciseau à bois, sur le principe d'un taille-crayon. Elle n'a pas fonctionné ; j'en ai analysé les raisons.",
+    "role": "J'ai dessiné les plans et fabriqué le prototype.",
+    "reflection": "Cet échec m'a beaucoup appris, car j'avais mal estimé les efforts en jeu, et la solution n'était pas adaptée au besoin. Même si la machine avait fonctionné, je ne suis pas certain aujourd'hui qu'elle aurait fait gagner du temps.",
     "competencies": [
       "C1",
       "C2",
@@ -1108,7 +1128,7 @@
       {
         "titre": "L'idée",
         "texte": [
-          "Tailler un tenon sans hachette ni ciseau : un cône reçoit la perche, une lame tourne autour, des rouleaux la maintiennent."
+          "Le principe est celui d'un gros taille-crayon : un cône reçoit la perche, une lame tourne autour d'elle et des rouleaux la guident. Des manches permettent de faire tourner la machine et une vis de serrage règle la prise."
         ],
         "images": [
           "taille-tenon-3d"
@@ -1117,8 +1137,8 @@
       {
         "titre": "La version 3",
         "texte": [
-          "Environ 4 kg, datée de janvier 2024 : découpe, usinage, perçage, formage et soudure.",
-          "Le modèle 3D est refait après coup, l'original n'existe plus."
+          "J'ai dessiné trois versions. La troisième, datée de janvier 2024, pèse environ 4 kg selon mon estimation. Sa réalisation a nécessité découpe, usinage, perçage, formage, reprise d'usinage, soudure et montage.",
+          "Le modèle 3D présenté n'est pas l'original, qui n'existe plus : je l'ai refait plus tard avec davantage de soin. Les plans cotés et de présentation sont ceux de la version 3."
         ],
         "images": [
           "taille-tenon-presentation",
@@ -1126,9 +1146,10 @@
         ]
       },
       {
-        "titre": "Pourquoi ça n'a pas marché",
+        "titre": "Les raisons de l'échec",
         "texte": [
-          "La lame, un fer plat affûté, coupait mal : ses angles n'étaient pas assez réglés. Les efforts n'avaient rien à voir avec ceux d'un taille-crayon, il aurait fallu quelqu'un pour tenir le bois. Et c'est peu pratique sur des perches de 4 m."
+          "Trois raisons expliquent l'échec. La lame, un fer plat en acier taillé et affûté, coupait mal, et ses angles n'étaient pas réglés avec assez de précision.",
+          "Les efforts étaient sans commune mesure avec ceux d'un taille-crayon : une seconde personne aurait dû maintenir le bois pendant la rotation. Enfin, la machine est peu pratique sur des perches de 4 m ou plus."
         ],
         "images": []
       },
@@ -1148,9 +1169,9 @@
     "domain": "froissartage",
     "context": "Préparation des camps · Entretien du matériel",
     "title": "Préparer et affûter le matériel de camp",
-    "summary": "Toute l'année, il faut préparer le matériel : réparer, racheter des scies et des lames de scie, réaiguiser, affûter. En 2025, j'ai passé environ quatre heures à aiguiser les haches avec précision.",
-    "role": "J'ai affûté les haches avec les méthodes les plus efficaces que j'ai trouvées, sans abîmer l'outil. Pour les hachettes, j'ai suivi la méthode d'un site trouvé en ligne. À compléter : le nom du site, les pierres et les angles utilisés, et ce que j'ai racheté ou réparé d'autre.",
-    "reflection": "À compléter : ce que j'ai appris sur l'affûtage, et le temps que ça fait gagner ensuite au chantier.",
+    "summary": "Le matériel se prépare toute l'année : réparer, renouveler les scies et les lames, réaffûter. En 2025, j'ai consacré environ quatre heures à l'affûtage précis des haches.",
+    "role": "J'ai affûté les haches selon les méthodes les plus efficaces que j'ai trouvées, sans abîmer les outils. Pour les hachettes, j'ai suivi la méthode d'un site spécialisé.",
+    "reflection": "À compléter : ce que l'affûtage m'a appris et le temps qu'il fait gagner sur le chantier.",
     "competencies": [
       "C3",
       "C4"
@@ -1175,9 +1196,9 @@
     "domain": "perso",
     "context": "Projet personnel · Électronique embarquée",
     "title": "Caméra motorisée : une carte ESP32-S3 dans un boîtier de caméra orientable",
-    "summary": "J'ai ouvert une caméra de surveillance motorisée et j'y ai logé une carte ESP32-S3 avec une mini-caméra OV3660, fixée sur une plaquette de bois. Les moteurs pas à pas du boîtier servent à orienter l'ensemble.",
-    "role": "J'ai conçu le montage, la séparation en deux cartes, le programme et l'interface. Elle peut sembler finie, mais il faudrait la reprendre entièrement.",
-    "reflection": "Les problèmes les plus instructifs étaient des problèmes de ressources : mémoire, alimentation, temps partagé. J'ai appris à séparer les rôles.",
+    "summary": "J'ai ouvert une caméra de surveillance motorisée et y ai logé une carte ESP32-S3 avec une mini-caméra OV3660, les moteurs pas à pas d'origine assurant l'orientation.",
+    "role": "J'ai conçu l'ensemble : le montage dans le boîtier, la séparation en deux cartes, le programme et l'interface web. Le projet est bien avancé, mais il mériterait d'être entièrement repris.",
+    "reflection": "Les difficultés les plus instructives concernaient les ressources : la mémoire, l'alimentation et le partage du temps entre la vidéo et les moteurs. Cela m'a appris à répartir les rôles plutôt que de tout réunir sur une seule carte.",
     "competencies": [
       "C2",
       "C3"
@@ -1201,7 +1222,8 @@
       {
         "titre": "Le boîtier",
         "texte": [
-          "Une caméra de surveillance motorisée, orientable sur deux axes : deux cartes de commande, des moteurs pas à pas 28BYJ-48 et des fins de course qui recalent la position au démarrage."
+          "La caméra s'oriente sur deux axes, panoramique et inclinaison, grâce à des moteurs pas à pas 28BYJ-48 pilotés par leurs cartes de commande ; des fins de course recalent la position à chaque démarrage.",
+          "Dans la tête, la carte ESP32-S3 est fixée sur une plaquette de contreplaqué, calée par de la mousse et deux colliers. La mini-caméra est reliée par une nappe et les ports USB-C restent accessibles."
         ],
         "images": [
           "camera-interieur"
@@ -1210,7 +1232,7 @@
       {
         "titre": "Deux cartes",
         "texte": [
-          "Une ESP32-S3 avec une mini-caméra OV3660 s'occupe de la vidéo, une ESP32-S3 Mini commande les moteurs, pour qu'ils ne perturbent pas l'image."
+          "Une ESP32-S3 traite le flux vidéo et une ESP32-S3 Mini commande les moteurs, ce qui évite de perturber l'image. Il a fallu choisir des broches compatibles avec la carte SD et surveiller l'alimentation, les moteurs provoquant des chutes de tension."
         ],
         "images": [
           "camera-esp32s3"
@@ -1219,7 +1241,7 @@
       {
         "titre": "Le logiciel",
         "texte": [
-          "Tâches réparties sur les deux cœurs, erreurs de mémoire corrigées, et une page web pour piloter la caméra."
+          "Les tâches sont réparties sur les deux cœurs et synchronisées par un verrou (mutex). J'ai corrigé les erreurs d'allocation mémoire liées au flux vidéo. Une interface web légère permet d'orienter la caméra, de zoomer et de régler le capteur."
         ],
         "images": []
       }
@@ -1234,9 +1256,9 @@
     "domain": "perso",
     "context": "Chapelle Saint-Michel · Modélisation 3D",
     "title": "Chapelle Saint-Michel : trois versions d'un projet en 3D",
-    "summary": "La chapelle Saint-Michel n'a jamais été terminée : seule la voûte existe. J'ai modélisé en 3D son état actuel, puis les versions du projet qui doit la finir, prévu cette année scolaire.",
-    "role": "Le directeur m'a confié la mission par l'intermédiaire de son adjoint. J'ai dessiné les trois versions sous FreeCAD.",
-    "reflection": "Modéliser un existant demande plus de rigueur que dessiner une idée. Mais le projet est pensé pour ne pas dépendre d'une précision qu'on ne peut pas tenir.",
+    "summary": "La chapelle Saint-Michel est restée inachevée. J'ai modélisé en 3D son état actuel, puis les projets destinés à la terminer.",
+    "role": "Cette mission m'a été confiée par le directeur, par l'intermédiaire de son adjoint. J'ai réalisé les trois versions du modèle sous FreeCAD.",
+    "reflection": "Modéliser un bâtiment existant demande plus de rigueur que de dessiner une idée, car une cote fausse se retrouverait sur le chantier. Il ne faut pas pour autant viser une précision impossible à tenir : le projet est donc pensé pour conserver une certaine souplesse.",
     "competencies": [
       "C1",
       "C2"
@@ -1261,8 +1283,9 @@
       {
         "titre": "Le projet",
         "texte": [
-          "Commencée par un retraité, la chapelle s'est arrêtée à sa mort, il y a peut-être quarante ans : seule la voûte existe. L'établissement veut la finir, au lieu d'un bâtiment qui ressemble à un bunker.",
-          "Il n'y aura pas d'architecte : mes modèles sont le document de travail du chantier, inscrit au budget de l'année."
+          "Entrepris par un retraité, le chantier s'est interrompu à son décès, il y a peut-être quarante ans : seule la voûte avait été construite. L'établissement souhaite désormais l'achever avec une architecture plus soignée.",
+          "Aucun architecte n'interviendra : mes modèles servent de document de travail au chantier, inscrit au budget et prévu dans l'année.",
+          "La demande a été possible dans un établissement de quelques centaines d'élèves, où chacun se connaît."
         ],
         "images": [
           "ecole-chapelle-1"
@@ -1271,14 +1294,15 @@
       {
         "titre": "Relever l'existant",
         "texte": [
-          "J'ai mesuré au mètre tout ce qui pouvait l'être et calculé le reste à partir du cercle de la voûte. Précision : de l'ordre du centimètre."
+          "J'ai mesuré au mètre tout ce qui pouvait l'être. La voûte étant circulaire, certaines cotes ont été déduites par le calcul. La précision est de l'ordre du centimètre.",
+          "Il fallait reproduire fidèlement les formes complexes de la voûte, sans les approximer."
         ],
         "images": []
       },
       {
         "titre": "Les versions",
         "texte": [
-          "La version 1 est l'état actuel, les versions 2 et 3 sont les projets. L'adjoint du directeur me disait quoi changer, et je repartais sur une nouvelle version."
+          "La version 1 représente l'état actuel ; les versions 2 et 3 sont les projets qui en découlent. L'adjoint, chargé des aspects pratiques, me faisait part des modifications à apporter après chaque version, jusqu'à un résultat satisfaisant sur tous les points."
         ],
         "images": [
           "ecole-chapelle-2",
@@ -1302,9 +1326,9 @@
     "domain": "perso",
     "context": "Atelier du lycée · Modélisation 3D et plans",
     "title": "Un atelier pour le lycée : quatre versions en 3D et les plans cotés",
-    "summary": "J'ai dessiné un bâtiment d'atelier en quatre versions successives, puis je l'ai mis en plan à l'échelle avec cotes pour le présenter.",
-    "role": "Le directeur m'a confié le projet par son adjoint. L'idée et les dimensions étaient arrêtées : je les ai mises au propre.",
-    "reflection": "J'ai appris à rendre des croquis exploitables et à chercher des économies. L'architecte a sans doute modifié des points de génie civil, qui ne sont pas mon domaine.",
+    "summary": "J'ai dessiné un bâtiment d'atelier en quatre versions successives, puis établi ses plans cotés.",
+    "role": "Le directeur m'a confié ce projet par l'intermédiaire de son adjoint. L'idée et les dimensions étaient déjà arrêtées : à partir de croquis sur papier, je les mettais au propre, en plan et en 3D.",
+    "reflection": "Comme mon rôle consistait à mettre au propre un projet déjà défini, j'ai surtout appris à rendre des croquis exploitables, avec des plans lisibles, et à rechercher des économies. L'architecte a sans doute retenu l'idée générale, tout en modifiant certains points pour respecter des règles de génie civil, qui ne sont pas mon domaine.",
     "competencies": [
       "C1",
       "C2"
@@ -1335,14 +1359,14 @@
       {
         "titre": "Préparer avant l'architecte",
         "texte": [
-          "Arriver avec un projet clair évite des modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m."
+          "Présenter à l'architecte un projet clair évite des modifications payantes. Le bâtiment mesure 20,3 m de long, avec un étage ouvert de 7 m et un toit à 6,5 m de haut."
         ],
         "images": []
       },
       {
         "titre": "Quatre versions",
         "texte": [
-          "On me donnait des croquis papier, je les refaisais en 3D. Pour des raisons financières, nous avons essayé de réduire le bâtiment : toiture et dalle béton pèsent lourd."
+          "La première version servait à évaluer la faisabilité et le rendu ; les premiers plans ont ensuite permis d'étudier les possibilités. Pour des raisons financières, nous avons cherché à réduire les surfaces de toiture et de dalle, qui pèsent lourd dans le coût."
         ],
         "images": [
           "ecole-atelier-1",
@@ -1354,8 +1378,8 @@
       {
         "titre": "La mise en plan",
         "texte": [
-          "En janvier 2025, j'ai mis la version 4 en plan sous FreeCAD, à l'échelle et avec cotes.",
-          "Un architecte a repris le projet. Les travaux attendent le déplacement d'une ligne électrique."
+          "En janvier 2025, j'ai mis en plan la version 4 sous FreeCAD : vue d'ensemble et plan intérieur, à l'échelle et cotés.",
+          "Un architecte a ensuite repris le projet. Les travaux sont reportés jusqu'au déplacement, par le gestionnaire du réseau, d'une ligne électrique passant au-dessus du terrain."
         ],
         "images": [
           "ecole-atelier-plan-vue",
@@ -1379,9 +1403,9 @@
     "domain": "perso",
     "context": "Atelier du lycée · Plan d'aménagement",
     "title": "Plan des WC primaires : cloisons, cabines et cotes",
-    "summary": "J'ai dessiné et coté l'aménagement d'un bloc de WC pour les élèves de primaire : cabines, cloisons et passages, en vue globale et en vues 3D.",
-    "role": "La demande est venue de la direction, par l'intermédiaire de l'adjoint. J'ai dessiné le plan sous FreeCAD, avec quatre ou cinq versions successives ; la dernière, la version 5, date d'avril 2025, et c'est la seule que je publie ici. Le plan a bien été réalisé, mais je ne sais pas si le résultat est exactement conforme au dessin.",
-    "reflection": "Dessiner à partir de dimensions réelles oblige à tenir compte de ce qui existe déjà, et à accepter que le plan évolue plusieurs fois avant d'être juste.",
+    "summary": "J'ai dessiné et coté l'aménagement d'un bloc sanitaire pour les élèves de primaire : cabines, cloisons et passages, en vue d'ensemble et en 3D.",
+    "role": "La demande venait de la direction, par l'intermédiaire de l'adjoint. J'ai réalisé le plan sous FreeCAD, en quatre ou cinq versions, dont seule la dernière, datée d'avril 2025, est publiée ici. L'aménagement a bien été réalisé, mais je ne sais pas s'il est exactement conforme au dessin.",
+    "reflection": "Dessiner à partir de dimensions réelles oblige à tenir compte de l'existant, et à accepter que le plan évolue plusieurs fois avant d'être juste.",
     "competencies": [
       "C1",
       "C2"
@@ -1399,7 +1423,7 @@
     "link": "ecole-wc-plan.html",
     "theme": "concevoir",
     "summary_long": [
-      "Ce plan a beaucoup évolué avant la version 5, mais il est basé sur des dimensions réelles, relevées sur place : il ne s'agit pas d'une idée dessinée au hasard."
+      "Le plan a beaucoup évolué avant sa cinquième version. Il repose sur des dimensions relevées sur place."
     ]
   },
   {
@@ -1411,9 +1435,9 @@
     "domain": "perso",
     "context": "Atelier du lycée · Équipe atelier",
     "title": "Souder des tabourets pour le lycée : 297 sur 320",
-    "summary": "Plutôt que d'acheter des tabourets, le lycée a fait souder des barres découpées au laser. Sur 320, j'en ai soudé 297.",
-    "role": "La direction m'a confié ce travail par l'adjoint. Avec d'autres élèves, j'ai assuré l'essentiel de la soudure. Mon record : un tabouret en 6 minutes.",
-    "reflection": "Le gabarit a rendu la série régulière, mais en courant après la cadence j'ai parfois sacrifié la finition.",
+    "summary": "Plutôt que d'acheter des tabourets neufs, le lycée a fait souder des barres métalliques découpées au laser. J'en ai soudé 297 sur 320.",
+    "role": "La direction m'a confié ce travail par l'intermédiaire de l'adjoint. J'ai assuré l'essentiel de la soudure, avec d'autres élèves de l'équipe atelier. Mon record est d'un tabouret en six minutes.",
+    "reflection": "Le gabarit a permis d'obtenir une série régulière. Cependant, en privilégiant la cadence, j'ai parfois négligé la finition : j'aurais dû consacrer plus de temps à chaque tabouret.",
     "competencies": [
       "C3",
       "C4"
@@ -1441,7 +1465,7 @@
       {
         "titre": "Le choix",
         "texte": [
-          "Les tabourets du commerce pour collectivités sont chers. Acheter des barres prédécoupées au laser et les souder revenait moins cher ; je ne connais pas le chiffre de l'économie."
+          "Les tabourets neufs vendus aux collectivités sont coûteux. Il revenait moins cher d'acheter les barres prédécoupées au laser et de les assembler nous-mêmes. J'ignore le montant exact de l'économie, peut-être modeste, mais le résultat est solide : des pieds en tube rond de 2 mm d'épaisseur, reliés par des traverses de section carrée."
         ],
         "images": [
           "tabourets-serie"
@@ -1450,7 +1474,7 @@
       {
         "titre": "Pointer puis souder",
         "texte": [
-          "Les pièces posées sur un gabarit en bois sont pointées, puis soudées au MIG-MAG, avec un poste GYS Easymig 150."
+          "Le travail se déroulait en deux temps. Les pièces, maintenues en position sur un gabarit en bois, étaient d'abord pointées pour figer la forme ; le tabouret était ensuite soudé au procédé MIG-MAG, avec un poste GYS Easymig 150."
         ],
         "images": [
           "tabourets-poste",
@@ -1470,9 +1494,9 @@
     "page": true,
     "context": "Ce portfolio · Réalisation avec une IA",
     "title": "Ce portfolio : un site fait avec une IA, à partir de mon contenu",
-    "summary": "Les projets, les photos, les réussites et les échecs sont les miens. Les textes sont en bonne partie rédigés par Claude, une IA, en attendant que je les réécrive. La mise en page et le code ont aussi été réalisés avec elle.",
-    "role": "J'ai décidé du contenu, de l'organisation et de ce qui devait rester caché, puis j'ai relu et fait corriger chaque page.",
-    "reflection": "Avec une IA, le plus dur est de savoir ce qu'on veut et de vérifier que c'est vrai.",
+    "summary": "Les projets, les photos, les réussites et les échecs sont les miens. Les textes sont en bonne partie rédigés par Claude, une IA, en attendant que je les réécrive. La mise en page et le code ont également été réalisés avec elle.",
+    "role": "J'ai décidé du contenu, dirigé l'IA et vérifié les pages.",
+    "reflection": "Avec une IA, le plus difficile n'est pas d'obtenir une page, mais de savoir ce que l'on veut et de vérifier que chaque affirmation est exacte.",
     "competencies": [
       "C1",
       "C2",
@@ -1491,21 +1515,21 @@
       {
         "titre": "Ce que j'ai fait",
         "texte": [
-          "J'ai choisi le contenu et l'organisation, fixé ce qui devait rester privé, puis relu et fait corriger les pages."
+          "J'ai décidé du contenu, de l'organisation et de ce qui ne devait pas être publié, puis relu les pages et demandé des corrections. Une grande part du travail a consisté à cadrer : ne rien publier de confidentiel, flouter les visages, ne pas nommer les tiers."
         ],
         "images": []
       },
       {
         "titre": "Ce que l'IA a fait",
         "texte": [
-          "Le HTML, le CSS, le JavaScript, le classement par compétence, et une bonne partie des textes, à partir de ce que je lui ai raconté."
+          "Le HTML, le CSS, le JavaScript et le classement par compétence et par situation, ainsi qu'une bonne partie des textes, à partir de mes explications."
         ],
         "images": []
       },
       {
-        "titre": "Comment ça tient",
+        "titre": "Le fonctionnement",
         "texte": [
-          "Un site statique sur GitHub Pages, sans framework. 27 tests automatiques vérifient les liens et les images avant chaque publication."
+          "Un site statique publié avec GitHub Pages, sans framework ni étape de compilation. Des tests automatiques vérifient les liens et les images avant chaque publication."
         ],
         "images": []
       },
@@ -1526,9 +1550,9 @@
     "domain": "froissartage",
     "context": "Projet personnel · Fonderie et scoutisme (en cours)",
     "title": "Une monnaie pour le grand jeu : couler nos propres pièces",
-    "summary": "Pour compter les gains d'un grand jeu, la troupe utilise des rondelles de bois découpées à la va-vite. Je veux faire de vraies pièces en métal : j'ai comparé le frappage et la coulée en moule de sable, et fait imprimer en 3D la grappe de pièces qui sert de modèle. Les premiers essais sont coulés.",
-    "role": "J'ai eu l'idée, défini le besoin, comparé les solutions et choisi la méthode. Le dessin 3D a été fait par l'IA, sous ma direction. À compléter : captures de la session de modélisation avec SolidWorks.",
-    "reflection": "Les reliefs passent bien dans le sable ; les petits textes et les bavures restent à régler.",
+    "summary": "Lors du grand jeu, la troupe compte les gains avec des rondelles de bois. J'ai donc entrepris de couler une monnaie en métal, à partir d'une grappe modèle imprimée en 3D. Les premiers essais sont coulés.",
+    "role": "J'ai eu l'idée, défini le besoin, comparé les solutions et choisi la méthode. Le modèle 3D a été réalisé par une IA, sous ma direction.",
+    "reflection": "Les premiers essais montrent que le sable reprend bien les reliefs. Il reste cependant à améliorer la lisibilité des petites inscriptions et à limiter les bavures.",
     "competencies": [
       "C1",
       "C2",
@@ -1564,7 +1588,7 @@
       "monnaie-pieces-essai": "Deux pièces d'essai.",
       "monnaie-bavures": "Des pièces brutes, avec leurs bavures.",
       "monnaie-batteries": "Les vieilles batteries de voiture.",
-      "monnaie-chargeur": "Le télescopique appuie sur la batterie pour la casser.",
+      "monnaie-chargeur": "Le chariot télescopique appuie sur la batterie pour la casser.",
       "monnaie-batterie-ouverte": "Une batterie ouverte.",
       "monnaie-rincage": "Le rinçage à l'eau.",
       "monnaie-plaques": "Les morceaux récupérés.",
@@ -1582,22 +1606,23 @@
       {
         "titre": "Le besoin",
         "texte": [
-          "À la fin d'un grand jeu, les pièces gagnées comptent pour désigner l'équipe gagnante. Aujourd'hui, ce sont des rondelles de bois coupées à la cisaille. Je veux notre propre monnaie, 50 à 100 pièces en métal."
+          "À la fin d'un grand jeu, le nombre de pièces gagnées contribue à désigner l'équipe victorieuse. Ces pièces sont aujourd'hui de petites rondelles de bois découpées à la cisaille. Je souhaite doter la troupe de sa propre monnaie, soit 50 à 100 pièces en métal."
         ],
         "images": []
       },
       {
         "titre": "Frapper ou couler",
         "texte": [
-          "Les pièces du commerce sont frappées : il faudrait une matrice et un métal assez mou. L'autre solution est de les couler chez moi dans un moule de sable. Le zinc fond trop haut ; il reste l'étain, qui coûte cher, ou le plomb. À choisir."
+          "J'ai comparé deux procédés. La frappe, employée pour les pièces du commerce, demande une matrice et un métal assez tendre (plomb, étain, laiton), éventuellement à partir de flans vierges peu coûteux.",
+          "La coulée dans un moule en sable fin est réalisable chez moi, en étain, coûteux, ou en plomb. Le zinc exige une température trop élevée. Le choix du métal reste à arrêter."
         ],
         "images": []
       },
       {
         "titre": "La grappe modèle",
         "texte": [
-          "J'ai repris la méthode vue en fonderie à l'IUT : un modèle imprimé en 3D, en grappe. Le dessin 3D a été fait par Claude, une IA qui a piloté SolidWorks, à partir d'une image générée par Gemini. Je voulais passer mon temps sur la fonderie, pas sur la CAO.",
-          "Merci à l'IUT et au professeur de fonderie pour l'imprimante 3D."
+          "J'ai repris la méthode vue à l'IUT : un modèle imprimé en 3D, disposé en grappe. Parti d'une image générée par Gemini, j'ai fait modéliser la grappe sous SolidWorks par Claude, une IA, afin de consacrer mon temps à la fonderie plutôt qu'à la CAO, même s'il aurait été plus satisfaisant de tout réaliser moi-même.",
+          "La version actuelle est simplifiée par rapport aux précédentes. Je remercie l'IUT et le professeur de fonderie de m'avoir permis d'utiliser l'imprimante 3D ; pour les tirages suivants, je solliciterai plutôt un Fab Lab ouvert aux étudiants."
         ],
         "images": [
           "monnaie-modele-ia",
@@ -1610,8 +1635,8 @@
         "titre": "Récupérer le plomb",
         "prive": true,
         "texte": [
-          "De vieilles batteries de voiture, cassées en appuyant dessus avec un télescopique. Il faut beaucoup de précautions : évacuer l'acide à la déchetterie, rincer, puis sortir les plaques.",
-          "Une batterie me donne environ 1,5 kg de plomb, et une pièce pèse environ 25 g : une soixantaine de pièces par batterie."
+          "Le plomb provient de batteries de voiture usagées, que je casse en appuyant dessus avec un chariot télescopique. L'opération exige de nombreuses précautions : évacuer l'acide en déchetterie, rincer, puis extraire les plaques.",
+          "Une batterie fournit environ 1,5 kg de plomb ; une pièce pesant environ 25 g, cela représente une soixantaine de pièces."
         ],
         "images": [
           "monnaie-batteries",
@@ -1625,7 +1650,7 @@
         "titre": "La fonte",
         "prive": true,
         "texte": [
-          "Les morceaux fondent dans une casserole, les crasses restent en surface. On obtient un lingot à la forme du récipient."
+          "Les éléments rincés sont fondus dans une casserole ; les crasses restent en surface. Après refroidissement, on obtient un lingot à la forme du récipient."
         ],
         "images": [
           "monnaie-casserole",
@@ -1637,7 +1662,7 @@
       {
         "titre": "Un moule monovalve",
         "texte": [
-          "Finalement, le moule n'a qu'une partie : c'est plus simple. La grappe est posée au fond d'un cylindre, on tasse le sable, on retourne et on retire le modèle. Le métal est coulé à découvert, une seule face est donc en relief."
+          "J'ai finalement retenu un moule en une seule partie, plus simple. La grappe est placée au fond d'un cylindre, le sable est tassé par-dessus, puis le tout est retourné et le modèle retiré. La coulée se fait à découvert : les pièces ne présentent qu'une face en relief."
         ],
         "images": [
           "monnaie-moule-grappe",
@@ -1648,8 +1673,8 @@
       {
         "titre": "Les premiers essais",
         "texte": [
-          "Le sable reprend bien les lauriers, le chiffre et le cœur. Le texte du pourtour se lit mal : il sortait déjà à moitié effacé de l'impression 3D.",
-          "Deux empreintes sont abîmées, et le métal déborde : il reste des bavures à ébarber."
+          "Pour un premier essai, le métal a été versé directement dans deux empreintes. Le sable restitue bien les lauriers, le chiffre et le cœur ; l'inscription du pourtour, déjà peu marquée à l'impression 3D, reste difficile à lire.",
+          "Deux empreintes sont abîmées et le métal déborde, laissant des bavures à éliminer."
         ],
         "images": [
           "monnaie-premier-essai",
@@ -1660,7 +1685,7 @@
       {
         "titre": "Le lien avec l'IUT",
         "texte": [
-          "Ces pièces demandent à peu près les mêmes compétences que les porte-clés du TP de <a href=\"but-fonderie.html\">fonderie</a>, en plus fin : 3 mm d'épaisseur. Mon porte-clés n'avait pas son modèle dans cette grappe."
+          "Ces pièces mobilisent les mêmes compétences que les porte-clés du TP de <a href=\"but-fonderie.html\">fonderie</a>, avec une difficulté supplémentaire : elles sont plus petites et bien plus fines, 3 mm d'épaisseur. Mon porte-clés du TP n'avait pas son modèle dans la grappe présentée."
         ],
         "images": [
           "fonderie-grappe-porte-cles"

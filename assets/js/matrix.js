@@ -3,6 +3,8 @@ import { matches } from "./filters.js";
 import { mountToolbar, describe } from "./filters-ui.js";
 import { competenceChip, situationChip } from "./chips.js";
 
+const prive = new URLSearchParams(location.search).has("prive");
+
 const root = $("#matrix-root");
 try {
   const [ref, preuves] = await Promise.all([loadJSON("competences"), loadJSON("preuves")]);
@@ -30,7 +32,7 @@ try {
     body.innerHTML = rows.map((p) => `
       <tr id="row-${p.id}">
         <td><a href="realisations.html#${p.id}">${esc(p.title)}</a>
-          <span class="origin">${esc(p.period)} · <a href="realisations.html?d=${p.domain}">${esc(domainName[p.domain])}</a></span></td>
+          <span class="origin">${!prive && p.period.startsWith("À compléter") ? "" : `${esc(p.period)} · `}<a href="realisations.html?d=${p.domain}">${esc(domainName[p.domain])}</a></span></td>
         <td><div class="chips">${p.situations.map((s) => situationChip(s, situations.find((x) => x.id === s)?.name)).join("")}</div></td>
         ${competences.map((c) => `<td class="mark${p.competencies.includes(c.id) ? " on" : ""}" data-c="${c.id}">${p.competencies.includes(c.id)
           ? `<a class="dot-link" href="realisations.html#${p.id}" aria-label="${c.id} mobilisée : voir la preuve « ${esc(p.title)} »"><span class="dot"></span></a>`

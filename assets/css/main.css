@@ -877,3 +877,4 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .foot-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem 2rem; padding-bottom: 1.2rem; }
 .foot-nav { display: block; }
 .foot-nav ul { display: flex; flex-wrap: wrap; gap: .4rem 1.8rem; }
+html:not(.mode-prive) .todo { display: none; }
