@@ -896,3 +896,48 @@ html:not(.mode-prive) .todo { display: none; }
 .annees { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1rem; }
 .annees a { padding: .2rem .7rem; border: 1px solid #d5dee6; background: var(--surface); text-decoration: none; }
 .annees a[aria-current] { background: var(--blue); color: #fff; }
+
+/* Matrice des compétences : tuiles, boutons de filtre, lignes illustrées */
+.f-stage { --c: #7a5c00; }
+.mx-comp { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; }
+.mx-tuile { display: grid; gap: .1rem; text-align: left; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid #d5dee6; padding: .7rem .8rem; cursor: pointer; }
+.mx-tuile b { font: 700 1.8rem/1 var(--display); color: var(--blue); }
+.mx-tuile span { font-weight: 600; line-height: 1.2; }
+.mx-tuile em { font-style: normal; font-size: .8rem; color: var(--muted); }
+.mx-tuile i { display: block; height: .4rem; margin-top: .3rem; background: linear-gradient(90deg, var(--blue) var(--part, 0%), #dbe4ec var(--part, 0%)); }
+.mx-tuile[aria-pressed="true"] { background: var(--blue); color: #fff; }
+.mx-tuile[aria-pressed="true"] b, .mx-tuile[aria-pressed="true"] em { color: #fff; }
+.mx-tuile[aria-pressed="true"] i { background: linear-gradient(90deg, #fff var(--part, 0%), #ffffff40 var(--part, 0%)); }
+.mx-filtres { display: grid; gap: .6rem; margin-top: 1rem; }
+.mx-filtres div { display: flex; flex-wrap: wrap; gap: .4rem; }
+.puce { font: 600 .9rem var(--sans); color: var(--ink); background: var(--surface); border: 1px solid #d5dee6; border-bottom: 3px solid var(--c, var(--blue)); padding: .45rem .75rem; min-height: 2.5rem; cursor: pointer; }
+.puce small { font-weight: 400; }
+.puce[aria-pressed="true"] { background: var(--c, var(--blue)); border-color: var(--c, var(--blue)); color: #fff; }
+.mx-filtres input { font: inherit; padding: .55rem .7rem; border: 1px solid var(--line-strong); background: #fff; max-width: 22rem; width: 100%; box-sizing: border-box; }
+.mx-compte { margin: 1rem 0 0; color: var(--muted); font-size: .9rem; }
+.mx-raz { font: inherit; background: none; border: 0; color: var(--blue); text-decoration: underline; cursor: pointer; }
+.mx-liste h3 { margin: 1.4rem 0 .5rem; padding-left: .6rem; border-left: 6px solid var(--c); }
+.mx-liste h3 small { color: var(--muted); font-weight: 400; }
+.mx-liste section > ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.mx-ligne { position: relative; display: grid; grid-template-columns: 4.5rem 1fr auto; align-items: center; gap: .8rem; padding-right: .7rem; background: var(--surface); border: 1px solid #d5dee6; border-left: 4px solid var(--c); }
+.mx-ligne img, .mx-vide { width: 4.5rem; height: 4rem; object-fit: cover; background: #dbe4ec; }
+.mx-titre a { display: block; font-weight: 600; line-height: 1.25; text-decoration: none; color: var(--ink); }
+.mx-titre a::after { content: ""; position: absolute; inset: 0; } /* toute la ligne est cliquable */
+.mx-titre span { font-size: .76rem; color: var(--muted); }
+.mx-ligne:hover { border-color: var(--c); }
+.mx-cases { display: flex; gap: .2rem; list-style: none; margin: 0; padding: 0; }
+.mx-cases li { width: 1.75rem; height: 1.75rem; display: grid; place-items: center; font: 700 .75rem var(--display); background: #e8eef3; color: #9aabb9; }
+.mx-cases li.on { background: var(--blue); color: #fff; }
+@media (max-width: 899px) { .mx-liste section > ul { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .mx-comp { grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .mx-tuile b { font-size: 1.4rem; } .mx-tuile span { font-size: .85rem; }
+  .puce small { display: none; }
+  .mx-ligne { grid-template-columns: 4rem 1fr; gap: .1rem .7rem; }
+  .mx-ligne img, .mx-vide { grid-row: span 2; width: 4rem; height: 100%; min-height: 4.6rem; }
+  .mx-titre { padding-top: .35rem; }
+  .mx-cases { padding-bottom: .4rem; } .mx-cases li { width: 1.6rem; height: 1.3rem; }
+}
+@media print { .mx-filtres, .mx-raz { display: none; } }
+.mx-liste section { padding: 0; border: 0; }
+@media (max-width: 640px) { body:has(#matrix-root) .title-fig { display: none; } }
