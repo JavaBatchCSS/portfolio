@@ -127,18 +127,18 @@ wr("but-gmp.html", page("BUT GMP : travaux de formation", "Travaux de première 
 PARTIES = {"scout": ("Scoutisme", "scoutisme.html"), "info": ("Informatique", "service-informatique.html"),
            "but": ("BUT GMP", "but-gmp.html"), "lycee": ("Au lycée", "lycee.html"), "perso": ("Projets perso", "profil.html")}
 # Échelle : chaque année reçoit une largeur (en %) selon son activité ; les graduations marquent les trimestres.
-ANNEES = [(2024, 18), (2025, 34), (2026, 48)]
+ANNEES = [(2025, 44), (2026, 56)]
 # (année, moment dans l'année de 0 à 1, partie, titre, lien, image, texte alternatif), dans l'ordre du temps ;
 # les cartes alternent au-dessus et au-dessous de l'axe.
 FRISE = [
-    (2024, .55, "scout", "Tente en escalier", "tente-2024.html", "tente-2024-camp", "Tente en escalier au camp"),
     (2025, .10, "lycee", "Chapelle en 3D", "ecole-chapelle-3d.html", "ecole-chapelle-1", "Modèle 3D de la chapelle"),
     (2025, .35, "lycee", "Atelier en 3D", "ecole-atelier-3d.html", "ecole-atelier-1", "Modèle 3D de l'atelier"),
     (2025, .55, "lycee", "297 tabourets", "ecole-soudure-tabourets.html", "tabourets-serie", "Tabourets soudés"),
-    (2025, .80, "scout", "Tente 8 places", "tente-2025.html", "tente-baches", "Tente 2025 terminée"),
+    (2025, .62, "scout", "Tente 2025", "tente-2025.html", "tente-baches", "Tente 2025 terminée"),
     (2026, .38, "perso", "Volet roulant", "volet-roulant-esp32.html", "volet-caisson", "Volet roulant dans son caisson"),
     (2026, .50, "info", "Boutique en ligne", "boutique-gdb.html", "tool-boutique", "Accueil de la boutique en ligne"),
     (2026, .65, "info", "IGR ScoutMap", "igr-scoutmap.html", "tool-scoutmap", "Carte de l'outil IGR ScoutMap"),
+    (2026, .58, "scout", "Tente 2026", "tente-2026.html", "evolution-02", "Modèle 3D de la tente 2026"),
     (2026, .80, "but", "Profil d'aile", "but-aile-bois.html", "but-aile-1", "Profil d'aile en balsa"),
 ]
 # Les autres : assets/js/frise.js en tire une de 2025 et deux de 2026 à chaque chargement.
@@ -168,8 +168,11 @@ for (an, m, c, t, l, im, alt), autre in CARTES:
         classe += (" haut" if rang % 2 == 0 else " bas") + (" debut-an" if an != annee else "")
         masque, rang, annee = "", rang + 1, an
     x_ = min(94.5, debut[an][0] + m * debut[an][1])
+    detail = ""
+    if t.startswith("Tente 20"):  # la tente est l'élément principal du camp : carte plus grande
+        classe, detail = classe + " phare", "<small>et installations du camp</small>"
     items += f'''
-        <li class="{classe}" data-an="{an}" data-x="{x_:.1f}"{" data-autre" if autre else ""} style="--x:{x_:.1f}%"{masque}><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><b>{t}</b></a></li>'''
+        <li class="{classe}" data-an="{an}" data-x="{x_:.1f}"{" data-autre" if autre else ""} style="--x:{x_:.1f}%"{masque}><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><b>{t}{detail}</b></a></li>'''
 legende = "".join(f'<li class="f-{c}"><a href="{l}">{nom}</a></li>' for c, (nom, l) in PARTIES.items())
 bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes principales réalisations</h2>
       <div class="frise-scroll" tabindex="0" role="region" aria-label="Frise des réalisations principales"><div class="frise-temps"><div class="frise-axe" aria-hidden="true">{axe}</div>

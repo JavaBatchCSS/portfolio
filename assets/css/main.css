@@ -836,7 +836,7 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .f-scout { --c: var(--bois); } .f-info { --c: var(--info); } .f-but { --c: var(--but); } .f-lycee { --c: #7a3e8e; } .f-perso { --c: #54646f; }
 .frise { padding-block: 0 2.5rem; }
 .frise-scroll { overflow-x: auto; margin-top: .8rem; }
-.frise-temps { position: relative; min-width: 920px; height: 18.5rem; }
+.frise-temps { position: relative; min-width: 920px; height: 25rem; }
 .frise-axe { position: absolute; left: 0; right: 0; top: calc(50% - 1.1rem); height: 2.2rem; background: var(--blue); }
 .frise-axe .an { position: absolute; top: 0; bottom: 0; box-sizing: border-box; padding-left: .5rem; border-left: 2px solid #fff; color: #fff; font: 700 1.1rem/2.2rem var(--display); }
 .frise-axe i { position: absolute; bottom: 0; width: 1px; height: .55rem; background: #9fb4c8; }
@@ -854,6 +854,9 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .frise-temps img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .frise-temps b { display: block; padding: .2rem .35rem; font-size: .78rem; line-height: 1.25; text-align: center; }
 .frise-temps a:hover b { color: var(--c); }
+.frise-temps small { display: block; font-size: .7rem; font-weight: 400; color: var(--ink); }
+.frise-temps li.phare { width: 14.5%; }
+.frise-temps li.phare b { font-size: .95rem; }
 .frise-pied { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; margin-top: 1.5rem; }
 .frise-pied ul { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; list-style: none; margin: 0; padding: 0; }
 .frise-pied ul a { text-decoration: none; color: var(--ink); }
@@ -871,6 +874,8 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
   .frise-temps li.haut a, .frise-temps li.bas a { display: flex; align-items: center; gap: .8rem; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #d5dee6 #d5dee6 #d5dee6 var(--c); }
   .frise-temps img { width: 6rem; flex: none; }
   .frise-temps b { font-size: .95rem; text-align: left; }
+  .frise-temps li.phare { width: auto; }
+  .frise-temps li.phare img { width: 8.5rem; }
 }
 
 /* Pied de page allégé */

@@ -6,7 +6,10 @@ const choisies = new Set([...tirer("2025", 1), ...tirer("2026", 2)]);
 const visibles = cartes.filter((c) => !("autre" in c.dataset) || choisies.has(c));
 
 // Alternance au-dessus / au-dessous, puis écart minimal entre deux cartes du même côté (en % de la largeur).
-const ECART = 10.8, BORD = 94.5;
+// Les cartes « phare » (les tentes) sont plus larges que les autres.
+const largeur = (c) => (c.classList.contains("phare") ? 14.5 : 10.5);
+const ecart = (a, b) => (largeur(a.c) + largeur(b.c)) / 2 + 0.3;
+const bord = (p) => 99.7 - largeur(p.c) / 2;
 const cotes = [[], []];
 let annee = null;
 visibles.forEach((c, i) => {
@@ -18,7 +21,7 @@ visibles.forEach((c, i) => {
   cotes[i % 2].push({ c, x: Number(c.dataset.x) });
 });
 cotes.forEach((cote) => {
-  cote.forEach((p, i) => { if (i) p.x = Math.max(p.x, cote[i - 1].x + ECART); });
-  for (let i = cote.length - 1; i >= 0; i--) cote[i].x = Math.min(cote[i].x, i === cote.length - 1 ? BORD : cote[i + 1].x - ECART);
+  cote.forEach((p, i) => { if (i) p.x = Math.max(p.x, cote[i - 1].x + ecart(cote[i - 1], p)); });
+  for (let i = cote.length - 1; i >= 0; i--) cote[i].x = Math.min(cote[i].x, i === cote.length - 1 ? bord(cote[i]) : cote[i + 1].x - ecart(cote[i], cote[i + 1]));
   cote.forEach((p) => p.c.style.setProperty("--x", `${p.x.toFixed(1)}%`));
 });

@@ -120,7 +120,7 @@ const MODELS = {
     },
   },
   "2025": {
-    label: "Version D (2025)", file: "assets/3d/tente-2025.x3d", center: "-2405 1700 1779.89",
+    label: "Tente 2025", file: "assets/3d/tente-2025.x3d", center: "-2405 1700 1779.89",
     views: {
       iso:   { label: "Isométrique", position: "6260.55 -6965.55 10445.4", orientation: "0.742906 0.307722 0.594473 1.21712" },
       front: { label: "Face",        position: "-2405 -13309.2 1779.89",  orientation: "1 0 0 1.5708" },
