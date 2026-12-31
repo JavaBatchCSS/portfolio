@@ -1160,6 +1160,9 @@
         "images": [],
         "html": "<h3>Explorer en 3D</h3><div class=\"viewer-select\"><label for=\"model-select\">Modèle affiché</label><select id=\"model-select\"><option value=\"taille-tenon\">Taille-tenon n°3</option></select></div><div class=\"viewer\" id=\"viewer-box\"><div class=\"placeholder\"><p>Modèle 3D chargé à la demande.</p><button class=\"btn\" id=\"load-3d\" type=\"button\">Charger le modèle 3D</button></div></div><div class=\"viewer-bar\" id=\"viewer-bar\" hidden><button type=\"button\" data-view=\"iso\">Isométrique</button><button type=\"button\" data-view=\"front\">Face</button><button type=\"button\" data-view=\"right\">Droite</button><button type=\"button\" data-view=\"top\">Dessus</button><span class=\"hint\">Glisser : tourner · Molette : zoom · Maj + glisser : déplacer</span></div><script type=\"module\" src=\"assets/js/viewer.js\"></script>"
       }
+    ],
+    "aussi": [
+      "perso"
     ]
   },
   {
@@ -1692,6 +1695,9 @@
           "fonderie-grappe-porte-cles"
         ]
       }
+    ],
+    "aussi": [
+      "perso"
     ]
   }
 ]

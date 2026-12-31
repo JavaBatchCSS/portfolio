@@ -38,7 +38,7 @@ export function matches(preuve, filters, domaines) {
   if (filters.s && !preuve.situations.includes(filters.s)) return false;
   if (filters.d) {
     const parent = domaines.find((x) => x.id === preuve.domain)?.parent;
-    if (preuve.domain !== filters.d && parent !== filters.d) return false;
+    if (preuve.domain !== filters.d && parent !== filters.d && !preuve.aussi?.includes(filters.d)) return false;
   }
   if (filters.q) {
     const haystack = [preuve.title, preuve.summary, preuve.context].join(" ").toLowerCase();

@@ -92,8 +92,8 @@
     {
       "id": "perso",
       "name": "Projets personnels",
-      "summary": "Électronique embarquée, hors formation.",
-      "page": "but-electronique-embarquee.html"
+      "summary": "Réparations, électronique et fabrications menées à titre personnel.",
+      "page": "perso.html"
     }
   ],
   "themes": [

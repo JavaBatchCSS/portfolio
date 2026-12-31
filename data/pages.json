@@ -5,6 +5,11 @@
   "text": "Présentation, scoutisme, froissartage, informatique, première année de BUT GMP"
  },
  {
+  "url": "perso.html",
+  "title": "Projets personnels",
+  "text": "Monnaie du grand jeu, taille-tenons, trottinette, volet roulant, centrale vapeur, lave-vaisselle, caméra ESP32, électronique"
+ },
+ {
   "url": "scoutisme.html",
   "title": "Scoutisme",
   "text": "Troupe Saint-Elme Carcassonne, patrouille du Cerf, second, chef de patrouille, camp, froissartage, bois coupé sur place"

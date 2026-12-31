@@ -65,9 +65,10 @@ for dom, items in groups.items():
         if dom in HUBS:
             parent, dd, navp = HUBS[dom]
         else:
-            parent = ("but-gmp.html", "BUT GMP") if dom == "but" else ("profil.html", "Profil")
-            dd = '<span class="dom d-but">BUT GMP</span>' if dom == "but" else '<span class="dom">Projet personnel</span>'
-            navp = "but-gmp.html" if dom == "but" else "profil.html"
+            autre = ("profil.html", "Profil") if x["id"] == "stage-fldi" else ("perso.html", "Projets perso")
+            parent = ("but-gmp.html", "BUT GMP") if dom == "but" else autre
+            dd = '<span class="dom d-but">BUT GMP</span>' if dom == "but" else f'<span class="dom">{"Stage" if x["id"] == "stage-fldi" else "Projet personnel"}</span>'
+            navp = "but-gmp.html" if dom == "but" else parent[0]
         links = [f'<a href="{parent[0]}">{parent[1]}</a>', f'<a href="competences.html#row-{x["id"]}">Dans la matrice</a>', f'<a href="realisations.html#{x["id"]}">Dans les réalisations</a>']
         main = f'    <section><div class="wrap">\n        <div class="gallery photos{" gallery-grid" if len(x["images"]) >= 3 else ""}">{figs}</div>\n        <div class="proof-notes">{notes}{x.get("extra_html","")}</div>\n      </div></section>'
         if x.get("parties"):
@@ -93,8 +94,10 @@ def first_sentence(t, limit=170):
     return m.group(1) if m else t
 
 def card(x):
+    img = x["images"][0] if x["images"] else None  # certaines fiches n'ont pas encore de photo
+    photo = f'<a href="{x["id"]}.html" class="thumb-link"><img src="assets/img/{img}-800.webp" alt="{x["alt"][img]}" loading="lazy"></a>' if img else ""
     return f'''
-          <article class="card"><a href="{x["id"]}.html" class="thumb-link"><img src="assets/img/{x["images"][0]}-800.webp" alt="{x["alt"][x["images"][0]]}" loading="lazy"></a><h3><a href="{x["id"]}.html">{x["title"]}</a></h3><p>{first_sentence(x["summary"])}</p>
+          <article class="card">{photo}<h3><a href="{x["id"]}.html">{x["title"]}</a></h3><p>{first_sentence(x["summary"])}</p>
             <p class="links"><span>{" ".join(f'<a class="chip" href="competences.html?c={c}#matrice">{c}</a>' for c in x["competencies"])} {" ".join(f'<a class="chip situation" href="competences.html?s={s}#matrice">{s}</a>' for s in x["situations"])}</span></p><a class="card-link" href="{x["id"]}.html">Lire la fiche</a></article>'''
 
 BUT_GROUPS = [
@@ -123,9 +126,24 @@ body += f'''{cards}
     </div></section>'''
 wr("but-gmp.html", page("BUT GMP : travaux de formation", "Travaux de première année du BUT GMP : SAÉ profil d'aile, tôlerie, usinage CNC, fonderie, analyse de systèmes, mesures.", body, "but-gmp.html"))
 
+# Rubrique « Projets perso » : certains éléments figurent aussi dans une autre rubrique.
+PERSO_GROUPS = [
+    ("fabriquer", "Fabriquer", "Des objets conçus et réalisés de mes mains, dont certains servent aussi au scoutisme.", ["monnaie-grand-jeu", "taille-tenons", "trottinette-modifiee"]),
+    ("reparer", "Réparer", "Comprendre une panne et remettre un appareil en service.", ["volet-roulant-esp32", "but-centrale-vapeur", "lave-vaisselle-2018"]),
+    ("electronique", "Électronique programmée", "Des montages autour de cartes ESP32, également présentés dans la rubrique Informatique.", ["camera-esp32-s3", "but-electronique-embarquee"]),
+]
+touts = {x["id"]: x for x in P}
+cartes_perso = "".join(f'''
+    <section class="group" id="{gid}"><div class="wrap"><div class="group-head"><h2>{gt}</h2><p>{gd}</p></div><div class="cards cards-photo">{"".join(card(touts[i]) for i in ids)}
+        </div></div></section>''' for gid, gt, gd, ids in PERSO_GROUPS)
+body = "\n    ".join([crumbs([("index.html", "Accueil"), ("perso.html", "Projets perso")]),
+    title("Hors formation", "Projets personnels", "Ce que je répare, fabrique et programme à titre personnel. Certaines réalisations rejoignent le scoutisme ou l'informatique : on les retrouve dans les deux rubriques."),
+    cart('<span class="dom">Projets personnels</span>', ["C1", "C2", "C3", "C4"], ['<a href="scoutisme.html">Scoutisme</a>', '<a href="service-informatique.html">Informatique</a>', '<a href="competences.html?d=perso#matrice">Matrice filtrée</a>'])])
+wr("perso.html", page("Projets personnels", "Projets personnels : fabrications, réparations et électronique programmée.", body + cartes_perso, "perso.html"))
+
 # Frise horizontale de l'accueil : les réalisations principales, de la plus ancienne à la plus récente.
 PARTIES = {"scout": ("Scoutisme", "scoutisme.html"), "info": ("Informatique", "service-informatique.html"),
-           "but": ("BUT GMP", "but-gmp.html"), "lycee": ("Au lycée", "lycee.html"), "perso": ("Projets perso", "profil.html")}
+           "but": ("BUT GMP", "but-gmp.html"), "lycee": ("Au lycée", "lycee.html"), "perso": ("Projets perso", "perso.html")}
 # Échelle : chaque année reçoit une largeur (en %) selon son activité ; les graduations marquent les trimestres.
 ANNEES = [(2025, 44), (2026, 56)]
 # (année, moment dans l'année de 0 à 1, partie, titre, lien, image, texte alternatif), dans l'ordre du temps ;

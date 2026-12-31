@@ -35,6 +35,12 @@ test("href assemble page, filtres et ancre", () => {
   assert.equal(href("realisations.html", {}), "realisations.html");
 });
 
+test("matches : une preuve peut relever d'un second thème (aussi)", () => {
+  const x = p({ domain: "froissartage", aussi: ["perso"] });
+  assert.ok(matches(x, { d: "perso" }, domaines));
+  assert.ok(matches(x, { d: "froissartage" }, domaines));
+  assert.ok(!matches(x, { d: "but" }, domaines));
+});
 test("matches : le domaine parent (scoutisme) couvre ses branches", () => {
   assert.ok(matches(p({ domain: "froissartage" }), { d: "scoutisme" }, domaines));
   assert.ok(matches(p({ domain: "informatique" }), { d: "scoutisme" }, domaines));
