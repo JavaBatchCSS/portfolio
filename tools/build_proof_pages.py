@@ -141,11 +141,57 @@ body = "\n    ".join([crumbs([("index.html", "Accueil"), ("perso.html", "Projets
     cart('<span class="dom">Projets personnels</span>', ["C1", "C2", "C3", "C4"], ['<a href="scoutisme.html">Scoutisme</a>', '<a href="service-informatique.html">Informatique</a>', '<a href="competences.html?d=perso#matrice">Matrice filtrée</a>'])])
 wr("perso.html", page("Projets personnels", "Projets personnels : fabrications, réparations et électronique programmée.", body + cartes_perso, "perso.html"))
 
+# Une page par année : tout ce qui s'y rattache, classé par thème.
+MANUELLES = {  # pages écrites à la main : (année, thème, titre, image, résumé)
+    "tente-2023": (2023, "scout", "Tente 2023", "tente-2023-01", "Tente en arc de la patrouille du Cerf, mes premiers plans 3D."),
+    "tente-2024": (2024, "scout", "Tente en escalier et installations", "tente-2024-camp", "Tente surélevée, table et coin cuisine du camp."),
+    "tente-2025": (2025, "scout", "Tente 2025", "tente-baches", "Tente de 8 places : 39 pièces, 81,4 m de bois."),
+    "tente-2026": (2026, "scout", "Tente 2026", "evolution-02", "Une tente conçue en modules : plans et liste de débit."),
+    "boutique-gdb": (2026, "info", "Boutique en ligne de la fédération", "tool-boutique", "Application de commande, de vente et d'administration."),
+}
+REPORTS = {2019: ["trottinette-modifiee"], 2024: ["taille-tenons", "ecole-chapelle-3d", "ecole-atelier-3d", "ecole-wc-plan"]}  # réalisations à cheval sur deux années
+REPERES = {2020: "J'entre à la troupe Saint-Elme, à Carcassonne.", 2023: "Je commence à dessiner les installations de camp en 3D."}
+THEMES = [("scout", "Scoutisme"), ("info", "Informatique"), ("but", "BUT GMP"), ("lycee", "Au lycée"), ("perso", "Projets perso"), ("stage", "Stage")]
+def theme(x):
+    return {"froissartage": "scout", "informatique": "info"}.get(x["domain"], x["domain"])
+def carte_main(i):
+    _, _, t, im, resume = MANUELLES[i]
+    return f'''
+          <article class="card"><a href="{i}.html" class="thumb-link"><img src="assets/img/{im}-800.webp" alt="{t}" loading="lazy"></a><h3><a href="{i}.html">{t}</a></h3><p>{resume}</p><a class="card-link" href="{i}.html">Lire la fiche</a></article>'''
+fiches = [x for x in P if x["domain"] in ("but", "perso", "lycee", "stage") or x.get("page")]
+ans = list(range(2017, 2027))
+for n, an in enumerate(ans):
+    blocs = ""
+    for th, nom in THEMES:
+        c = [carte_main(i) for i, m in MANUELLES.items() if m[0] == an and m[1] == th]
+        c += [card(x) for x in fiches if theme(x) == th and (x["year"] == an or x["id"] in REPORTS.get(an, []))]
+        if c:
+            blocs += f'''
+    <section class="group" id="{th}"><div class="wrap"><div class="group-head"><h2>{nom}</h2></div><div class="cards cards-photo">{"".join(c)}
+        </div></div></section>'''
+    choix = " ".join('<a href="annee-' + str(a) + '.html"' + (' aria-current="page"' if a == an else '') + '>' + str(a) + '</a>' for a in ans)
+    body = "\n    ".join([crumbs([("index.html", "Accueil"), (f"annee-{an}.html", str(an))]),
+        title("Par année", str(an), REPERES.get(an, f"Ce qui se rattache à l'année {an}.")),
+        f'<nav class="wrap annees" aria-label="Choisir une année">{choix}</nav>'])
+    wr(f"annee-{an}.html", page(f"Année {an}", f"Réalisations de l'année {an}.", body + blocs + "\n    " + pager((f"annee-{an-1}.html", str(an - 1)) if n else None, (f"annee-{an+1}.html", str(an + 1)) if n < len(ans) - 1 else None)))
+
 # Frise horizontale de l'accueil : les réalisations principales, de la plus ancienne à la plus récente.
 PARTIES = {"scout": ("Scoutisme", "scoutisme.html"), "info": ("Informatique", "service-informatique.html"),
            "but": ("BUT GMP", "but-gmp.html"), "lycee": ("Au lycée", "lycee.html"), "perso": ("Projets perso", "perso.html")}
-# Échelle : chaque année reçoit une largeur (en %) selon son activité ; les graduations marquent les trimestres.
-ANNEES = [(2025, 44), (2026, 56)]
+# Échelle : les années anciennes tiennent en quelques millimètres, 2025 et 2026 portent les cartes.
+ANNEES = [(an, 3.25) for an in range(2017, 2025)] + [(2025, 32), (2026, 42)]
+SOUS = {
+    "ecole-chapelle-3d.html": "Trois versions", "ecole-atelier-3d.html": "Quatre versions",
+    "ecole-soudure-tabourets.html": "Soudure MIG-MAG", "tente-2025.html": "Et installations",
+    "tente-2026.html": "Et installations", "volet-roulant-esp32.html": "Carte ESP32",
+    "boutique-gdb.html": "La fédération", "igr-scoutmap.html": "Itinéraires",
+    "but-aile-bois.html": "SAÉ 1.3", "ecole-wc-plan.html": "Plan coté",
+    "mobilier-camp.html": "Table et lits", "but-fonderie.html": "Moulage au sable",
+    "but-avion-tole.html": "Découpe, pliage", "but-moteur-demontage.html": "Analyse",
+    "but-cadran-solaire.html": "Usinage CNC", "but-centrale-vapeur.html": "Réparation",
+    "camera-esp32-s3.html": "Motorisée", "soleadworks.html": "Mobilier de camp",
+    "monnaie-grand-jeu.html": "Métal coulé",
+}
 # (année, moment dans l'année de 0 à 1, partie, titre, lien, image, texte alternatif), dans l'ordre du temps ;
 # les cartes alternent au-dessus et au-dessous de l'axe.
 FRISE = [
@@ -177,7 +223,7 @@ debut, x = {}, 0
 for an, w in ANNEES:
     debut[an] = (x, w)
     x += w
-axe = "".join(f'<span class="an" style="left:{g0}%;width:{w}%">{an}<i></i><i></i><i></i></span>' for an, (g0, w) in debut.items())
+axe = "".join(f'<a class="an{" court" if w < 10 else ""}" href="annee-{an}.html" style="left:{g0}%;width:{w}%" aria-label="Voir l\'année {an}"><span>{an if w >= 10 else "’" + str(an)[2:]}</span></a>' for an, (g0, w) in debut.items())
 items = ""
 rang, annee = 0, None
 for (an, m, c, t, l, im, alt), autre in CARTES:
@@ -186,14 +232,13 @@ for (an, m, c, t, l, im, alt), autre in CARTES:
         classe += (" haut" if rang % 2 == 0 else " bas") + (" debut-an" if an != annee else "")
         masque, rang, annee = "", rang + 1, an
     x_ = min(94.5, debut[an][0] + m * debut[an][1])
-    detail = ""
-    if t.startswith("Tente 20"):  # la tente est l'élément principal du camp : carte plus grande
-        classe, detail = classe + " phare", "<small>et installations du camp</small>"
+    if t.startswith("Tente 20"):  # la tente est l'élément principal du camp
+        classe += " phare"
     items += f'''
-        <li class="{classe}" data-an="{an}" data-x="{x_:.1f}"{" data-autre" if autre else ""} style="--x:{x_:.1f}%"{masque}><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><b>{t}{detail}</b></a></li>'''
+        <li class="{classe}" data-an="{an}" data-x="{x_:.1f}"{" data-autre" if autre else ""} style="--x:{x_:.1f}%"{masque}><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><span class="leg"><b>{t}</b><small>{SOUS[l]}</small></span></a></li>'''
 legende = "".join(f'<li class="f-{c}"><a href="{l}">{nom}</a></li>' for c, (nom, l) in PARTIES.items())
-bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes principales réalisations</h2>
-      <div class="frise-scroll" tabindex="0" role="region" aria-label="Frise des réalisations principales"><div class="frise-temps"><div class="frise-axe" aria-hidden="true">{axe}</div>
+bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes principales réalisations</h2><p class="frise-aide">Cliquez sur une carte pour ouvrir la fiche, ou sur une année pour voir tout ce qui s'y rattache.</p>
+      <div class="frise-scroll" tabindex="0" role="region" aria-label="Frise des réalisations principales"><div class="frise-temps"><nav class="frise-axe" aria-label="Voir par année">{axe}</nav>
       <ol>{items}
       </ol></div></div>
       <div class="frise-pied"><ul>{legende}</ul><a href="realisations.html">Tout voir</a></div>

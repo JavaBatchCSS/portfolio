@@ -11,7 +11,7 @@ const preuves = JSON.parse(read("data/preuves.json"));
 const proofIds = new Set(preuves.map((p) => p.id));
 
 test("pages HTML : socle, sous-pages de la tente et une page par preuve BUT ou perso", () => {
-  const base = ["arbre-installation.html", "boutique-gdb.html", "but-gmp.html", "competences.html", "index.html", "lycee.html", "perso.html", "profil.html", "projet-tente.html", "realisations.html", "recherche.html", "scoutisme-apport.html", "scoutisme.html", "service-informatique.html", "tente-2023.html", "tente-2024.html", "tente-2025.html", "tente-2026.html"];
+  const base = [...Array.from({ length: 10 }, (_, i) => `annee-${2017 + i}.html`), "arbre-installation.html", "boutique-gdb.html", "but-gmp.html", "competences.html", "index.html", "lycee.html", "perso.html", "profil.html", "projet-tente.html", "realisations.html", "recherche.html", "scoutisme-apport.html", "scoutisme.html", "service-informatique.html", "tente-2023.html", "tente-2024.html", "tente-2025.html", "tente-2026.html"];
   const proofPages = preuves.filter((p) => ["but", "perso", "lycee", "stage"].includes(p.domain) || p.page).map((p) => `${p.id}.html`);
   assert.deepEqual([...pages].sort(), [...base, ...proofPages].sort());
 });

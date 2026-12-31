@@ -6,8 +6,7 @@ const choisies = new Set([...tirer("2025", 1), ...tirer("2026", 2)]);
 const visibles = cartes.filter((c) => !("autre" in c.dataset) || choisies.has(c));
 
 // Alternance au-dessus / au-dessous, puis écart minimal entre deux cartes du même côté (en % de la largeur).
-// Les cartes « phare » (les tentes) sont plus larges que les autres.
-const largeur = (c) => (c.classList.contains("phare") ? 14.5 : 10.5);
+const largeur = () => 10.3;
 const ecart = (a, b) => (largeur(a.c) + largeur(b.c)) / 2 + 0.3;
 const bord = (p) => 99.7 - largeur(p.c) / 2;
 const cotes = [[], []];
