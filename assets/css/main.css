@@ -953,3 +953,40 @@ html:not(.mode-prive) .todo { display: none; }
 @media print { .mx-filtres, .mx-raz { display: none; } }
 .mx-liste section { padding: 0; border: 0; }
 @media (max-width: 640px) { body:has(#matrix-root) .title-fig { display: none; } }
+
+/* Réalisations : liste compacte, petites photos agrandissables, détails repliés */
+.theme-cards:has(.proof) { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; align-items: start; }
+.proof, .theme-cards .proof { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; align-items: start; background: var(--surface); border: 1px solid #d5dee6; padding: .8rem; margin: 0; }
+.pr-photos { display: block; position: relative; margin: 0; }
+.pr-photos figure { display: none; margin: 0; }
+.pr-photos figure:first-child { display: block; }
+.pr-photos a { display: block; cursor: zoom-in; }
+.pr-photos img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.pr-vide { aspect-ratio: 4 / 3; background: #dbe4ec; }
+.pr-nb { position: absolute; right: .3rem; top: .3rem; padding: 0 .35rem; font: 600 .72rem var(--sans); background: var(--blue); color: #fff; pointer-events: none; }
+.proof:has(details[open]) { grid-column: 1 / -1; }
+.proof:has(details[open]) .pr-photos { display: grid; gap: .4rem; }
+.proof:has(details[open]) .pr-photos figure { display: block; }
+.proof:has(details[open]) .pr-nb { display: none; }
+.pr-corps { display: grid; gap: .35rem; min-width: 0; }
+.proof .pr-corps h3 { font-size: 1.15rem; line-height: 1.2; }
+.pr-corps h3 a { text-decoration: none; color: var(--ink); }
+.pr-resume { margin: 0; font-size: .9rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.proof:has(details[open]) .pr-resume { display: block; }
+.proof summary { cursor: pointer; font-weight: 600; font-size: .9rem; color: var(--blue); padding: .2rem 0; }
+.proof details[open] > * + * { margin-top: .7rem; }
+.proof .links { font-size: .9rem; }
+@media (max-width: 899px) { .theme-cards:has(.proof) { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .proof, .theme-cards .proof { grid-template-columns: 6rem 1fr; gap: .7rem; padding: .6rem; }
+  .proof:has(details[open]) { grid-template-columns: 1fr; }
+  .proof:has(details[open]) .pr-photos { grid-template-columns: repeat(3, 1fr); }
+  .pr-resume { -webkit-line-clamp: 2; }
+  .proof dl { grid-template-columns: 1fr; }
+  body:has(#proofs-root) .title-fig { display: none; }
+}
+/* Barre de filtres plus compacte sur téléphone */
+@media (max-width: 640px) { #proofs-toolbar.toolbar { grid-template-columns: 1fr 1fr; gap: .5rem; } #proofs-toolbar label:first-child { grid-column: 1 / -1; } #proofs-toolbar select { min-width: 0; } }
+#proofs-root section.theme { padding: 1.2rem 0 0; border: 0; }
+#proofs-root .theme-sum { text-align: left; margin-bottom: .8rem; }
+.proof dd { font-size: .95rem; }

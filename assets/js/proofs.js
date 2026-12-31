@@ -1,5 +1,5 @@
 import { $, esc, loadJSON, picture, showError, text } from "./lib.js";
-import { matches, href } from "./filters.js";
+import { matches } from "./filters.js";
 import { mountToolbar, describe } from "./filters-ui.js";
 import { competenceChip, situationChip, domainChip } from "./chips.js";
 
@@ -19,27 +19,36 @@ try {
   $("#proofs-toolbar").className = "toolbar";
   const summary = $("#proofs-summary"), count = $("#proofs-count");
 
-  const card = (p) => `
+  const AVEC_FICHE = ["but", "perso", "lycee", "stage"];
+  const card = (p) => {
+    const imgs = p.images || [];
+    const fiche = AVEC_FICHE.includes(p.domain) || p.page ? `${p.id}.html` : p.link;
+    // Une seule vignette au repos ; les autres apparaissent avec les détails. Un clic agrandit.
+    const photos = imgs.length ? `<div class="pr-photos gallery-grid">${imgs.map((i) => `<figure><a href="assets/img/${esc(i)}-1600.webp" aria-label="Agrandir : ${esc(p.alt[i])}">${picture(i, p.alt[i], "150px")}</a><figcaption class="sr-only">${esc(p.alt[i])}</figcaption></figure>`).join("")}${imgs.length > 1 ? `<span class="pr-nb" aria-hidden="true">${imgs.length} photos</span>` : ""}</div>` : '<span class="pr-photos pr-vide" aria-hidden="true"></span>';
+    return `
     <article class="proof" id="${p.id}">
-      <header>
+      ${photos}
+      <div class="pr-corps">
         <span class="tag">${!prive && p.period.startsWith("À compléter") ? "" : `${esc(p.period)} · `}${domainChip(dById[p.domain])}</span>
-        <h3>${esc(p.title)}</h3>
-        <div class="chips">${p.competencies.map((c) => competenceChip(c, cName[c])).join("")}${p.situations.map((s) => situationChip(s, sName[s])).join("")}</div>
-      </header>
-      ${(p.images || []).length >= 3 ? `<div class="gallery gallery-grid">${p.images.map((i) => `<figure><a href="assets/img/${esc(i)}-1600.webp">${picture(i, p.alt[i], "(min-width: 900px) 25vw, 50vw")}</a><figcaption>${esc(p.alt[i])}</figcaption></figure>`).join("")}</div>` : (p.images || []).length ? `<div class="gallery">${p.images.map((i) => `<figure>${picture(i, p.alt[i], "(min-width: 900px) 33vw, 100vw")}</figure>`).join("")}</div>` : ""}
-      <dl>
-        <dt>Contexte</dt><dd>${esc(p.context)}</dd>
-        <dt>Résultat</dt><dd>${esc(p.summary)}</dd>
-        ${ligne("Mon rôle", p.role)}
-        ${ligne("Retour", p.reflection)}
-        <dt>Naviguer</dt><dd class="links">${[
-          p.link ? `<a href="${esc(p.link)}">Voir dans l'étude de cas</a>` : "",
-          `<a href="competences.html#row-${p.id}">Voir dans la matrice</a>`,
-          `<a href="${href("realisations.html", { d: p.domain })}">Autres réalisations : ${esc(dById[p.domain].name)}</a>`,
-          ...(p.docs || []).map((d) => `<a href="${esc(d.href)}">${esc(d.label)}</a>`),
-        ].filter(Boolean).join(" · ")}</dd>
-      </dl>
+        <h3>${fiche ? `<a href="${esc(fiche)}">${esc(p.title)}</a>` : esc(p.title)}</h3>
+        <p class="pr-resume">${esc(p.summary)}</p>
+        <details>
+          <summary>Détails</summary>
+          <dl>
+            <dt>Contexte</dt><dd>${esc(p.context)}</dd>
+            ${ligne("Mon rôle", p.role)}
+            ${ligne("Retour", p.reflection)}
+          </dl>
+          <div class="chips">${p.competencies.map((c) => competenceChip(c, cName[c])).join("")}${p.situations.map((s) => situationChip(s, sName[s])).join("")}</div>
+          <p class="links">${[
+            fiche ? `<a href="${esc(fiche)}">Lire la fiche</a>` : "",
+            `<a href="competences.html#row-${p.id}">Voir dans la matrice</a>`,
+            ...(p.docs || []).map((d) => `<a href="${esc(d.href)}">${esc(d.label)}</a>`),
+          ].filter(Boolean).join(" · ")}</p>
+        </details>
+      </div>
     </article>`;
+  };
 
   const render = (f) => {
     const rows = sorted.filter((p) => matches(p, f, domaines));
@@ -50,5 +59,6 @@ try {
     summary.textContent = describe(f, ref);
   };
   mountToolbar($("#proofs-toolbar"), ref, render);
-  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  const vise = location.hash && document.getElementById(location.hash.slice(1));
+  if (vise) { const d = vise.querySelector("details"); if (d) d.open = true; vise.scrollIntoView(); }
 } catch (error) { showError(root, error); }
