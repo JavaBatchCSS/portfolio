@@ -836,14 +836,21 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .f-scout { --c: var(--bois); } .f-info { --c: var(--info); } .f-but { --c: var(--but); } .f-lycee { --c: #7a3e8e; } .f-perso { --c: #54646f; }
 .frise { padding-block: 0 2.5rem; }
 .frise-scroll { overflow-x: auto; margin-top: .8rem; }
-.frise-temps { position: relative; min-width: 920px; height: 23.5rem; }
+.frise-temps { position: relative; width: 200%; height: 23.5rem; }
+.frise-boite { display: flex; align-items: center; gap: .4rem; margin-top: .8rem; }
+.frise-boite .frise-scroll { flex: 1; min-width: 0; margin: 0; scrollbar-width: none; }
+.frise-fleche { flex: none; width: 2.4rem; height: 3rem; font: 700 1.8rem/1 var(--display); color: #fff; background: var(--blue); border: 0; cursor: pointer; }
+.frise-fleche:hover { background: var(--signal); }
+.frise-fleche:disabled { opacity: .25; cursor: default; background: var(--blue); }
+.frise-anciennes { display: none; }
+.frise-temps .sans-photo { display: grid; place-items: center; width: 100%; aspect-ratio: 3 / 2; background: #dbe4ec; color: var(--blue); font: 700 1.3rem var(--display); }
 .frise-axe { position: absolute; left: 0; right: 0; top: calc(50% - 1.1rem); height: 2.2rem; background: var(--blue); }
 .frise-axe .an { position: absolute; top: 0; bottom: 0; box-sizing: border-box; background: var(--blue); border: 0; border-left: 2px solid #fff; color: #fff; text-decoration: none; padding-left: .5rem; font: 700 1.1rem/2.2rem var(--display); }
 .frise-axe .an.court { padding: 0; text-align: center; font-size: .85rem; border-left-width: 1px; }
 .frise-axe .an:hover, .frise-axe .an:focus-visible { background: var(--signal); }
 .frise-aide { margin: .2rem 0 0; font-size: .9rem; }
 .frise-temps ol { list-style: none; margin: 0; padding: 0; }
-.frise-temps li { position: absolute; left: var(--x); width: 10.3%; transform: translateX(-50%); }
+.frise-temps li { position: absolute; left: var(--x); width: 5.15%; transform: translateX(-50%); }
 .frise-temps li.haut { bottom: calc(50% + 2rem); }
 .frise-temps li.bas { top: calc(50% + 2rem); }
 .frise-temps li::after { content: ""; position: absolute; left: calc(50% - 1px); width: 2px; height: .9rem; background: var(--c); }
@@ -864,8 +871,13 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
 .frise-pied ul a::before { content: ""; display: inline-block; width: .7rem; height: .7rem; margin-right: .4rem; border-radius: 50%; background: var(--c); }
 /* Frise verticale sur téléphone et tablette étroite */
 @media (max-width: 899px) {
-  .frise-scroll { overflow: visible; }
-  .frise-temps { min-width: 0; height: auto; }
+  .frise-boite { display: block; }
+  .frise-boite .frise-scroll { overflow: visible; }
+  .frise-fleche { display: none; }
+  .frise-anciennes { display: block; width: 100%; margin-top: .8rem; padding: .6rem; font: 600 .95rem var(--sans); background: var(--surface); border: 1px solid #d5dee6; color: var(--blue); cursor: pointer; }
+  #frise.repliee .frise-temps li:is([data-an^="201"], [data-an="2020"], [data-an="2021"], [data-an="2022"], [data-an="2023"], [data-an="2024"]) { display: none; }
+  #frise.repliee .frise-axe .an.court { display: none; }
+  .frise-temps { width: auto; min-width: 0; height: auto; }
   .frise-axe { position: static; height: auto; display: flex; flex-wrap: wrap; background: none; gap: .4rem; margin-bottom: 1rem; }
   .frise-axe .an, .frise-axe .an.court { position: static; width: auto !important; padding: 0 .7rem; background: var(--blue); font-size: 1rem; }
   .frise-temps ol { position: relative; display: grid; gap: .6rem; padding-left: 1.6rem; }
@@ -874,7 +886,7 @@ main section[id], main [id].group { scroll-margin-top: calc(var(--header-h, 64px
   .frise-temps li.debut-an::before { content: attr(data-an); display: block; font: 700 1.3rem var(--display); margin: .4rem 0; }
   .frise-temps li::after, .frise-temps li.haut::after, .frise-temps li.bas::after { left: -1.3rem; top: auto; bottom: 1.9rem; width: 1.3rem; height: 2px; }
   .frise-temps li.haut a, .frise-temps li.bas a { display: flex; align-items: center; gap: .8rem; border-width: 1px 1px 1px 5px; border-style: solid; border-color: #d5dee6 #d5dee6 #d5dee6 var(--c); }
-  .frise-temps img { width: 6rem; flex: none; }
+  .frise-temps img, .frise-temps .sans-photo { width: 6rem; flex: none; }
   .frise-temps .leg { height: auto; text-align: left; }
   .frise-temps b { font-size: .95rem; }
 }

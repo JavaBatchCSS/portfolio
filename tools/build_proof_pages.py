@@ -179,7 +179,8 @@ for n, an in enumerate(ans):
 PARTIES = {"scout": ("Scoutisme", "scoutisme.html"), "info": ("Informatique", "service-informatique.html"),
            "but": ("BUT GMP", "but-gmp.html"), "lycee": ("Au lycée", "lycee.html"), "perso": ("Projets perso", "perso.html")}
 # Échelle : les années anciennes tiennent en quelques millimètres, 2025 et 2026 portent les cartes.
-ANNEES = [(an, 3.25) for an in range(2017, 2025)] + [(2025, 32), (2026, 42)]
+# La piste fait deux largeurs d'écran : à gauche 2017-2024, à droite 2025-2026 (affiché à l'ouverture).
+ANNEES = [(an, 6.25) for an in range(2017, 2025)] + [(2025, 21.5), (2026, 28.5)]
 SOUS = {
     "ecole-chapelle-3d.html": "Trois versions", "ecole-atelier-3d.html": "Quatre versions",
     "ecole-soudure-tabourets.html": "Soudure MIG-MAG", "tente-2025.html": "Et installations",
@@ -191,6 +192,9 @@ SOUS = {
     "but-cadran-solaire.html": "Usinage CNC", "but-centrale-vapeur.html": "Réparation",
     "camera-esp32-s3.html": "Motorisée", "soleadworks.html": "Mobilier de camp",
     "monnaie-grand-jeu.html": "Métal coulé",
+    "trottinette-modifiee.html": "Modifiée", "lave-vaisselle-2018.html": "Dépannage",
+    "tente-2021.html": "Sept lits", "tente-2022.html": "En U", "tente-2023.html": "En arc",
+    "tente-2024.html": "En escalier", "taille-tenons.html": "Machine",
 }
 # (année, moment dans l'année de 0 à 1, partie, titre, lien, image, texte alternatif), dans l'ordre du temps ;
 # les cartes alternent au-dessus et au-dessous de l'axe.
@@ -218,12 +222,22 @@ AUTRES = [
     (2026, .72, "info", "SoLeadWorks", "soleadworks.html", "tool-soleadworks", "Accueil de SoLeadWorks"),
     (2026, .95, "scout", "Monnaie du jeu", "monnaie-grand-jeu.html", "monnaie-grappe", "Grappe de pièces imprimée en 3D"),
 ]
-CARTES = sorted([(f, False) for f in FRISE] + [(f, True) for f in AUTRES], key=lambda c: c[0][:2])
+# Petites vignettes des années précédentes. Sans photo (None), la vignette affiche l'année.
+ANCIENNES = [
+    (2017, .50, "perso", "Trottinette", "trottinette-modifiee.html", None, ""),
+    (2018, .50, "perso", "Lave-vaisselle", "lave-vaisselle-2018.html", None, ""),
+    (2021, .50, "scout", "Tente 2021", "tente-2021.html", "tente-2021-3d", "Modèle 3D de la tente 2021"),
+    (2022, .50, "scout", "Tente 2022", "tente-2022.html", "tente-2022-3d", "Modèle 3D de la tente 2022"),
+    (2023, .25, "scout", "Tente 2023", "tente-2023.html", "tente-2023-01", "Modèle 3D de la tente 2023"),
+    (2023, .75, "perso", "Taille-tenons", "taille-tenons.html", "taille-tenon-3d", "Modèle 3D du taille-tenons"),
+    (2024, .50, "scout", "Tente 2024", "tente-2024.html", "tente-2024-camp", "Tente 2024 au camp"),
+]
+CARTES = sorted([(f, False) for f in ANCIENNES] + [(f, False) for f in FRISE] + [(f, True) for f in AUTRES], key=lambda c: c[0][:2])
 debut, x = {}, 0
 for an, w in ANNEES:
     debut[an] = (x, w)
     x += w
-axe = "".join(f'<a class="an{" court" if w < 10 else ""}" href="annee-{an}.html" style="left:{g0}%;width:{w}%" aria-label="Voir l\'année {an}"><span>{an if w >= 10 else "’" + str(an)[2:]}</span></a>' for an, (g0, w) in debut.items())
+axe = "".join(f'<a class="an{" court" if w < 10 else ""}" href="annee-{an}.html" style="left:{g0}%;width:{w}%" aria-label="Voir l\'année {an}"><span>{an}</span></a>' for an, (g0, w) in debut.items())
 items = ""
 rang, annee = 0, None
 for (an, m, c, t, l, im, alt), autre in CARTES:
@@ -231,16 +245,20 @@ for (an, m, c, t, l, im, alt), autre in CARTES:
     if not autre:  # sans JavaScript, seules les principales s'affichent
         classe += (" haut" if rang % 2 == 0 else " bas") + (" debut-an" if an != annee else "")
         masque, rang, annee = "", rang + 1, an
-    x_ = min(94.5, debut[an][0] + m * debut[an][1])
+    x_ = min(97, debut[an][0] + m * debut[an][1])
     if t.startswith("Tente 20"):  # la tente est l'élément principal du camp
         classe += " phare"
+    vig = f'<img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy">' if im else f'<span class="sans-photo" aria-hidden="true">{an}</span>'
     items += f'''
-        <li class="{classe}" data-an="{an}" data-x="{x_:.1f}"{" data-autre" if autre else ""} style="--x:{x_:.1f}%"{masque}><a href="{l}"><img src="assets/img/{im}-800.webp" alt="{alt}" loading="lazy"><span class="leg"><b>{t}</b><small>{SOUS[l]}</small></span></a></li>'''
+        <li class="{classe}" data-an="{an}" data-x="{x_:.1f}"{" data-autre" if autre else ""} style="--x:{x_:.1f}%"{masque}><a href="{l}">{vig}<span class="leg"><b>{t}</b><small>{SOUS[l]}</small></span></a></li>'''
 legende = "".join(f'<li class="f-{c}"><a href="{l}">{nom}</a></li>' for c, (nom, l) in PARTIES.items())
-bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes principales réalisations</h2><p class="frise-aide">Cliquez sur une carte pour ouvrir la fiche, ou sur une année pour voir tout ce qui s'y rattache.</p>
+bloc = f'''    <section id="frise"><div class="wrap frise"><h2>Mes principales réalisations</h2><p class="frise-aide">Les flèches remontent jusqu'en 2017. Une carte ouvre la fiche, une année montre tout ce qui s'y rattache.</p>
+      <button type="button" class="frise-anciennes" aria-expanded="false" hidden>Voir les années précédentes</button>
+      <div class="frise-boite"><button type="button" class="frise-fleche" data-sens="-1" aria-label="Années précédentes" hidden>‹</button>
       <div class="frise-scroll" tabindex="0" role="region" aria-label="Frise des réalisations principales"><div class="frise-temps"><nav class="frise-axe" aria-label="Voir par année">{axe}</nav>
       <ol>{items}
       </ol></div></div>
+      <button type="button" class="frise-fleche" data-sens="1" aria-label="Années suivantes" hidden>›</button></div>
       <div class="frise-pied"><ul>{legende}</ul><a href="realisations.html">Tout voir</a></div>
     </div></section>'''
 src = rd("index.html")
