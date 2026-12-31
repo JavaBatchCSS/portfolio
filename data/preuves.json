@@ -618,8 +618,9 @@
       {
         "titre": "En soufflerie",
         "texte": [
-          "La différence entre la théorie et la pratique est apparue lors de la comparaison des valeurs. Le décrochage survient à 14°, comme prévu, mais la portance maximale mesurée est de 0,80, contre 1,21 en théorie bidimensionnelle.",
-          "Cet écart s'explique par les tourbillons marginaux d'une aile courte, et par la vitesse, qu'il fallait corriger en cours d'essai. Avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %."
+          "Tout d'abord, nous avons préparé une feuille Excel avec les caractéristiques théoriques du profil, puis collé de petites bandelettes sur l'extrados, qui servent de témoins du décrochage. Il faut ensuite aligner la corde avec l'horizontale, calibrer le capteur de portance et régler la vitesse, qu'il a fallu corriger tout au long des mesures, car le profil réduit la section de passage de l'air lorsque son incidence augmente.",
+          "Le décrochage survient à 14°, comme prévu, mais la portance maximale mesurée est de 0,80, contre 1,21 en théorie bidimensionnelle. En effet, sur une aile courte, les tourbillons marginaux compensent une bonne partie de la portance ; avec la théorie des ailes finies, l'écart sur la pente n'est plus que de 3,4 %.",
+          "D'autre part, le réglage de la vitesse et les imperfections du profil, dont le bord d'attaque a été poncé à la main, ont sans doute aussi influé sur les mesures."
         ],
         "images": [
           "but-labo-soufflerie"
