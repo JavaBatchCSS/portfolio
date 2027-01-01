@@ -990,3 +990,8 @@ html:not(.mode-prive) .todo { display: none; }
 #proofs-root section.theme { padding: 1.2rem 0 0; border: 0; }
 #proofs-root .theme-sum { text-align: left; margin-bottom: .8rem; }
 .proof dd { font-size: .95rem; }
+
+/* Portrait : affiché en version privée seulement */
+.portrait { float: right; width: 11rem; margin: 0 0 1rem 1.5rem; }
+.portrait img { display: block; width: 100%; height: auto; border-radius: 3px; }
+@media (max-width: 520px) { .portrait { float: none; width: 10rem; margin: 0 auto 1rem; } }
